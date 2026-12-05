@@ -1,0 +1,5 @@
+/Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/edit_cache.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/rebuild_cache.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker_autogen_timestamp_deps.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker_autogen.dir

@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+64b5d3e30ccd4e9309248de2acb48c06 CMakeFiles/NoteMaker_autogen
+5d488c024db85022a7439bffb9215aa7 NoteMaker_autogen/timestamp
