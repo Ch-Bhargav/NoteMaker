@@ -31,6 +31,7 @@
 #include <QPushButton>
 #include <QSaveFile>
 #include <QShortcut>
+#include <QSplitter>
 #include <QTextEdit>
 #include <QTextList>
 #include <memory>
@@ -47,7 +48,9 @@
 #include <stdexcept>
 #include <vector>
 
+#include "CodeAssist.h"
 #include "NoteStore.h"
+#include "TerminalPanel.h"
 
 namespace {
 
@@ -156,7 +159,7 @@ QIcon drawIcon(bool isFolder) {
 }
 
 // A plain text editor with line numbers in a left margin.
-class CodeEditor : public QPlainTextEdit {
+class CodeEditor : public SmartEditor {
 public:
     CodeEditor() {
         setFont(QFontDatabase::systemFont(QFontDatabase::FixedFont));
@@ -263,7 +266,16 @@ public:
         layout->setSpacing(8);
         navBar = new QToolBar;
         layout->addWidget(navBar);
-        layout->addWidget(pages);
+        terminal = new TerminalPanel;
+        terminal->setDirectory(root);
+        terminal->hide();
+        auto *splitter = new QSplitter(Qt::Vertical);
+        splitter->addWidget(pages);
+        splitter->addWidget(terminal);
+        splitter->setStretchFactor(0, 3);
+        splitter->setStretchFactor(1, 2);
+        splitter->setChildrenCollapsible(false);
+        layout->addWidget(splitter, 1);
         buildLibrary();
         buildEditor();
         buildGallery();
@@ -399,7 +411,9 @@ private:
     QAction *backAct, *newNoteAct, *newFolderAct, *newTopAct, *saveAct,
         *historyAct, *undoAct, *redoAct, *findAct, *expandAct, *collapseAct, *convertAct,
         *renameAct, *moveAct, *trashAct,
-        *searchAct, *pdfAct, *printAct;
+        *searchAct, *pdfAct, *printAct,
+        *runAct, *terminalAct;
+    TerminalPanel *terminal;
     QActionGroup *viewActs;
 
     // Runs an action and shows any storage error in a dialog.
@@ -510,7 +524,15 @@ private:
         convertAct = addItem(format, "Convert to Rich Text", QKeySequence(),
                              [this] { convertToRich(); });
 
+        QMenu *run = bar->addMenu("Run");
+        runAct = addItem(run, "Run File", QKeySequence("Ctrl+R"),
+                         [this] { runFile(); });
+        addItem(run, "Stop", QKeySequence("Ctrl+."), [this] { terminal->stop(); });
+
         QMenu *view = bar->addMenu("View");
+        terminalAct = addItem(view, "Show Terminal", QKeySequence("Ctrl+J"),
+                              [this] { toggleTerminal(); });
+        view->addSeparator();
         backAct = addItem(view, "Back", QKeySequence("Ctrl+["),
                           [this] { goBack(); });
         forwardAct = addItem(view, "Forward", QKeySequence("Ctrl+]"),
@@ -521,7 +543,8 @@ private:
         backAct->setIconText("‹ Back");
         forwardAct->setIconText("Forward ›");
         searchAct->setIconText("Search");
-        navBar->addActions({backAct, forwardAct, homeAct, searchAct});
+        terminalAct->setIconText("Terminal");
+        navBar->addActions({backAct, forwardAct, homeAct, searchAct, terminalAct});
         view->addSeparator();
         auto *modes = new QActionGroup(this);
         QAction *asList = addItem(view, "as List", QKeySequence("Ctrl+1"),
@@ -558,6 +581,7 @@ private:
         for (QAction *a : {saveAct, pdfAct, printAct, historyAct, undoAct,
                            redoAct, findAct})
             a->setEnabled(editing);
+        runAct->setEnabled(editing && !runCommand("x").isEmpty());
         for (QAction *a : richActs) a->setEnabled(editing && richNote);
         convertAct->setEnabled(editing && !richNote);
         for (QAction *a : richBar) a->setVisible(editing && richNote);
@@ -1000,6 +1024,8 @@ private:
                 trash(log);
                 log += ".history";
                 if (std::filesystem::exists(log)) trash(log);
+                const auto copies = store.versionsPath(f, n);
+                if (std::filesystem::exists(copies)) trash(copies);
             }
         });
         // Redraw even after an error, to show what is really on disk.
@@ -1102,6 +1128,53 @@ private:
             findBox->setText(term);
             find();
         }
+    }
+
+    void toggleTerminal() {
+        showTerminal(terminal->isHidden());
+    }
+
+    void showTerminal(bool show) {
+        terminal->setVisible(show);
+        terminalAct->setText(show ? "Hide Terminal" : "Show Terminal");
+        terminalAct->setIconText("Terminal");
+        if (show) terminal->focusInput();
+    }
+
+    // Wraps a path in quotes so the shell reads it as one word.
+    static QString quoted(QString path) {
+        return "'" + path.replace("'", "'\\''") + "'";
+    }
+
+    // The command for the open note, or empty if it cannot be run.
+    QString runCommand(const QString &path) const {
+        const QString name = str(note).toLower();
+        const QString file = quoted(path);
+        if (name.endsWith(".py")) return "python3 -u " + file;
+        if (name.endsWith(".js")) return "node " + file;
+        if (name.endsWith(".java")) return "java " + file;
+        if (name.endsWith(".sh")) return "sh " + file;
+        if (name.endsWith(".cpp")) {
+            const QString program = quoted(QDir::tempPath() + "/notemaker-run");
+            return "c++ -std=c++17 " + file + " -o " + program + " && " + program;
+        }
+        return {};
+    }
+
+    // Saves first, because the program reads the file on disk.
+    void runFile() {
+        if (doc()->isModified() && !save()) return;
+        showTerminal(true);
+        if (terminal->isRunning()) {
+            terminal->run("");  // explains that something is still running
+            return;
+        }
+        guard([&] {
+            terminal->setDirectory(
+                QString::fromStdString(store.pathOf(folder).u8string()));
+            terminal->run(runCommand(
+                QString::fromStdString(store.pathOf(folder, note).u8string())));
+        });
     }
 
     // A copy of what is on screen, including unsaved changes.
@@ -1499,6 +1572,8 @@ private:
             const std::string text = store.load(folder, name);
             note = name;
             galleryFolder = folder;
+            terminal->setDirectory(
+                QString::fromStdString(store.pathOf(folder).u8string()));
             richNote = isRich(str(name));
             const QString content = QString::fromStdString(text);
             if (richNote) {
@@ -1508,6 +1583,10 @@ private:
                 else rich->setPlainText(content);
                 editors->setCurrentWidget(rich);
             } else {
+                const QString lower = str(name).toLower();
+                static_cast<CodeEditor *>(editor)->setLanguage(
+                    NoteStore::hasFormat(name)
+                        ? lower.mid(lower.lastIndexOf('.') + 1) : QString());
                 editor->setPlainText(content);  // resets undo
                 editors->setCurrentWidget(editor);
             }
@@ -1597,9 +1676,95 @@ private:
                 table->setItem(row, 2, new QTableWidgetItem(str(e->editor)));
                 table->setItem(row, 3, new QTableWidgetItem(str(e->action)));
             }
-            (new QVBoxLayout(&dialog))->addWidget(table);
+            table->setSelectionBehavior(QAbstractItemView::SelectRows);
+            table->setSelectionMode(QAbstractItemView::SingleSelection);
+
+            auto *layout = new QVBoxLayout(&dialog);
+            layout->addWidget(table);
+            auto *buttons = new QHBoxLayout;
+            auto *hint = new QLabel("Select a save to view or restore it.");
+            hint->setObjectName("status");
+            buttons->addWidget(hint);
+            buttons->addStretch();
+            auto *view = button("View", buttons);
+            auto *restore = button("Restore", buttons);
+            layout->addLayout(buttons);
+
+            // Rows run newest first; version numbers run oldest first.
+            auto version = [&] {
+                return log.size() - 1 - static_cast<std::size_t>(table->currentRow());
+            };
+            auto update = [&] {
+                const bool chosen = table->currentRow() >= 0;
+                const bool kept =
+                    chosen && store.hasVersion(folder, note, version());
+                view->setEnabled(kept);
+                restore->setEnabled(kept);
+                if (chosen && !kept)
+                    hint->setText("No copy was kept for this older save.");
+                else
+                    hint->setText("Select a save to view or restore it.");
+            };
+            connect(table, &QTableWidget::currentCellChanged, &dialog,
+                    [&](int, int, int, int) { update(); });
+            update();
+
+            std::size_t wanted = 0;
+            bool restoring = false;
+            auto choose = [&] {
+                wanted = version();
+                restoring = true;
+                dialog.accept();
+            };
+            connect(restore, &QPushButton::clicked, &dialog, choose);
+            connect(view, &QPushButton::clicked, &dialog, [&] {
+                guard([&] { showVersion(version(), log[version()], &dialog); });
+            });
+
             dialog.exec();
+            if (restoring) restoreVersion(wanted);
         });
+    }
+
+    // Shows an old version without changing anything.
+    void showVersion(std::size_t index, const HistoryEntry &entry,
+                     QWidget *parent) {
+        const QString content =
+            QString::fromStdString(store.loadVersion(folder, note, index));
+        QDialog dialog(parent);
+        dialog.setWindowTitle("Version of " + str(entry.date) + " " +
+                              str(entry.time) + " by " + str(entry.editor));
+        dialog.resize(600, 420);
+        auto *text = new QTextEdit;
+        text->setReadOnly(true);
+        if (richNote && isHtml(content)) {
+            text->setHtml(content);
+        } else {
+            text->setFont(editor->font());
+            text->setPlainText(content);
+        }
+        (new QVBoxLayout(&dialog))->addWidget(text);
+        dialog.exec();
+    }
+
+    // Puts an old version in the editor. Nothing is written until Save.
+    void restoreVersion(std::size_t index) {
+        if (doc()->isModified() &&
+            QMessageBox::question(
+                this, "Restore version",
+                "Replace your unsaved changes with the older version?",
+                QMessageBox::Yes | QMessageBox::Cancel,
+                QMessageBox::Cancel) != QMessageBox::Yes)
+            return;
+        const QString content =
+            QString::fromStdString(store.loadVersion(folder, note, index));
+        if (richNote && isHtml(content)) rich->setHtml(content);
+        else if (richNote) rich->setPlainText(content);
+        else editor->setPlainText(content);
+        doc()->setModified(true);
+        updateTitle();
+        updateStatus();
+        status->setText("Older version restored. Press Cmd+S to keep it.");
     }
 
     // Case-insensitive, wraps around to the top.

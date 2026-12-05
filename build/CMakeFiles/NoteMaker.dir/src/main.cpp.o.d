@@ -1173,6 +1173,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsavefile.h \
   /opt/homebrew/opt/qt/include/QtGui/QShortcut \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qshortcut.h \
+  /opt/homebrew/opt/qt/include/QtWidgets/QSplitter \
+  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsplitter.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QTextEdit \
   /opt/homebrew/opt/qt/include/QtGui/QTextList \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextlist.h \
@@ -1196,4 +1198,27 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtablewidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtableview.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QVBoxLayout \
-  /Users/ruddy/NoteMaker/src/NoteStore.h
+  /Users/ruddy/NoteMaker/src/CodeAssist.h \
+  /opt/homebrew/opt/qt/include/QtWidgets/QAbstractItemView \
+  /opt/homebrew/opt/qt/include/QtWidgets/QCompleter \
+  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcompleter.h \
+  /opt/homebrew/opt/qt/include/QtGui/QKeyEvent \
+  /opt/homebrew/opt/qt/include/QtCore/QRegularExpression \
+  /opt/homebrew/opt/qt/include/QtWidgets/QScrollBar \
+  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qscrollbar.h \
+  /opt/homebrew/opt/qt/include/QtCore/QStringListModel \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringlistmodel.h \
+  /opt/homebrew/opt/qt/include/QtGui/QSyntaxHighlighter \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qsyntaxhighlighter.h \
+  /Users/ruddy/NoteMaker/src/NoteStore.h \
+  /Users/ruddy/NoteMaker/src/TerminalPanel.h \
+  /opt/homebrew/opt/qt/include/QtCore/QDir \
+  /opt/homebrew/opt/qt/include/QtCore/QStringDecoder \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/csignal \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/signal.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/unistd.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_posix_vdisable.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/select.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_select.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uuid_t.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/gethostuuid.h

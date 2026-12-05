@@ -1517,6 +1517,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cmath \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/compare \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/concepts \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/csignal \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdint \
@@ -1581,6 +1582,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/wctype.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/ctype.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/errno.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/gethostuuid.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/libkern/_OSByteOrder.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/libkern/arm/_OSByteOrder.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/limits.h \
@@ -1605,6 +1607,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/pthread/sched.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/runetype.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sched.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/signal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stddef.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h \
@@ -1624,6 +1627,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_rwlockattr_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_types.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_select.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_symbol_aliasing.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_blkcnt_t.h \
@@ -1661,6 +1665,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_off_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_pid_t.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_posix_vdisable.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rsize_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rune_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_seek_set.h \
@@ -1683,6 +1688,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uid_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uintptr_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_useconds_t.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uuid_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_va_list.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_wchar_t.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_wint_t.h \
@@ -1691,10 +1697,12 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/errno.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/qos.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/select.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/types.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/unistd.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/time.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/unistd.h \
@@ -1732,12 +1740,17 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /Library/Developer/CommandLineTools/usr/lib/clang/21/include/stddef.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdint.h \
   /Users/ruddy/NoteMaker/src/NoteStore.h \
+  /Users/ruddy/NoteMaker/src/TerminalPanel.h \
   /opt/homebrew/opt/qt/include/QtCore/QDate \
+  /opt/homebrew/opt/qt/include/QtCore/QDir \
   /opt/homebrew/opt/qt/include/QtCore/QFile \
+  /opt/homebrew/opt/qt/include/QtCore/QProcess \
+  /opt/homebrew/opt/qt/include/QtCore/QRegularExpression \
   /opt/homebrew/opt/qt/include/QtCore/QSaveFile \
   /opt/homebrew/opt/qt/include/QtCore/QSet \
   /opt/homebrew/opt/qt/include/QtCore/QSettings \
   /opt/homebrew/opt/qt/include/QtCore/QStandardPaths \
+  /opt/homebrew/opt/qt/include/QtCore/QStringDecoder \
   /opt/homebrew/opt/qt/include/QtCore/QTimer \
   /opt/homebrew/opt/qt/include/QtGui/QAction \
   /opt/homebrew/opt/qt/include/QtGui/QActionGroup \
@@ -1768,6 +1781,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /opt/homebrew/opt/qt/include/QtWidgets/QMessageBox \
   /opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit \
   /opt/homebrew/opt/qt/include/QtWidgets/QPushButton \
+  /opt/homebrew/opt/qt/include/QtWidgets/QSplitter \
   /opt/homebrew/opt/qt/include/QtWidgets/QStackedWidget \
   /opt/homebrew/opt/qt/include/QtWidgets/QTableWidget \
   /opt/homebrew/opt/qt/include/QtWidgets/QTextEdit \
@@ -1874,6 +1888,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qoverload.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qpair.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qpoint.h \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocess.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocessordetection.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrect.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrefcount.h \
@@ -2032,6 +2047,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qrubberband.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsizepolicy.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qslider.h \
+  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsplitter.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstackedwidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstyle.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstyleoption.h \
@@ -2071,6 +2087,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstackedwidget.h:
 
+/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsplitter.h:
+
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmenu.h:
 
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlineedit.h:
@@ -2086,8 +2104,6 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfiledialog.h:
 
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qdialogbuttonbox.h:
-
-/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcolordialog.h:
 
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qapplication.h:
 
@@ -2216,6 +2232,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qscopeguard.h:
 
 /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qregularexpression.h:
+
+/opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocess.h:
 
 /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qpoint.h:
 
@@ -2355,8 +2373,6 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /opt/homebrew/opt/qt/include/QtWidgets/QStackedWidget:
 
-/opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit:
-
 /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtreeview.h:
 
 /opt/homebrew/opt/qt/include/QtWidgets/QListWidget:
@@ -2393,13 +2409,33 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /opt/homebrew/opt/qt/include/QtCore/QTimer:
 
+/opt/homebrew/opt/qt/include/QtCore/QStringDecoder:
+
 /opt/homebrew/opt/qt/include/QtCore/QSettings:
 
 /opt/homebrew/opt/qt/include/QtCore/QSet:
 
+/opt/homebrew/opt/qt/include/QtCore/QRegularExpression:
+
+/opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit:
+
+/opt/homebrew/opt/qt/include/QtCore/QProcess:
+
 /opt/homebrew/opt/qt/include/QtCore/QFile:
 
 /Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdbool.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/unistd.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/select.h:
+
+/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcolordialog.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uuid_t.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/signal.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/gethostuuid.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdbool.h:
 
@@ -2513,6 +2549,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qvariant.h:
 
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_select.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h:
@@ -2618,6 +2656,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/QTransform:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ct_rune_t.h:
+
+/Users/ruddy/NoteMaker/src/TerminalPanel.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_caddr_t.h:
 
@@ -2851,6 +2891,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/convert_to_integral.h:
 
+/opt/homebrew/opt/qt/include/QtCore/QDir:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/as_const.h:
 
 /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtcoreexports.h:
@@ -3054,6 +3096,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/integral_constant.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/extent.h:
+
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/csignal:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/enable_if.h:
 
@@ -3823,6 +3867,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_function.h:
 
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_posix_vdisable.h:
+
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__concepts/arithmetic.h:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__compare/three_way_comparable.h:
@@ -4346,6 +4392,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: /Users/ruddy/NoteMaker/src/main.cpp \
 /Users/ruddy/NoteMaker/src/NoteStore.cpp:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/_mcontext.h:
+
+/opt/homebrew/opt/qt/include/QtWidgets/QSplitter:
 
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h:
 

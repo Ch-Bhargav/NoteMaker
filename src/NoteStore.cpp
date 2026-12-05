@@ -39,19 +39,28 @@ bool taken(const fs::path &from, const fs::path &to) {
     return fs::exists(to) && !fs::equivalent(from, to);
 }
 
-// Moves a note file and its history file together.
+// Hidden folder beside a note that holds a copy of each saved version.
+fs::path versionsOf(const fs::path &note) {
+    return note.parent_path() /
+           fs::u8path(".versions-" + note.filename().u8string());
+}
+
+// Moves a note file, its history and its versions together.
 void relocate(const fs::path &from, const fs::path &to) {
     fs::path oldLog = from, newLog = to;
     oldLog += ".history";
     newLog += ".history";
     if (!fs::exists(from)) throw std::runtime_error("The note no longer exists.");
     const bool hasLog = fs::exists(oldLog);
-    if (taken(from, to) || (hasLog && fs::exists(newLog) &&
-                            !fs::equivalent(oldLog, newLog))) {
+    const fs::path oldCopies = versionsOf(from), newCopies = versionsOf(to);
+    const bool hasCopies = fs::exists(oldCopies);
+    if (taken(from, to) || (hasLog && taken(oldLog, newLog)) ||
+        (hasCopies && taken(oldCopies, newCopies))) {
         throw std::runtime_error("A note with that name already exists there.");
     }
     fs::rename(from, to);
     if (hasLog) fs::rename(oldLog, newLog);
+    if (hasCopies) fs::rename(oldCopies, newCopies);
 }
 
 }  // namespace
@@ -107,7 +116,7 @@ void NoteStore::moveFolder(const std::string &folder,
 const std::vector<std::string> &NoteStore::formats() {
     static const std::vector<std::string> list = {
         ".txt", ".note", ".md",  ".csv", ".json", ".xml", ".yaml", ".log", ".html",
-        ".cpp", ".h",   ".py",  ".java", ".js",  ".sql"};
+        ".cpp", ".h",   ".py",  ".java", ".js",  ".sql", ".sh"};
     return list;
 }
 
@@ -201,6 +210,16 @@ void NoteStore::save(const std::string &folder, const std::string &note,
     }
     fs::rename(temp, path);
 
+    // Keep a copy of this version, numbered to match its history entry.
+    const fs::path copies = versionsOf(path);
+    fs::create_directories(copies);
+    std::ofstream copy(copies / std::to_string(history(folder, note).size()),
+                       std::ios::binary | std::ios::trunc);
+    copy << text;
+    copy.close();
+    if (!copy)
+        throw std::runtime_error("Note saved, but its version copy failed: " + note);
+
     std::string cleanEditor = editor;
     for (char &c : cleanEditor) {
         if (c == '\t' || c == '\n' || c == '\r') c = ' ';
@@ -219,6 +238,25 @@ std::string NoteStore::load(const std::string &folder,
                             const std::string &note) const {
     std::ifstream in(notePath(folder, note), std::ios::binary);
     if (!in) throw std::runtime_error("Could not open note: " + note);
+    return std::string(std::istreambuf_iterator<char>(in), {});
+}
+
+fs::path NoteStore::versionsPath(const std::string &folder,
+                                 const std::string &note) const {
+    return versionsOf(notePath(folder, note));
+}
+
+bool NoteStore::hasVersion(const std::string &folder, const std::string &note,
+                           std::size_t index) const {
+    return fs::exists(versionsPath(folder, note) / std::to_string(index));
+}
+
+std::string NoteStore::loadVersion(const std::string &folder,
+                                   const std::string &note,
+                                   std::size_t index) const {
+    std::ifstream in(versionsPath(folder, note) / std::to_string(index),
+                     std::ios::binary);
+    if (!in) throw std::runtime_error("That version is not available.");
     return std::string(std::istreambuf_iterator<char>(in), {});
 }
 

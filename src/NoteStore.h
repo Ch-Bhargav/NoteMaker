@@ -51,6 +51,15 @@ public:
     std::filesystem::path pathOf(const std::string &folder,
                                  const std::string &note = "") const;
 
+    // A copy of the text is kept for each save. The index is the position in
+    // history(). Saves made before this existed have no copy.
+    std::filesystem::path versionsPath(const std::string &folder,
+                                       const std::string &note) const;
+    bool hasVersion(const std::string &folder, const std::string &note,
+                    std::size_t index) const;
+    std::string loadVersion(const std::string &folder, const std::string &note,
+                            std::size_t index) const;
+
 private:
     std::filesystem::path root_;
 
