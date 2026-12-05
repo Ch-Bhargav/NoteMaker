@@ -127,9 +127,11 @@ NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/NoteMaker_autog
 NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/main.cpp.o
 NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o
 NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/build.make
+NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Versions/A/QtPrintSupport
 NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets
 NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui
 NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore
+NoteMaker.app/Contents/MacOS/NoteMaker: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcups.tbd
 NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable NoteMaker.app/Contents/MacOS/NoteMaker"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/NoteMaker.dir/link.txt --verbose=$(VERBOSE)

@@ -393,7 +393,21 @@
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets-release.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginAdditionalTargetInfo.cmake",
-		"/opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake"
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6WidgetsVersionlessAliasTargets.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersion.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersionImpl.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake",
+		"/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake",
+		"/opt/homebrew/share/cmake/Modules/FindCups.cmake",
+		"/opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake",
+		"/opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargetsPrecheck.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets-release.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportAdditionalTargetInfo.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportPlugins.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake"
 	],
 	"CMAKE_SOURCE_DIR" : "/Users/ruddy/NoteMaker",
 	"CROSS_CONFIG" : false,
@@ -412,7 +426,14 @@
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
 	"INCLUDE_DIR" : "/Users/ruddy/NoteMaker/build/NoteMaker_autogen/include",
 	"MOC_COMPILATION_FILE" : "/Users/ruddy/NoteMaker/build/NoteMaker_autogen/mocs_compilation.cpp",
-	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB" ],
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_PRINTSUPPORT_LIB",
+		"QT_WIDGETS_LIB"
+	],
 	"MOC_DEPEND_FILTERS" : 
 	[
 		[
@@ -429,10 +450,12 @@
 		"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",
 		"/opt/homebrew/opt/qt/include/QtGui",
 		"/opt/homebrew/opt/qt/lib/QtGui.framework",
+		"/opt/homebrew/opt/qt/include/QtPrintSupport",
+		"/opt/homebrew/opt/qt/lib/QtPrintSupport.framework",
+		"/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
 		"/usr/local/include",
 		"/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1",
 		"/Library/Developer/CommandLineTools/usr/lib/clang/21/include",
-		"/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
 		"/Library/Developer/CommandLineTools/usr/include"
 	],
 	"MOC_MACRO_NAMES" : 

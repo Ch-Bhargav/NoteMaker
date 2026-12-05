@@ -1080,6 +1080,12 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/path_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/recursive_directory_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/u8path.h \
+  /opt/homebrew/opt/qt/include/QtWidgets/QFileDialog \
+  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfiledialog.h \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdir.h \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdirlisting.h \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfileinfo.h \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimezone.h \
   /opt/homebrew/opt/qt/include/QtGui/QFontDatabase \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfontdatabase.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QFontDialog \
@@ -1136,6 +1142,21 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainter.h \
   /opt/homebrew/opt/qt/include/QtGui/QPainterPath \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainterpath.h \
+  /opt/homebrew/opt/qt/include/QtGui/QPageSize \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagesize.h \
+  /opt/homebrew/opt/qt/include/QtGui/QPdfWriter \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpdfwriter.h \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagedpaintdevice.h \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagelayout.h \
+  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpageranges.h \
+  /opt/homebrew/opt/qt/include/QtPrintSupport/QPrintDialog \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprintdialog.h \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportglobal.h \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupport-config.h \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportexports.h \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qabstractprintdialog.h \
+  /opt/homebrew/opt/qt/include/QtPrintSupport/QPrinter \
+  /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprinter.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qplaintextedit.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtextedit.h \
@@ -1146,12 +1167,16 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/include/QtWidgets/QPushButton \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qpushbutton.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractbutton.h \
+  /opt/homebrew/opt/qt/include/QtCore/QSaveFile \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsavefile.h \
   /opt/homebrew/opt/qt/include/QtGui/QShortcut \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qshortcut.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QTextEdit \
   /opt/homebrew/opt/qt/include/QtGui/QTextList \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextlist.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextobject.h \
+  /opt/homebrew/opt/qt/include/QtCore/QTimer \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimer.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QToolButton \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtoolbutton.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QStackedWidget \

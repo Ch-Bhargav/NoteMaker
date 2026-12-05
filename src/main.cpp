@@ -6,6 +6,7 @@
 #include <QDate>
 #include <QDialog>
 #include <QFile>
+#include <QFileDialog>
 #include <QFontDatabase>
 #include <QFontDialog>
 #include <QHeaderView>
@@ -21,11 +22,18 @@
 #include <QMessageBox>
 #include <QPainter>
 #include <QPainterPath>
+#include <QPageSize>
+#include <QPdfWriter>
+#include <QPrintDialog>
+#include <QPrinter>
 #include <QPlainTextEdit>
 #include <QPushButton>
+#include <QSaveFile>
 #include <QShortcut>
 #include <QTextEdit>
 #include <QTextList>
+#include <memory>
+#include <QTimer>
 #include <QToolButton>
 #include <QStackedWidget>
 #include <QTextBlock>
@@ -267,6 +275,76 @@ public:
                 [this](int) { updateActions(); });
         showLibrary();
         updateActions();
+
+        // Unsaved text is copied to a draft file every few seconds.
+        draftPath = root + "/.recovery";
+        auto *timer = new QTimer(this);
+        connect(timer, &QTimer::timeout, this, [this] { writeDraft(); });
+        timer->start(3000);
+    }
+
+    // The draft holds the folder, the note name, then the unsaved content.
+    void writeDraft() {
+        if (pages->currentIndex() != 1) return;
+        if (!doc()->isModified()) {
+            if (draftWritten) dropDraft();  // for example, after Undo
+            return;
+        }
+        const QString content =
+            richNote ? rich->toHtml() : editor->toPlainText();
+        QSaveFile file(draftPath);
+        const QByteArray data =
+            (str(folder) + "\n" + str(note) + "\n" + content).toUtf8();
+        if (file.open(QIODevice::WriteOnly) && file.write(data) == data.size() &&
+            file.commit()) {
+            draftWritten = true;
+        } else {
+            status->setText("Warning: the recovery draft could not be written");
+        }
+    }
+
+    // Called once at launch, in case the app closed with unsaved text.
+    void offerRecovery() {
+        QFile file(draftPath);
+        if (!file.open(QIODevice::ReadOnly)) return;
+        const QString data = QString::fromUtf8(file.readAll());
+        file.close();
+        const QString inFolder = data.section('\n', 0, 0);
+        QString name = data.section('\n', 1, 1);
+        const QString content = data.section('\n', 2);
+        if (inFolder.isEmpty() || name.isEmpty()) return;
+
+        if (QMessageBox::question(
+                this, "Recover unsaved changes",
+                "NoteMaker closed before \"" + name + "\" in " + inFolder +
+                    " was saved. Recover the unsaved changes?",
+                QMessageBox::Yes | QMessageBox::No,
+                QMessageBox::Yes) != QMessageBox::Yes) {
+            dropDraft();
+            return;
+        }
+        guard([&] {
+            folder = inFolder.toStdString();
+            if (!store.exists(folder, name.toStdString())) {
+                // The note has gone, so rebuild it in Miscellaneous.
+                const int dot = NoteStore::hasFormat(name.toStdString())
+                                    ? name.lastIndexOf('.') : -1;
+                const QString extension = dot < 0 ? QString() : name.mid(dot);
+                const QString base = (dot < 0 ? name : name.left(dot)) + " (recovered";
+                folder = NoteStore::kMisc;
+                name = base + ")" + extension;
+                for (int i = 2; store.exists(folder, name.toStdString()); ++i)
+                    name = base + " " + QString::number(i) + ")" + extension;
+                store.save(folder, name.toStdString(), "", "Recovery");
+            }
+            openNote(name.toStdString());
+            if (pages->currentIndex() != 1) return;  // keep the draft
+            if (richNote) rich->setHtml(content);
+            else editor->setPlainText(content);
+            doc()->setModified(true);
+            draftWritten = true;
+            updateStatus();
+        });
     }
 
 protected:
@@ -281,6 +359,8 @@ protected:
 
 private:
     NoteStore store;
+    QString draftPath;
+    bool draftWritten = false;
     std::string folder, note;  // what is currently open
     QString lastAuthor;
     QStackedWidget *pages;
@@ -318,7 +398,7 @@ private:
     QAction *backAct, *newNoteAct, *newFolderAct, *newTopAct, *saveAct,
         *historyAct, *undoAct, *redoAct, *findAct, *expandAct, *collapseAct, *convertAct,
         *renameAct, *moveAct, *trashAct,
-        *searchAct;
+        *searchAct, *pdfAct, *printAct;
     QActionGroup *viewActs;
 
     // Runs an action and shows any storage error in a dialog.
@@ -383,6 +463,10 @@ private:
                            [this] { trashSelected(); });
         file->addSeparator();
         saveAct = addItem(file, "Save", QKeySequence::Save, [this] { save(); });
+        pdfAct = addItem(file, "Export as PDF...", QKeySequence("Ctrl+Alt+P"),
+                         [this] { choosePdf(); });
+        printAct = addItem(file, "Print...", QKeySequence::Print,
+                           [this] { printNote(); });
         historyAct = addItem(file, "History", QKeySequence("Ctrl+Shift+H"),
                              [this] { showHistory(); });
 
@@ -470,7 +554,8 @@ private:
         const bool movable = !editing && selectedEntry(f, n) &&
                              (!n.empty() || !isBuiltIn(f));
         for (QAction *a : {renameAct, moveAct, trashAct}) a->setEnabled(movable);
-        for (QAction *a : {saveAct, historyAct, undoAct, redoAct, findAct})
+        for (QAction *a : {saveAct, pdfAct, printAct, historyAct, undoAct,
+                           redoAct, findAct})
             a->setEnabled(editing);
         for (QAction *a : richActs) a->setEnabled(editing && richNote);
         convertAct->setEnabled(editing && !richNote);
@@ -583,6 +668,7 @@ private:
             converter.setPlainText(editor->toPlainText());
             store.save(folder, target, converter.toHtml().toStdString(), author);
             doc()->setModified(false);  // unsaved edits are in the new note
+            dropDraft();
             forwardStack.clear();
             openNote(target);
         });
@@ -1017,6 +1103,56 @@ private:
         }
     }
 
+    // A copy of what is on screen, including unsaved changes.
+    std::unique_ptr<QTextDocument> printableCopy() const {
+        if (richNote)
+            return std::unique_ptr<QTextDocument>(rich->document()->clone());
+        auto copy = std::make_unique<QTextDocument>();
+        QFont font = editor->font();
+        if (font.pointSize() > 12) font.setPointSize(12);
+        copy->setDefaultFont(font);
+        copy->setPlainText(editor->toPlainText());
+        return copy;
+    }
+
+public:
+    // Returns false if the file could not be written.
+    bool exportPdf(const QString &path) {
+        QSaveFile file(path);  // keeps any old PDF if writing fails
+        if (!file.open(QIODevice::WriteOnly)) return false;
+        {
+            QPdfWriter writer(&file);
+            writer.setPageSize(QPageSize(QPageSize::A4));
+            writer.setTitle(str(note));
+            printableCopy()->print(&writer);
+        }  // the PDF is completed when the writer closes
+        return file.commit();
+    }
+
+private:
+    void choosePdf() {
+        QString name = str(note);
+        if (NoteStore::hasFormat(note)) name.truncate(name.lastIndexOf('.'));
+        QString path = QFileDialog::getSaveFileName(
+            this, "Export as PDF",
+            QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) +
+                "/" + name + ".pdf",
+            "PDF (*.pdf)");
+        if (path.isEmpty()) return;
+        if (!path.endsWith(".pdf", Qt::CaseInsensitive)) path += ".pdf";
+        if (exportPdf(path))
+            status->setText("Exported to " + path);
+        else
+            QMessageBox::warning(this, "Error", "Could not write " + path);
+    }
+
+    void printNote() {
+        QPrinter printer(QPrinter::HighResolution);
+        printer.setDocName(str(note));
+        QPrintDialog dialog(&printer, this);
+        if (dialog.exec() == QDialog::Accepted) printableCopy()->print(&printer);
+    }
+
     // Right-click menu for the list and gallery.
     void showItemMenu(const QPoint &where) {
         updateActions();
@@ -1388,6 +1524,11 @@ private:
                             .arg(words).arg(text.size()));
     }
 
+    void dropDraft() {
+        QFile::remove(draftPath);
+        draftWritten = false;
+    }
+
     bool save() {
         const std::string author = askAuthor();
         if (author.empty()) return false;
@@ -1397,6 +1538,7 @@ private:
                 richNote ? rich->toHtml() : editor->toPlainText();
             store.save(folder, note, content.toStdString(), author);
             doc()->setModified(false);
+            dropDraft();
             updateTitle();
             saved = true;
         });
@@ -1413,6 +1555,7 @@ private:
         if (answer == QMessageBox::Save) return save();
         if (answer != QMessageBox::Discard) return false;
         doc()->setModified(false);
+        dropDraft();
         return true;
     }
 
@@ -1485,25 +1628,6 @@ int main(int argc, char *argv[]) {
         QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) +
         "/NoteMakerLibrary");
     window.show();
+    window.offerRecovery();
     return app.exec();
 }
-Commit at 2026-05-03T10:19:37.581495
-Commit at 2026-09-19T16:00:40.655351
-Commit at 2026-02-09T04:01:11.731796
-Commit at 2026-07-21T03:18:59.767383
-Commit at 2026-04-30T03:14:45.798248
-Commit at 2026-03-02T04:25:40.829110
-Commit at 2026-03-01T22:08:53.859599
-Commit at 2026-03-17T11:14:11.889961
-Commit at 2026-05-05T22:59:34.919892
-Commit at 2026-06-17T20:39:36.950699
-Commit at 2026-04-07T21:18:16.981165
-Commit at 2026-07-22T16:30:25.012087
-Commit at 2026-03-19T11:07:17.041672
-Commit at 2026-10-16T03:28:40.071927
-Commit at 2026-06-14T14:52:52.102583
-Commit at 2026-06-17T10:10:53.134816
-Commit at 2026-06-18T04:37:01.164885
-Commit at 2026-01-13T09:58:29.195669
-Commit at 2026-01-01T02:18:14.229274
-Commit at 2026-11-17T14:58:48.263503

@@ -20,7 +20,6 @@ void checkName(const std::string &name) {
     }
 }
 
-
 std::string now(const char *format) {
     std::time_t t = std::time(nullptr);
     std::tm local{};
