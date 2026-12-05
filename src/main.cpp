@@ -26,6 +26,7 @@
 #include <QPdfWriter>
 #include <QPrintDialog>
 #include <QPrinter>
+#include <QProcess>
 #include <QPlainTextEdit>
 #include <QPushButton>
 #include <QSaveFile>
@@ -1133,17 +1134,33 @@ private:
     void choosePdf() {
         QString name = str(note);
         if (NoteStore::hasFormat(note)) name.truncate(name.lastIndexOf('.'));
-        QString path = QFileDialog::getSaveFileName(
-            this, "Export as PDF",
-            QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) +
-                "/" + name + ".pdf",
-            "PDF (*.pdf)");
+
+        // Qt's own save window, in place of the macOS one.
+        QFileDialog dialog(this, "Export as PDF");
+        dialog.setOption(QFileDialog::DontUseNativeDialog);
+        dialog.setAcceptMode(QFileDialog::AcceptSave);
+        dialog.setNameFilter("PDF (*.pdf)");
+        dialog.setDefaultSuffix("pdf");
+        dialog.setDirectory(QStandardPaths::writableLocation(
+            QStandardPaths::DesktopLocation));
+        dialog.selectFile(name + ".pdf");
+        if (dialog.exec() != QDialog::Accepted) return;
+        const QString path = dialog.selectedFiles().value(0);
         if (path.isEmpty()) return;
-        if (!path.endsWith(".pdf", Qt::CaseInsensitive)) path += ".pdf";
-        if (exportPdf(path))
-            status->setText("Exported to " + path);
-        else
-            QMessageBox::warning(this, "Error", "Could not write " + path);
+
+        if (!exportPdf(path)) {
+            QMessageBox::warning(this, "Export failed", "Could not write " + path);
+            return;
+        }
+        status->setText("Exported to " + path);
+        QMessageBox box(QMessageBox::Information, "PDF exported",
+                        "Saved to:\n" + path, QMessageBox::Ok, this);
+        box.setTextFormat(Qt::PlainText);
+        QPushButton *reveal =
+            box.addButton("Show in Finder", QMessageBox::ActionRole);
+        box.exec();
+        if (box.clickedButton() == reveal)
+            QProcess::startDetached("open", {"-R", path});
     }
 
     void printNote() {

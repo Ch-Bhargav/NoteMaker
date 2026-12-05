@@ -1737,21 +1737,28 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /Users/ruddy/NoteMaker/src/NoteStore.h
  /opt/homebrew/opt/qt/include/QtCore/QDate
  /opt/homebrew/opt/qt/include/QtCore/QFile
+ /opt/homebrew/opt/qt/include/QtCore/QSaveFile
  /opt/homebrew/opt/qt/include/QtCore/QSet
  /opt/homebrew/opt/qt/include/QtCore/QSettings
  /opt/homebrew/opt/qt/include/QtCore/QStandardPaths
+ /opt/homebrew/opt/qt/include/QtCore/QTimer
  /opt/homebrew/opt/qt/include/QtGui/QAction
  /opt/homebrew/opt/qt/include/QtGui/QActionGroup
  /opt/homebrew/opt/qt/include/QtGui/QCloseEvent
  /opt/homebrew/opt/qt/include/QtGui/QFontDatabase
+ /opt/homebrew/opt/qt/include/QtGui/QPageSize
  /opt/homebrew/opt/qt/include/QtGui/QPainter
  /opt/homebrew/opt/qt/include/QtGui/QPainterPath
+ /opt/homebrew/opt/qt/include/QtGui/QPdfWriter
  /opt/homebrew/opt/qt/include/QtGui/QShortcut
  /opt/homebrew/opt/qt/include/QtGui/QTextBlock
  /opt/homebrew/opt/qt/include/QtGui/QTextList
+ /opt/homebrew/opt/qt/include/QtPrintSupport/QPrintDialog
+ /opt/homebrew/opt/qt/include/QtPrintSupport/QPrinter
  /opt/homebrew/opt/qt/include/QtWidgets/QApplication
  /opt/homebrew/opt/qt/include/QtWidgets/QColorDialog
  /opt/homebrew/opt/qt/include/QtWidgets/QDialog
+ /opt/homebrew/opt/qt/include/QtWidgets/QFileDialog
  /opt/homebrew/opt/qt/include/QtWidgets/QFontDialog
  /opt/homebrew/opt/qt/include/QtWidgets/QHBoxLayout
  /opt/homebrew/opt/qt/include/QtWidgets/QHeaderView
@@ -1825,11 +1832,14 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdatetime.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdeadlinetimer.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdebug.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdir.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdirlisting.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qendian.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qeventloop.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qexceptionhandling.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfile.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfiledevice.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfileinfo.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qflags.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfloat16.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qforeach.h
@@ -1871,6 +1881,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrect.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrefcount.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qregularexpression.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsavefile.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qscopedpointer.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qscopeguard.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qset.h
@@ -1908,6 +1919,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtenvironmentvariables.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtextstream.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtformat_impl.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimer.h
+ /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimezone.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtmetamacros.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtnoop.h
  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtpreprocessorsupport.h
@@ -1948,10 +1961,15 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qinputdevice.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qinputmethod.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qkeysequence.h
+ /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagedpaintdevice.h
+ /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagelayout.h
+ /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpageranges.h
+ /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagesize.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpaintdevice.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainter.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainterpath.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpalette.h
+ /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpdfwriter.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpen.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpicture.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpixelformat.h
@@ -1980,6 +1998,12 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qvector2d.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qvectornd.h
  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qwindowdefs.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qabstractprintdialog.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprintdialog.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprinter.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupport-config.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportexports.h
+ /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportglobal.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractbutton.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractitemdelegate.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractitemview.h
@@ -1991,6 +2015,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcolordialog.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qdialog.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qdialogbuttonbox.h
+ /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfiledialog.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfontdialog.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qframe.h
  /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qgridlayout.h

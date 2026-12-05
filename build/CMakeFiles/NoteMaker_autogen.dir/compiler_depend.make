@@ -246,6 +246,16 @@ NoteMaker_autogen/timestamp: /Users/ruddy/NoteMaker/CMakeLists.txt \
   /opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
   /opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake \
   /opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportAdditionalTargetInfo.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersion.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersionImpl.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportPlugins.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets-release.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargetsPrecheck.cmake \
+  /opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake \
   /opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginAdditionalTargetInfo.cmake \
   /opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginConfig.cmake \
   /opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginTargets-release.cmake \
@@ -288,6 +298,7 @@ NoteMaker_autogen/timestamp: /Users/ruddy/NoteMaker/CMakeLists.txt \
   /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
   /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake \
   /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake \
+  /opt/homebrew/share/cmake/Modules/FindCups.cmake \
   /opt/homebrew/share/cmake/Modules/FindOpenGL.cmake \
   /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake \
   /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake \
@@ -332,6 +343,8 @@ NoteMaker_autogen/timestamp: /Users/ruddy/NoteMaker/CMakeLists.txt \
 /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake:
 
 /opt/homebrew/share/cmake/Modules/FindOpenGL.cmake:
+
+/opt/homebrew/share/cmake/Modules/FindCups.cmake:
 
 /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake:
 
@@ -381,6 +394,18 @@ NoteMaker_autogen/timestamp: /Users/ruddy/NoteMaker/CMakeLists.txt \
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6Widgets/Qt6QMacStylePluginConfig.cmake:
 
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargetsPrecheck.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportPlugins.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersion.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake:
+
 /opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake:
@@ -406,6 +431,8 @@ NoteMaker_autogen/timestamp: /Users/ruddy/NoteMaker/CMakeLists.txt \
 /opt/homebrew/opt/qt/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginTargets.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginConfig.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets-release.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginTargets.cmake:
 
@@ -739,6 +766,8 @@ CMakeFiles/4.5.1/CMakeSystem.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
 
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportAdditionalTargetInfo.cmake:
+
 /opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicTargetHelpers.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6DBusTools/Qt6DBusToolsConfigVersionImpl.cmake:
@@ -821,6 +850,8 @@ CMakeFiles/4.5.1/CMakeSystem.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6Core/Qt6QDarwinCalendarPermissionPluginConfig.cmake:
 
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake:
+
 /opt/homebrew/opt/qt/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake:
 
 /Users/ruddy/NoteMaker/src/main.cpp:
@@ -848,6 +879,8 @@ CMakeFiles/4.5.1/CMakeSystem.cmake:
 /opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake:
+
+/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfigVersionImpl.cmake:
 
 /opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicCMakeIncludeGuardHelpers.cmake:
 

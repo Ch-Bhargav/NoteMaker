@@ -1157,6 +1157,8 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qabstractprintdialog.h \
   /opt/homebrew/opt/qt/include/QtPrintSupport/QPrinter \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprinter.h \
+  /opt/homebrew/opt/qt/include/QtCore/QProcess \
+  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocess.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qplaintextedit.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtextedit.h \
