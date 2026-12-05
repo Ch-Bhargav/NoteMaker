@@ -35,6 +35,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -60,6 +61,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -106,6 +108,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -124,6 +127,7 @@ events:
       - "/pkg/env/global/bin/gmake"
       - "/opt/homebrew/bin/gmake"
       - "/Users/ruddy/.lmstudio/bin/gmake"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/gmake"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/gmake"
       - "/opt/homebrew/opt/qt/bin/make"
@@ -148,6 +152,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -193,6 +198,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -218,6 +224,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -262,6 +269,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -360,6 +368,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/ar"
@@ -379,6 +388,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -414,6 +424,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/ranlib"
@@ -433,6 +444,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -468,6 +480,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/strip"
@@ -487,6 +500,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -522,6 +536,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/ld"
@@ -541,6 +556,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -576,6 +592,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/nm"
@@ -595,6 +612,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -630,6 +648,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     found: "/usr/bin/objdump"
@@ -649,6 +668,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -684,6 +704,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -699,6 +720,7 @@ events:
       - "/pkg/env/global/bin/objcopy"
       - "/opt/homebrew/bin/objcopy"
       - "/Users/ruddy/.lmstudio/bin/objcopy"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/objcopy"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/objcopy"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/objcopy"
     found: false
@@ -718,6 +740,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -753,6 +776,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -768,6 +792,7 @@ events:
       - "/pkg/env/global/bin/readelf"
       - "/opt/homebrew/bin/readelf"
       - "/Users/ruddy/.lmstudio/bin/readelf"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/readelf"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/readelf"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/readelf"
     found: false
@@ -787,6 +812,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -822,6 +848,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -837,6 +864,7 @@ events:
       - "/pkg/env/global/bin/dlltool"
       - "/opt/homebrew/bin/dlltool"
       - "/Users/ruddy/.lmstudio/bin/dlltool"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/dlltool"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/dlltool"
     found: false
@@ -856,6 +884,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -891,6 +920,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -906,6 +936,7 @@ events:
       - "/pkg/env/global/bin/addr2line"
       - "/opt/homebrew/bin/addr2line"
       - "/Users/ruddy/.lmstudio/bin/addr2line"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/addr2line"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/addr2line"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/addr2line"
     found: false
@@ -925,6 +956,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -960,6 +992,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -975,6 +1008,7 @@ events:
       - "/pkg/env/global/bin/tapi"
       - "/opt/homebrew/bin/tapi"
       - "/Users/ruddy/.lmstudio/bin/tapi"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/tapi"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/tapi"
     found: false
@@ -994,6 +1028,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -1032,6 +1067,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
     searched_directories:
@@ -1057,6 +1093,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -1070,8 +1107,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp"
-      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp"
+      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6"
+      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1085,19 +1122,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp'
+        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8f373/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_8f373.dir/build.make CMakeFiles/cmTC_8f373.dir/build
-        Building CXX object CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_113f4/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_113f4.dir/build.make CMakeFiles/cmTC_113f4.dir/build
+        Building CXX object CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 21.0.0 (clang-2100.4.1.1)
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"
-         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp -target-linker-version 27033.1 -v -fcoverage-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6 -target-linker-version 27033.1 -v -fcoverage-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 21.0.0 (clang-2100.4.1.1) default target arm64-apple-darwin27.2.0
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
@@ -1111,13 +1148,13 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_8f373
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8f373.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_113f4
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_113f4.dir/link.txt --verbose=1
         Apple clang version 21.0.0 (clang-2100.4.1.1)
         Target: arm64-apple-darwin27.2.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
-         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_8f373 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_113f4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-27106.1
         BUILD 19:06:34 Oct 19 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1129,7 +1166,7 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_8f373
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_113f4
         
       exitCode: 0
   -
@@ -1175,19 +1212,19 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp']
+        ignore line: [Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8f373/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_8f373.dir/build.make CMakeFiles/cmTC_8f373.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_113f4/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_113f4.dir/build.make CMakeFiles/cmTC_113f4.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 21.0.0 (clang-2100.4.1.1)]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp -target-linker-version 27033.1 -v -fcoverage-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-aD9xIp -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx27.2.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=27.2 -fdepfile-entry=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6 -target-linker-version 27033.1 -v -fcoverage-compilation-dir=/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-prqyc6 -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 21.0.0 (clang-2100.4.1.1) default target arm64-apple-darwin27.2.0]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
@@ -1201,14 +1238,14 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_8f373]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8f373.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_113f4]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_113f4.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 21.0.0 (clang-2100.4.1.1)]
         ignore line: [Target: arm64-apple-darwin27.2.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_8f373 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_8f373 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_113f4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 27.2.0 27.2 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_113f4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
           arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1225,12 +1262,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_8f373] ==> skip value of -o
+          arg [cmTC_113f4] ==> skip value of -o
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_8f373.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_113f4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
@@ -1280,8 +1317,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-ERXiaU"
-      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-ERXiaU"
+      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-XGICXZ"
+      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-XGICXZ"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1295,15 +1332,15 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-ERXiaU'
+        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-XGICXZ'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a0be5/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_a0be5.dir/build.make CMakeFiles/cmTC_a0be5.dir/build
-        Building CXX object CMakeFiles/cmTC_a0be5.dir/src.cxx.o
-        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_a0be5.dir/src.cxx.o -MF CMakeFiles/cmTC_a0be5.dir/src.cxx.o.d -o CMakeFiles/cmTC_a0be5.dir/src.cxx.o -c /Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-ERXiaU/src.cxx
-        Linking CXX executable cmTC_a0be5
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a0be5.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_a0be5.dir/src.cxx.o -o cmTC_a0be5
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_85688/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_85688.dir/build.make CMakeFiles/cmTC_85688.dir/build
+        Building CXX object CMakeFiles/cmTC_85688.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_85688.dir/src.cxx.o -MF CMakeFiles/cmTC_85688.dir/src.cxx.o.d -o CMakeFiles/cmTC_85688.dir/src.cxx.o -c /Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-XGICXZ/src.cxx
+        Linking CXX executable cmTC_85688
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_85688.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_85688.dir/src.cxx.o -o cmTC_85688
         
       exitCode: 0
   -
@@ -1443,6 +1480,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -1607,6 +1645,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -1768,6 +1807,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -1816,8 +1856,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-3NoPSh"
-      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-3NoPSh"
+      source: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-4ONIaV"
+      binary: "/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-4ONIaV"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1831,15 +1871,15 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-3NoPSh'
+        Change Dir: '/Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-4ONIaV'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e8faa/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_e8faa.dir/build.make CMakeFiles/cmTC_e8faa.dir/build
-        Building CXX object CMakeFiles/cmTC_e8faa.dir/src.cxx.o
-        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_e8faa.dir/src.cxx.o -MF CMakeFiles/cmTC_e8faa.dir/src.cxx.o.d -o CMakeFiles/cmTC_e8faa.dir/src.cxx.o -c /Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-3NoPSh/src.cxx
-        Linking CXX executable cmTC_e8faa
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8faa.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_e8faa.dir/src.cxx.o -o cmTC_e8faa
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0fdf7/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_0fdf7.dir/build.make CMakeFiles/cmTC_0fdf7.dir/build
+        Building CXX object CMakeFiles/cmTC_0fdf7.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++17 -arch arm64 -MD -MT CMakeFiles/cmTC_0fdf7.dir/src.cxx.o -MF CMakeFiles/cmTC_0fdf7.dir/src.cxx.o.d -o CMakeFiles/cmTC_0fdf7.dir/src.cxx.o -c /Users/ruddy/NoteMaker/build/CMakeFiles/CMakeScratch/TryCompile-4ONIaV/src.cxx
+        Linking CXX executable cmTC_0fdf7
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0fdf7.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_0fdf7.dir/src.cxx.o -o cmTC_0fdf7
         
       exitCode: 0
   -
@@ -1885,6 +1925,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
@@ -1935,6 +1976,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2099,6 +2141,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2168,6 +2211,7 @@ events:
       - "/sbin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
@@ -2200,6 +2244,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2271,6 +2316,7 @@ events:
       - "/sbin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
@@ -2303,6 +2349,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2378,6 +2425,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
@@ -2423,6 +2471,7 @@ events:
       - "/pkg/env/global/bin/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/gl.h"
       - "/Users/ruddy/.lmstudio/bin/OpenGL.framework/Headers/gl.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/gl.h"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenGL.framework/Headers/gl.h"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/OpenGL.framework/Headers/gl.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/gl.h"
@@ -2465,6 +2514,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2540,6 +2590,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
@@ -2585,6 +2636,7 @@ events:
       - "/pkg/env/global/bin/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/glu.h"
       - "/Users/ruddy/.lmstudio/bin/OpenGL.framework/Headers/glu.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/OpenGL.framework/Headers/glu.h"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/OpenGL.framework/Headers/glu.h"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/OpenGL.framework/Headers/glu.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/glu.h"
@@ -2627,6 +2679,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2699,6 +2752,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
@@ -2744,6 +2798,7 @@ events:
       - "/pkg/env/global/bin/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/bin/vulkan.framework/Headers/vulkan.h"
       - "/Users/ruddy/.lmstudio/bin/vulkan.framework/Headers/vulkan.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/vulkan.framework/Headers/vulkan.h"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan.framework/Headers/vulkan.h"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/vulkan.framework/Headers/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan.framework/Headers/vulkan.h"
@@ -2788,6 +2843,7 @@ events:
       - "/pkg/env/global/bin/vulkan/vulkan.h"
       - "/opt/homebrew/bin/vulkan/vulkan.h"
       - "/Users/ruddy/.lmstudio/bin/vulkan/vulkan.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/vulkan/vulkan.h"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan/vulkan.h"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/vulkan/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan/vulkan.h"
@@ -2835,6 +2891,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -2903,6 +2960,7 @@ events:
       - "/sbin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
@@ -2929,6 +2987,7 @@ events:
       - "/sbin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
@@ -2961,6 +3020,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3034,6 +3094,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
@@ -3083,6 +3144,7 @@ events:
       - "/pkg/env/global/bin/glslc"
       - "/opt/homebrew/bin/glslc"
       - "/Users/ruddy/.lmstudio/bin/glslc"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/glslc"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/glslc"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslc"
@@ -3133,6 +3195,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3197,6 +3260,7 @@ events:
       - "/pkg/env/global/bin/"
       - "/opt/homebrew/bin/"
       - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
@@ -3246,6 +3310,7 @@ events:
       - "/pkg/env/global/bin/glslangValidator"
       - "/opt/homebrew/bin/glslangValidator"
       - "/Users/ruddy/.lmstudio/bin/glslangValidator"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/glslangValidator"
       - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/glslangValidator"
       - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslangValidator"
@@ -3296,6 +3361,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3460,6 +3526,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3620,6 +3687,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3775,6 +3843,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3922,6 +3991,439 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/ruddy/.lmstudio/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/FindCups.cmake:94 (find_path)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake:40 (include)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "path"
+    variable: "CUPS_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cups/cups.h"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt/include/"
+      - "/opt/homebrew/opt/qt/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/include/"
+      - "/opt/homebrew/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/ruddy/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/homebrew/opt/qt/include/cups.framework/Headers/cups.h"
+      - "/opt/homebrew/opt/qt/cups.framework/Headers/cups.h"
+      - "/usr/local/bin/cups.framework/Headers/cups.h"
+      - "/System/Cryptexes/App/usr/bin/cups.framework/Headers/cups.h"
+      - "/usr/bin/cups.framework/Headers/cups.h"
+      - "/bin/cups.framework/Headers/cups.h"
+      - "/usr/sbin/cups.framework/Headers/cups.h"
+      - "/sbin/cups.framework/Headers/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cups.framework/Headers/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cups.framework/Headers/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cups.framework/Headers/cups.h"
+      - "/pkg/env/global/bin/cups.framework/Headers/cups.h"
+      - "/opt/homebrew/bin/cups.framework/Headers/cups.h"
+      - "/Users/ruddy/.lmstudio/bin/cups.framework/Headers/cups.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/cups.framework/Headers/cups.h"
+      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/cups.framework/Headers/cups.h"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/cups.framework/Headers/cups.h"
+      - "/opt/homebrew/include/cups.framework/Headers/cups.h"
+      - "/opt/homebrew/cups.framework/Headers/cups.h"
+      - "/usr/local/include/cups.framework/Headers/cups.h"
+      - "/usr/local/cups.framework/Headers/cups.h"
+      - "/usr/include/cups.framework/Headers/cups.h"
+      - "/usr/cups.framework/Headers/cups.h"
+      - "/include/cups.framework/Headers/cups.h"
+      - "/usr/X11R6/include/cups.framework/Headers/cups.h"
+      - "/usr/X11R6/cups.framework/Headers/cups.h"
+      - "/usr/pkg/include/cups.framework/Headers/cups.h"
+      - "/usr/pkg/cups.framework/Headers/cups.h"
+      - "/opt/include/cups.framework/Headers/cups.h"
+      - "/opt/cups.framework/Headers/cups.h"
+      - "/sw/include/cups.framework/Headers/cups.h"
+      - "/sw/cups.framework/Headers/cups.h"
+      - "/opt/local/include/cups.framework/Headers/cups.h"
+      - "/opt/local/cups.framework/Headers/cups.h"
+      - "/usr/include/X11/cups.framework/Headers/cups.h"
+      - "/Users/ruddy/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/Network/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/System/Library/Frameworks/cups.framework/Headers/cups.h"
+      - "/opt/homebrew/opt/qt/include/cups/cups.h"
+      - "/opt/homebrew/opt/qt/cups/cups.h"
+      - "/usr/local/bin/cups/cups.h"
+      - "/System/Cryptexes/App/usr/bin/cups/cups.h"
+      - "/usr/bin/cups/cups.h"
+      - "/bin/cups/cups.h"
+      - "/usr/sbin/cups/cups.h"
+      - "/sbin/cups/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cups/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cups/cups.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cups/cups.h"
+      - "/pkg/env/global/bin/cups/cups.h"
+      - "/opt/homebrew/bin/cups/cups.h"
+      - "/Users/ruddy/.lmstudio/bin/cups/cups.h"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/cups/cups.h"
+      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/cups/cups.h"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/cups/cups.h"
+    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/ruddy/.lmstudio/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/FindCups.cmake:96 (find_library)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake:40 (include)"
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
+    mode: "library"
+    variable: "CUPS_LIBRARIES"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cups"
+    candidate_directories:
+      - "/opt/homebrew/opt/qt/lib/"
+      - "/opt/homebrew/opt/qt/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/lib/"
+      - "/opt/homebrew/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/opt/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
+      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/opt/homebrew/opt/qt/lib/"
+      - "/opt/homebrew/opt/qt/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/ruddy/.lmstudio/bin/"
+      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
+      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
+    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcups.tbd"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
+        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
+        - "/Users/ruddy/.lmstudio/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:8 (find_package)"
+    name: "Qt6PrintSupport"
+    configs:
+      -
+        filename: "Qt6PrintSupport.cps"
+        kind: "cps"
+      -
+        filename: "qt6printsupport.cps"
+        kind: "cps"
+      -
+        filename: "Qt6PrintSupportConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6printsupport-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6PrintSupport"
+      search_paths:
+        - "/opt/homebrew/opt/qt/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/Qt6PrintSupportConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/qt6printsupport-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6PrintSupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib64/cps/qt6printsupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib/cps/Qt6PrintSupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib/cps/qt6printsupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/share/cps/Qt6PrintSupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/share/cps/qt6printsupport.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt/lib/cmake/qt6printsupport-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportPrivate/Qt6PrintSupportConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportPrivate/qt6printsupport-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
+      ENV{PATH}:
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -3957,6 +4459,10 @@ events:
     components:
       -
         name: "Widgets"
+        required: true
+        found: false
+      -
+        name: "PrintSupport"
         required: true
         found: false
     configs:
@@ -6999,6 +7505,7 @@ events:
         - "/pkg/env/global/bin"
         - "/opt/homebrew/bin"
         - "/Users/ruddy/.lmstudio/bin"
+        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
         - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
         - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
         - "/Users/ruddy/.lmstudio/bin"
@@ -7030,440 +7537,4 @@ events:
         - "/opt/homebrew/lib/cmake/Qt6"
         - "/opt/homebrew/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
         - "/opt/homebrew/lib/cmake/Qt6/3rdparty/kwin"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCups.cmake:94 (find_path)"
-      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
-      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake:40 (include)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
-      - "CMakeLists.txt:6 (find_package)"
-    mode: "path"
-    variable: "CUPS_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "FIRST"
-      SearchAppBundle: "FIRST"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "cups/cups.h"
-    candidate_directories:
-      - "/opt/homebrew/opt/qt/include/"
-      - "/opt/homebrew/opt/qt/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
-      - "/pkg/env/global/bin/"
-      - "/opt/homebrew/bin/"
-      - "/Users/ruddy/.lmstudio/bin/"
-      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
-      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/include/"
-      - "/opt/homebrew/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/sw/include/"
-      - "/sw/"
-      - "/opt/local/include/"
-      - "/opt/local/"
-      - "/usr/include/X11/"
-      - "/Users/ruddy/Library/Frameworks/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/Network/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    searched_directories:
-      - "/opt/homebrew/opt/qt/include/cups.framework/Headers/cups.h"
-      - "/opt/homebrew/opt/qt/cups.framework/Headers/cups.h"
-      - "/usr/local/bin/cups.framework/Headers/cups.h"
-      - "/System/Cryptexes/App/usr/bin/cups.framework/Headers/cups.h"
-      - "/usr/bin/cups.framework/Headers/cups.h"
-      - "/bin/cups.framework/Headers/cups.h"
-      - "/usr/sbin/cups.framework/Headers/cups.h"
-      - "/sbin/cups.framework/Headers/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cups.framework/Headers/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cups.framework/Headers/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cups.framework/Headers/cups.h"
-      - "/pkg/env/global/bin/cups.framework/Headers/cups.h"
-      - "/opt/homebrew/bin/cups.framework/Headers/cups.h"
-      - "/Users/ruddy/.lmstudio/bin/cups.framework/Headers/cups.h"
-      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/cups.framework/Headers/cups.h"
-      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/cups.framework/Headers/cups.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/cups.framework/Headers/cups.h"
-      - "/opt/homebrew/include/cups.framework/Headers/cups.h"
-      - "/opt/homebrew/cups.framework/Headers/cups.h"
-      - "/usr/local/include/cups.framework/Headers/cups.h"
-      - "/usr/local/cups.framework/Headers/cups.h"
-      - "/usr/include/cups.framework/Headers/cups.h"
-      - "/usr/cups.framework/Headers/cups.h"
-      - "/include/cups.framework/Headers/cups.h"
-      - "/usr/X11R6/include/cups.framework/Headers/cups.h"
-      - "/usr/X11R6/cups.framework/Headers/cups.h"
-      - "/usr/pkg/include/cups.framework/Headers/cups.h"
-      - "/usr/pkg/cups.framework/Headers/cups.h"
-      - "/opt/include/cups.framework/Headers/cups.h"
-      - "/opt/cups.framework/Headers/cups.h"
-      - "/sw/include/cups.framework/Headers/cups.h"
-      - "/sw/cups.framework/Headers/cups.h"
-      - "/opt/local/include/cups.framework/Headers/cups.h"
-      - "/opt/local/cups.framework/Headers/cups.h"
-      - "/usr/include/X11/cups.framework/Headers/cups.h"
-      - "/Users/ruddy/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Library/Developer/CommandLineTools/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/Network/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/System/Library/Frameworks/cups.framework/Headers/cups.h"
-      - "/opt/homebrew/opt/qt/include/cups/cups.h"
-      - "/opt/homebrew/opt/qt/cups/cups.h"
-      - "/usr/local/bin/cups/cups.h"
-      - "/System/Cryptexes/App/usr/bin/cups/cups.h"
-      - "/usr/bin/cups/cups.h"
-      - "/bin/cups/cups.h"
-      - "/usr/sbin/cups/cups.h"
-      - "/sbin/cups/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cups/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cups/cups.h"
-      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cups/cups.h"
-      - "/pkg/env/global/bin/cups/cups.h"
-      - "/opt/homebrew/bin/cups/cups.h"
-      - "/Users/ruddy/.lmstudio/bin/cups/cups.h"
-      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/cups/cups.h"
-      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/cups/cups.h"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/cups/cups.h"
-    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/opt/homebrew/opt/qt"
-      ENV{PATH}:
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/opt/homebrew/bin"
-        - "/Users/ruddy/.lmstudio/bin"
-        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
-        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
-        - "/Users/ruddy/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/opt/homebrew/share/cmake/Modules/FindCups.cmake:96 (find_library)"
-      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
-      - "/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake:40 (include)"
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
-      - "CMakeLists.txt:6 (find_package)"
-    mode: "library"
-    variable: "CUPS_LIBRARIES"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "FIRST"
-      SearchAppBundle: "FIRST"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "cups"
-    candidate_directories:
-      - "/opt/homebrew/opt/qt/lib/"
-      - "/opt/homebrew/opt/qt/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/opt/homebrew/bin/"
-      - "/Users/ruddy/.lmstudio/bin/"
-      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
-      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
-      - "/opt/homebrew/lib/"
-      - "/opt/homebrew/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/opt/"
-      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/"
-      - "/Library/Developer/CommandLineTools/Library/Frameworks/"
-      - "/Library/Frameworks/"
-      - "/System/Library/Frameworks/"
-    searched_directories:
-      - "/opt/homebrew/opt/qt/lib/"
-      - "/opt/homebrew/opt/qt/"
-      - "/usr/local/bin/"
-      - "/System/Cryptexes/App/usr/bin/"
-      - "/usr/bin/"
-      - "/bin/"
-      - "/usr/sbin/"
-      - "/sbin/"
-      - "/opt/homebrew/bin/"
-      - "/Users/ruddy/.lmstudio/bin/"
-      - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts/"
-      - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim/"
-    found: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcups.tbd"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/opt/homebrew/opt/qt"
-      ENV{PATH}:
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/opt/homebrew/bin"
-        - "/Users/ruddy/.lmstudio/bin"
-        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
-        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
-        - "/Users/ruddy/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
-  -
-    kind: "find_package-v1"
-    backtrace:
-      - "/opt/homebrew/opt/qt/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
-      - "CMakeLists.txt:6 (find_package)"
-    name: "Qt6PrintSupport"
-    configs:
-      -
-        filename: "Qt6PrintSupport.cps"
-        kind: "cps"
-      -
-        filename: "qt6printsupport.cps"
-        kind: "cps"
-      -
-        filename: "Qt6PrintSupportConfig.cmake"
-        kind: "cmake"
-      -
-        filename: "qt6printsupport-config.cmake"
-        kind: "cmake"
-    version_request:
-      exact: false
-    settings:
-      required: "optional"
-      quiet: false
-      global: false
-      policy_scope: true
-      bypass_provider: false
-      names:
-        - "Qt6PrintSupport"
-      search_paths:
-        - "/opt/homebrew/opt/qt/lib/cmake"
-      path_suffixes:
-        - ""
-      paths:
-        CMAKE_FIND_USE_CMAKE_PATH: false
-        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-        CMAKE_FIND_USE_INSTALL_PREFIX: true
-        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
-        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
-        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
-        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
-    candidates:
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/Qt6PrintSupportConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/qt6printsupport-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6PrintSupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib64/cps/qt6printsupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib/cps/Qt6PrintSupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/lib/cps/qt6printsupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/share/cps/Qt6PrintSupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/Users/ruddy/NoteMaker/build/CMakeFiles/pkgRedirects/share/cps/qt6printsupport.cps"
-        mode: "cps"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/opt/qt/lib/cmake/qt6printsupport-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportPrivate/Qt6PrintSupportConfig.cmake"
-        mode: "config"
-        reason: "no_exist"
-      -
-        path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupportPrivate/qt6printsupport-config.cmake"
-        mode: "config"
-        reason: "no_exist"
-    found:
-      path: "/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportConfig.cmake"
-      mode: "config"
-      version: "6.12.1"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/opt/homebrew/opt/qt"
-      ENV{PATH}:
-        - "/usr/local/bin"
-        - "/System/Cryptexes/App/usr/bin"
-        - "/usr/bin"
-        - "/bin"
-        - "/usr/sbin"
-        - "/sbin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
-        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
-        - "/pkg/env/global/bin"
-        - "/opt/homebrew/bin"
-        - "/Users/ruddy/.lmstudio/bin"
-        - "/Users/ruddy/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts"
-        - "/Users/ruddy/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand"
-        - "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/copilot-shim"
-        - "/Users/ruddy/.lmstudio/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/opt/homebrew"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-        - "/sw"
-        - "/opt/local"
-      CMAKE_SYSTEM_FRAMEWORK_PATH:
-        - "~/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Developer/CommandLineTools/Library/Frameworks"
-        - "/Library/Frameworks"
-        - "/Network/Library/Frameworks"
-        - "/System/Library/Frameworks"
 ...

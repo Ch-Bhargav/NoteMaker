@@ -1,0 +1,85 @@
+#include "MainWindow.h"
+
+MainWindow::MainWindow(const QString &root)
+    : store(root.toStdString()) {
+    setWindowTitle("NoteMaker");
+    resize(960, 640);
+    restoreGeometry(
+        QSettings("NoteMaker", "NoteMaker").value("geometry").toByteArray());
+    pages = new QStackedWidget;
+    auto *layout = new QVBoxLayout(this);
+    layout->setContentsMargins(16, 12, 16, 12);
+    layout->setSpacing(8);
+    navBar = new QToolBar;
+    layout->addWidget(navBar);
+    terminal = new TerminalPanel;
+    terminal->setDirectory(root);
+    terminal->hide();
+    auto *splitter = new QSplitter(Qt::Vertical);
+    splitter->addWidget(pages);
+    splitter->addWidget(terminal);
+    splitter->setStretchFactor(0, 3);
+    splitter->setStretchFactor(1, 2);
+    splitter->setChildrenCollapsible(false);
+    layout->addWidget(splitter, 1);
+    buildLibrary();
+    buildEditor();
+    buildGallery();
+    galleryMode = QSettings("NoteMaker", "NoteMaker").value("gallery").toBool();
+    seedTemplates();
+    buildMenuBar(layout);
+    buildFormatBar();
+    loadFont();
+    connect(pages, &QStackedWidget::currentChanged, this,
+            [this](int) { updateActions(); });
+    showLibrary();
+    updateActions();
+
+    // Unsaved text is copied to a draft file every few seconds.
+    draftPath = root + "/.recovery";
+    auto *timer = new QTimer(this);
+    connect(timer, &QTimer::timeout, this, [this] { writeDraft(); });
+    timer->start(3000);
+}
+
+void MainWindow::closeEvent(QCloseEvent *event) {
+    if (pages->currentIndex() == 1 && !mayLeaveNote()) event->ignore();
+    else event->accept();
+    if (event->isAccepted()) {
+        QSettings("NoteMaker", "NoteMaker")
+            .setValue("geometry", saveGeometry());
+    }
+}
+
+QString MainWindow::askName(const QString &heading) {
+    bool ok = false;
+    const QString name = QInputDialog::getText(
+        this, heading, "Name:", QLineEdit::Normal, "", &ok).trimmed();
+    return ok ? name : QString();
+}
+
+// Greys out whatever does not apply to the current screen.
+void MainWindow::updateActions() {
+    const bool editing = pages->currentIndex() == 1;
+    const bool listing = pages->currentIndex() == 0;
+    const bool insideGallery =
+        pages->currentIndex() == 2 && !galleryFolder.empty();
+    for (QAction *a : {newNoteAct, newFolderAct, newTopAct})
+        a->setEnabled(!editing);
+    for (QAction *a : {expandAct, collapseAct}) a->setEnabled(listing);
+    viewActs->setEnabled(!editing);
+    std::string f, n;
+    const bool movable = !editing && selectedEntry(f, n) &&
+                         (!n.empty() || !isBuiltIn(f));
+    for (QAction *a : {renameAct, moveAct, trashAct}) a->setEnabled(movable);
+    for (QAction *a : {saveAct, pdfAct, printAct, historyAct, undoAct,
+                       redoAct, findAct})
+        a->setEnabled(editing);
+    runAct->setEnabled(editing && !runCommand("x").isEmpty());
+    for (QAction *a : richActs) a->setEnabled(editing && richNote);
+    convertAct->setEnabled(editing && !richNote);
+    for (QAction *a : richBar) a->setVisible(editing && richNote);
+    backAct->setEnabled(editing || insideGallery);
+    forwardAct->setEnabled(!forwardStack.empty());
+    homeAct->setEnabled(editing || insideGallery);
+}

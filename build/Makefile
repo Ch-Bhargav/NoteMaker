@@ -187,6 +187,174 @@ NoteMaker_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/NoteMaker_autogen/mocs_compilation.cpp.s
 .PHONY : NoteMaker_autogen/mocs_compilation.cpp.s
 
+src/EditorPage.o: src/EditorPage.cpp.o
+.PHONY : src/EditorPage.o
+
+# target to build an object file
+src/EditorPage.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.o
+.PHONY : src/EditorPage.cpp.o
+
+src/EditorPage.i: src/EditorPage.cpp.i
+.PHONY : src/EditorPage.i
+
+# target to preprocess a source file
+src/EditorPage.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.i
+.PHONY : src/EditorPage.cpp.i
+
+src/EditorPage.s: src/EditorPage.cpp.s
+.PHONY : src/EditorPage.s
+
+# target to generate assembly for a file
+src/EditorPage.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.s
+.PHONY : src/EditorPage.cpp.s
+
+src/FileActions.o: src/FileActions.cpp.o
+.PHONY : src/FileActions.o
+
+# target to build an object file
+src/FileActions.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/FileActions.cpp.o
+.PHONY : src/FileActions.cpp.o
+
+src/FileActions.i: src/FileActions.cpp.i
+.PHONY : src/FileActions.i
+
+# target to preprocess a source file
+src/FileActions.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/FileActions.cpp.i
+.PHONY : src/FileActions.cpp.i
+
+src/FileActions.s: src/FileActions.cpp.s
+.PHONY : src/FileActions.s
+
+# target to generate assembly for a file
+src/FileActions.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/FileActions.cpp.s
+.PHONY : src/FileActions.cpp.s
+
+src/Formatting.o: src/Formatting.cpp.o
+.PHONY : src/Formatting.o
+
+# target to build an object file
+src/Formatting.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o
+.PHONY : src/Formatting.cpp.o
+
+src/Formatting.i: src/Formatting.cpp.i
+.PHONY : src/Formatting.i
+
+# target to preprocess a source file
+src/Formatting.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Formatting.cpp.i
+.PHONY : src/Formatting.cpp.i
+
+src/Formatting.s: src/Formatting.cpp.s
+.PHONY : src/Formatting.s
+
+# target to generate assembly for a file
+src/Formatting.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Formatting.cpp.s
+.PHONY : src/Formatting.cpp.s
+
+src/History.o: src/History.cpp.o
+.PHONY : src/History.o
+
+# target to build an object file
+src/History.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/History.cpp.o
+.PHONY : src/History.cpp.o
+
+src/History.i: src/History.cpp.i
+.PHONY : src/History.i
+
+# target to preprocess a source file
+src/History.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/History.cpp.i
+.PHONY : src/History.cpp.i
+
+src/History.s: src/History.cpp.s
+.PHONY : src/History.s
+
+# target to generate assembly for a file
+src/History.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/History.cpp.s
+.PHONY : src/History.cpp.s
+
+src/Library.o: src/Library.cpp.o
+.PHONY : src/Library.o
+
+# target to build an object file
+src/Library.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Library.cpp.o
+.PHONY : src/Library.cpp.o
+
+src/Library.i: src/Library.cpp.i
+.PHONY : src/Library.i
+
+# target to preprocess a source file
+src/Library.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Library.cpp.i
+.PHONY : src/Library.cpp.i
+
+src/Library.s: src/Library.cpp.s
+.PHONY : src/Library.s
+
+# target to generate assembly for a file
+src/Library.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Library.cpp.s
+.PHONY : src/Library.cpp.s
+
+src/MainWindow.o: src/MainWindow.cpp.o
+.PHONY : src/MainWindow.o
+
+# target to build an object file
+src/MainWindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/MainWindow.cpp.o
+.PHONY : src/MainWindow.cpp.o
+
+src/MainWindow.i: src/MainWindow.cpp.i
+.PHONY : src/MainWindow.i
+
+# target to preprocess a source file
+src/MainWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/MainWindow.cpp.i
+.PHONY : src/MainWindow.cpp.i
+
+src/MainWindow.s: src/MainWindow.cpp.s
+.PHONY : src/MainWindow.s
+
+# target to generate assembly for a file
+src/MainWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/MainWindow.cpp.s
+.PHONY : src/MainWindow.cpp.s
+
+src/Menus.o: src/Menus.cpp.o
+.PHONY : src/Menus.o
+
+# target to build an object file
+src/Menus.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Menus.cpp.o
+.PHONY : src/Menus.cpp.o
+
+src/Menus.i: src/Menus.cpp.i
+.PHONY : src/Menus.i
+
+# target to preprocess a source file
+src/Menus.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Menus.cpp.i
+.PHONY : src/Menus.cpp.i
+
+src/Menus.s: src/Menus.cpp.s
+.PHONY : src/Menus.s
+
+# target to generate assembly for a file
+src/Menus.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Menus.cpp.s
+.PHONY : src/Menus.cpp.s
+
 src/NoteStore.o: src/NoteStore.cpp.o
 .PHONY : src/NoteStore.o
 
@@ -210,6 +378,54 @@ src/NoteStore.s: src/NoteStore.cpp.s
 src/NoteStore.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.s
 .PHONY : src/NoteStore.cpp.s
+
+src/Theme.o: src/Theme.cpp.o
+.PHONY : src/Theme.o
+
+# target to build an object file
+src/Theme.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Theme.cpp.o
+.PHONY : src/Theme.cpp.o
+
+src/Theme.i: src/Theme.cpp.i
+.PHONY : src/Theme.i
+
+# target to preprocess a source file
+src/Theme.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Theme.cpp.i
+.PHONY : src/Theme.cpp.i
+
+src/Theme.s: src/Theme.cpp.s
+.PHONY : src/Theme.s
+
+# target to generate assembly for a file
+src/Theme.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Theme.cpp.s
+.PHONY : src/Theme.cpp.s
+
+src/Tools.o: src/Tools.cpp.o
+.PHONY : src/Tools.o
+
+# target to build an object file
+src/Tools.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Tools.cpp.o
+.PHONY : src/Tools.cpp.o
+
+src/Tools.i: src/Tools.cpp.i
+.PHONY : src/Tools.i
+
+# target to preprocess a source file
+src/Tools.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Tools.cpp.i
+.PHONY : src/Tools.cpp.i
+
+src/Tools.s: src/Tools.cpp.s
+.PHONY : src/Tools.s
+
+# target to generate assembly for a file
+src/Tools.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Tools.cpp.s
+.PHONY : src/Tools.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -249,9 +465,36 @@ help:
 	@echo "... NoteMaker_autogen/mocs_compilation.o"
 	@echo "... NoteMaker_autogen/mocs_compilation.i"
 	@echo "... NoteMaker_autogen/mocs_compilation.s"
+	@echo "... src/EditorPage.o"
+	@echo "... src/EditorPage.i"
+	@echo "... src/EditorPage.s"
+	@echo "... src/FileActions.o"
+	@echo "... src/FileActions.i"
+	@echo "... src/FileActions.s"
+	@echo "... src/Formatting.o"
+	@echo "... src/Formatting.i"
+	@echo "... src/Formatting.s"
+	@echo "... src/History.o"
+	@echo "... src/History.i"
+	@echo "... src/History.s"
+	@echo "... src/Library.o"
+	@echo "... src/Library.i"
+	@echo "... src/Library.s"
+	@echo "... src/MainWindow.o"
+	@echo "... src/MainWindow.i"
+	@echo "... src/MainWindow.s"
+	@echo "... src/Menus.o"
+	@echo "... src/Menus.i"
+	@echo "... src/Menus.s"
 	@echo "... src/NoteStore.o"
 	@echo "... src/NoteStore.i"
 	@echo "... src/NoteStore.s"
+	@echo "... src/Theme.o"
+	@echo "... src/Theme.i"
+	@echo "... src/Theme.s"
+	@echo "... src/Tools.o"
+	@echo "... src/Tools.i"
+	@echo "... src/Tools.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

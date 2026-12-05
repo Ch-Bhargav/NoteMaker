@@ -1,6 +1,8 @@
 CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json \
   /Users/ruddy/NoteMaker/src/main.cpp \
+  /Users/ruddy/NoteMaker/src/MainWindow.h \
+  /Users/ruddy/NoteMaker/src/Common.h \
   /opt/homebrew/opt/qt/include/QtGui/QAction \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qaction.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtguiglobal.h \
@@ -1198,6 +1200,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtablewidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtableview.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QVBoxLayout \
+  /Users/ruddy/NoteMaker/src/Editors.h \
   /Users/ruddy/NoteMaker/src/CodeAssist.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QAbstractItemView \
   /opt/homebrew/opt/qt/include/QtWidgets/QCompleter \
@@ -1221,4 +1224,6 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/select.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_select.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uuid_t.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/gethostuuid.h
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/gethostuuid.h \
+  /Users/ruddy/NoteMaker/src/Theme.h \
+  /opt/homebrew/opt/qt/include/QtGui/QIcon
