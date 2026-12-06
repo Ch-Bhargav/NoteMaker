@@ -11,6 +11,7 @@ void MainWindow::buildEditor() {
     noteTitle->setTextFormat(Qt::PlainText);
     noteTitle->setObjectName("heading");
     layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(0);
     status = new QLabel;
     status->setObjectName("status");
     status->setAlignment(Qt::AlignRight);

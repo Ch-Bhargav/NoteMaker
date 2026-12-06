@@ -16,6 +16,7 @@ NoteMaker_autogen/timestamp: \
 	/Users/ruddy/NoteMaker/src/Theme.cpp \
 	/Users/ruddy/NoteMaker/src/Theme.h \
 	/Users/ruddy/NoteMaker/src/Tools.cpp \
+	/Users/ruddy/NoteMaker/src/Versioning.cpp \
 	/Users/ruddy/NoteMaker/src/main.cpp \
 	/opt/homebrew/lib/cmake/Qt6/FindWrapAtomic.cmake \
 	/opt/homebrew/lib/cmake/Qt6/FindWrapOpenGL.cmake \
@@ -316,8 +317,6 @@ NoteMaker_autogen/timestamp: \
 	/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake \
 	/opt/homebrew/share/cmake/Modules/CMakeTestCompilerCommon.cmake \
 	/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake \
-	/opt/homebrew/share/cmake/Modules/CPack.cmake \
-	/opt/homebrew/share/cmake/Modules/CPackComponent.cmake \
 	/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake \
 	/opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake \
 	/opt/homebrew/share/cmake/Modules/CheckIncludeFileCXX.cmake \
@@ -398,5 +397,4 @@ NoteMaker_autogen/timestamp: \
 	/opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake \
 	/opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake \
 	/opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake \
-	/opt/homebrew/share/cmake/Templates/CPackConfig.cmake.in \
 	/opt/homebrew/bin/cmake

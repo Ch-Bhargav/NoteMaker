@@ -45,6 +45,25 @@ fs::path versionsOf(const fs::path &note) {
            fs::u8path(".versions-" + note.filename().u8string());
 }
 
+// Hidden folder and log beside a note that hold its commits.
+fs::path commitsOf(const fs::path &note) {
+    return note.parent_path() /
+           fs::u8path(".commits-" + note.filename().u8string());
+}
+
+fs::path commitLogOf(const fs::path &note) {
+    fs::path log = note;
+    log += ".commits";
+    return log;
+}
+
+std::string oneLine(std::string s) {
+    for (char &c : s) {
+        if (c == '\t' || c == '\n' || c == '\r') c = ' ';
+    }
+    return s;
+}
+
 // Moves a note file, its history and its versions together.
 void relocate(const fs::path &from, const fs::path &to) {
     fs::path oldLog = from, newLog = to;
@@ -54,13 +73,21 @@ void relocate(const fs::path &from, const fs::path &to) {
     const bool hasLog = fs::exists(oldLog);
     const fs::path oldCopies = versionsOf(from), newCopies = versionsOf(to);
     const bool hasCopies = fs::exists(oldCopies);
+    const fs::path oldCommitLog = commitLogOf(from), newCommitLog = commitLogOf(to);
+    const fs::path oldCommits = commitsOf(from), newCommits = commitsOf(to);
+    const bool hasCommitLog = fs::exists(oldCommitLog);
+    const bool hasCommits = fs::exists(oldCommits);
     if (taken(from, to) || (hasLog && taken(oldLog, newLog)) ||
-        (hasCopies && taken(oldCopies, newCopies))) {
+        (hasCopies && taken(oldCopies, newCopies)) ||
+        (hasCommitLog && taken(oldCommitLog, newCommitLog)) ||
+        (hasCommits && taken(oldCommits, newCommits))) {
         throw std::runtime_error("A note with that name already exists there.");
     }
     fs::rename(from, to);
     if (hasLog) fs::rename(oldLog, newLog);
     if (hasCopies) fs::rename(oldCopies, newCopies);
+    if (hasCommitLog) fs::rename(oldCommitLog, newCommitLog);
+    if (hasCommits) fs::rename(oldCommits, newCommits);
 }
 
 }  // namespace
@@ -211,14 +238,17 @@ void NoteStore::save(const std::string &folder, const std::string &note,
     fs::rename(temp, path);
 
     // Keep a copy of this version, numbered to match its history entry.
-    const fs::path copies = versionsOf(path);
-    fs::create_directories(copies);
-    std::ofstream copy(copies / std::to_string(history(folder, note).size()),
-                       std::ios::binary | std::ios::trunc);
-    copy << text;
-    copy.close();
-    if (!copy)
-        throw std::runtime_error("Note saved, but its version copy failed: " + note);
+    // Only folders under version control do this.
+    if (isVersioned(folder)) {
+        const fs::path copies = versionsOf(path);
+        fs::create_directories(copies);
+        std::ofstream copy(copies / std::to_string(history(folder, note).size()),
+                           std::ios::binary | std::ios::trunc);
+        copy << text;
+        copy.close();
+        if (!copy)
+            throw std::runtime_error("Note saved, but its version copy failed: " + note);
+    }
 
     std::string cleanEditor = editor;
     for (char &c : cleanEditor) {
@@ -281,4 +311,90 @@ std::vector<HistoryEntry> NoteStore::history(const std::string &folder,
         }
     }
     return result;
+}
+
+bool NoteStore::isVersioned(const std::string &folder) const {
+    // The folder itself, or any folder above it, carries the marker.
+    std::string path = folder.empty() ? std::string(kMisc) : folder;
+    while (true) {
+        if (fs::exists(folderPath(path) / ".vc")) return true;
+        const std::size_t slash = path.rfind('/');
+        if (slash == std::string::npos) return false;
+        path.resize(slash);
+    }
+}
+
+void NoteStore::initVersioning(const std::string &folder) {
+    const fs::path marker = folderPath(folder) / ".vc";
+    if (isVersioned(folder))
+        throw std::runtime_error("This folder already has version control.");
+    std::ofstream out(marker);
+    out << "NoteMaker version control\n";
+    out.close();
+    if (!out) throw std::runtime_error("Could not turn on version control.");
+}
+
+fs::path NoteStore::commitsPath(const std::string &folder,
+                                const std::string &note) const {
+    return commitsOf(notePath(folder, note));
+}
+
+fs::path NoteStore::commitsLogPath(const std::string &folder,
+                                   const std::string &note) const {
+    return commitLogOf(notePath(folder, note));
+}
+
+std::size_t NoteStore::commit(const std::string &folder, const std::string &note,
+                              const std::string &message,
+                              const std::string &editor) {
+    if (!isVersioned(folder))
+        throw std::runtime_error("This folder does not have version control.");
+    const fs::path path = notePath(folder, note);
+    if (!fs::exists(path)) throw std::runtime_error("Save the note before committing.");
+    const std::size_t index = commits(folder, note).size();
+
+    const fs::path dir = commitsOf(path);
+    fs::create_directories(dir);
+    std::ofstream copy(dir / std::to_string(index), std::ios::binary | std::ios::trunc);
+    copy << load(folder, note);
+    copy.close();
+    if (!copy) throw std::runtime_error("Could not write the commit: " + note);
+
+    // Remember which save this commit snapshots, so the save history can show it.
+    const long savedAs = static_cast<long>(history(folder, note).size()) - 1;
+    std::ofstream log(commitLogOf(path), std::ios::app);
+    log << now("%Y-%m-%d") << '\t' << now("%H:%M:%S") << '\t' << oneLine(editor)
+        << '\t' << oneLine(message) << '\t' << savedAs << '\n';
+    log.close();
+    if (!log) throw std::runtime_error("Could not log the commit: " + note);
+    return index;
+}
+
+std::vector<CommitEntry> NoteStore::commits(const std::string &folder,
+                                            const std::string &note) const {
+    std::vector<CommitEntry> result;
+    std::ifstream in(commitLogOf(notePath(folder, note)));
+    std::string line;
+    while (std::getline(in, line)) {
+        std::istringstream fields(line);
+        CommitEntry e;
+        if (std::getline(fields, e.date, '\t') && std::getline(fields, e.time, '\t') &&
+            std::getline(fields, e.editor, '\t')) {
+            std::getline(fields, e.message, '\t');
+            std::string saved;
+            if (std::getline(fields, saved) && !saved.empty()) {
+                try { e.save = std::stol(saved); } catch (...) {}
+            }
+            result.push_back(e);
+        }
+    }
+    return result;
+}
+
+std::string NoteStore::loadCommit(const std::string &folder, const std::string &note,
+                                  std::size_t index) const {
+    std::ifstream in(commitsOf(notePath(folder, note)) / std::to_string(index),
+                     std::ios::binary);
+    if (!in) throw std::runtime_error("That commit is not available.");
+    return std::string(std::istreambuf_iterator<char>(in), {});
 }

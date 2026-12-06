@@ -107,14 +107,17 @@ void MainWindow::dropDraft() {
 void MainWindow::showHistory() {
     guard([&] {
         const auto log = store.history(folder, note);
+        const bool versioned = store.isVersioned(folder);
+        const auto commitLog = versioned ? store.commits(folder, note)
+                                         : std::vector<CommitEntry>{};
         QDialog dialog(this);
         dialog.setWindowTitle(
             QString("Save History (%1 %2)").arg(log.size())
                 .arg(log.size() == 1 ? "entry" : "entries"));
-        dialog.resize(550, 350);
+        dialog.resize(680, 350);
 
-        auto *table = new QTableWidget(static_cast<int>(log.size()), 4);
-        table->setHorizontalHeaderLabels({"Date", "Time", "Author", "Action"});
+        auto *table = new QTableWidget(static_cast<int>(log.size()), 5);
+        table->setHorizontalHeaderLabels({"Date", "Time", "Author", "Action", "Committed"});
         table->setEditTriggers(QAbstractItemView::NoEditTriggers);
         table->horizontalHeader()->setStretchLastSection(true);
         int row = 0;
@@ -123,6 +126,15 @@ void MainWindow::showHistory() {
             table->setItem(row, 1, new QTableWidgetItem(str(e->time)));
             table->setItem(row, 2, new QTableWidgetItem(str(e->editor)));
             table->setItem(row, 3, new QTableWidgetItem(str(e->action)));
+            // Was this save committed? "-" means the folder has no version control.
+            QString committed = versioned ? "No" : "-";
+            const long position = static_cast<long>(log.rend() - e) - 1;
+            QStringList made;
+            for (std::size_t c = 0; c < commitLog.size(); ++c)
+                if (commitLog[c].save == position)
+                    made << QString("#%1 %2").arg(c + 1).arg(str(commitLog[c].message));
+            if (!made.isEmpty()) committed = "Yes: " + made.join(", ");
+            table->setItem(row, 4, new QTableWidgetItem(committed));
         }
         table->setSelectionBehavior(QAbstractItemView::SelectRows);
         table->setSelectionMode(QAbstractItemView::SingleSelection);
@@ -149,7 +161,8 @@ void MainWindow::showHistory() {
             view->setEnabled(kept);
             restore->setEnabled(kept);
             if (chosen && !kept)
-                hint->setText("No copy was kept for this older save.");
+                hint->setText(versioned ? "No copy was kept for this older save."
+                                        : "Copies are kept only in folders with version control.");
             else
                 hint->setText("Select a save to view or restore it.");
         };

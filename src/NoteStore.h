@@ -11,6 +11,14 @@ struct HistoryEntry {
     std::string action;  // "Created" or "Edited"
 };
 
+struct CommitEntry {
+    std::string date;     // YYYY-MM-DD
+    std::string time;     // HH:MM:SS
+    std::string editor;
+    std::string message;
+    long save = -1;       // position of the save it was made from in history(), or -1
+};
+
 // Folders are directories, notes are text files, and each note has a
 // <file>.history file beside it. Errors are thrown as exceptions.
 // A note name without a supported extension means a .txt file.
@@ -59,6 +67,26 @@ public:
                     std::size_t index) const;
     std::string loadVersion(const std::string &folder, const std::string &note,
                             std::size_t index) const;
+
+    // Version control is optional and per folder, like "git init". A folder
+    // with a ".vc" marker (or inside one) keeps a copy of every save and
+    // allows commits. Other folders keep only the save log.
+    bool isVersioned(const std::string &folder) const;
+    void initVersioning(const std::string &folder);  // throws if already on
+
+    // A commit is a named snapshot of the saved note. Needs version control.
+    // Returns the commit's number (its position in commits()).
+    std::size_t commit(const std::string &folder, const std::string &note,
+                       const std::string &message, const std::string &editor);
+    std::vector<CommitEntry> commits(const std::string &folder,
+                                     const std::string &note) const;
+    std::string loadCommit(const std::string &folder, const std::string &note,
+                           std::size_t index) const;
+    // Hidden files that belong to a note's commits (for trashing).
+    std::filesystem::path commitsPath(const std::string &folder,
+                                      const std::string &note) const;
+    std::filesystem::path commitsLogPath(const std::string &folder,
+                                         const std::string &note) const;
 
 private:
     std::filesystem::path root_;

@@ -83,6 +83,16 @@ void MainWindow::buildMenuBar(QVBoxLayout *layout) {
     convertAct = addItem(format, "Convert to Rich Text", QKeySequence(),
                          [this] { convertToRich(); });
 
+    QMenu *version = bar->addMenu("Version");
+    initVcAct = addItem(version, "Turn On Version Control",
+                        QKeySequence(), [this] { initVersionControl(); });
+    version->addSeparator();
+    commitAct = addItem(version, "Commit...", QKeySequence("Ctrl+K"),
+                        [this] { commitNote(); });
+    commitsAct = addItem(version, "Commits and Revert...",
+                         QKeySequence("Ctrl+Shift+K"),
+                         [this] { showCommits(); });
+
     QMenu *run = bar->addMenu("Run");
     runAct = addItem(run, "Run File", QKeySequence("Ctrl+R"),
                      [this] { runFile(); });
@@ -148,5 +158,10 @@ void MainWindow::showItemMenu(const QPoint &where) {
     menu.addActions({newNoteAct, newFolderAct});
     menu.addSeparator();
     menu.addActions({renameAct, moveAct, trashAct});
+    std::string f, n;
+    if (selectedEntry(f, n) && n.empty()) {
+        menu.addSeparator();
+        menu.addAction(initVcAct);
+    }
     menu.exec(where);
 }

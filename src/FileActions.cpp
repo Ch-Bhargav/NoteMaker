@@ -145,6 +145,10 @@ void MainWindow::trashSelected() {
             if (std::filesystem::exists(log)) trash(log);
             const auto copies = store.versionsPath(f, n);
             if (std::filesystem::exists(copies)) trash(copies);
+            const auto commitLog = store.commitsLogPath(f, n);
+            if (std::filesystem::exists(commitLog)) trash(commitLog);
+            const auto commits = store.commitsPath(f, n);
+            if (std::filesystem::exists(commits)) trash(commits);
         }
     });
     // Redraw even after an error, to show what is really on disk.

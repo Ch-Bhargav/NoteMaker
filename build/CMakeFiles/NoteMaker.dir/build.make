@@ -198,10 +198,24 @@ CMakeFiles/NoteMaker.dir/src/History.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NoteMaker.dir/src/History.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/ruddy/NoteMaker/src/History.cpp -o CMakeFiles/NoteMaker.dir/src/History.cpp.s
 
+CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o: CMakeFiles/NoteMaker.dir/flags.make
+CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o: /Users/ruddy/NoteMaker/src/Versioning.cpp
+CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o: CMakeFiles/NoteMaker.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o -MF CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o.d -o CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o -c /Users/ruddy/NoteMaker/src/Versioning.cpp
+
+CMakeFiles/NoteMaker.dir/src/Versioning.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/NoteMaker.dir/src/Versioning.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/ruddy/NoteMaker/src/Versioning.cpp > CMakeFiles/NoteMaker.dir/src/Versioning.cpp.i
+
+CMakeFiles/NoteMaker.dir/src/Versioning.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/NoteMaker.dir/src/Versioning.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/ruddy/NoteMaker/src/Versioning.cpp -o CMakeFiles/NoteMaker.dir/src/Versioning.cpp.s
+
 CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o: CMakeFiles/NoteMaker.dir/flags.make
 CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o: /Users/ruddy/NoteMaker/src/Formatting.cpp
 CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o: CMakeFiles/NoteMaker.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o -MF CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o.d -o CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o -c /Users/ruddy/NoteMaker/src/Formatting.cpp
 
 CMakeFiles/NoteMaker.dir/src/Formatting.cpp.i: cmake_force
@@ -215,7 +229,7 @@ CMakeFiles/NoteMaker.dir/src/Formatting.cpp.s: cmake_force
 CMakeFiles/NoteMaker.dir/src/Tools.cpp.o: CMakeFiles/NoteMaker.dir/flags.make
 CMakeFiles/NoteMaker.dir/src/Tools.cpp.o: /Users/ruddy/NoteMaker/src/Tools.cpp
 CMakeFiles/NoteMaker.dir/src/Tools.cpp.o: CMakeFiles/NoteMaker.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/NoteMaker.dir/src/Tools.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/NoteMaker.dir/src/Tools.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NoteMaker.dir/src/Tools.cpp.o -MF CMakeFiles/NoteMaker.dir/src/Tools.cpp.o.d -o CMakeFiles/NoteMaker.dir/src/Tools.cpp.o -c /Users/ruddy/NoteMaker/src/Tools.cpp
 
 CMakeFiles/NoteMaker.dir/src/Tools.cpp.i: cmake_force
@@ -229,7 +243,7 @@ CMakeFiles/NoteMaker.dir/src/Tools.cpp.s: cmake_force
 CMakeFiles/NoteMaker.dir/src/Theme.cpp.o: CMakeFiles/NoteMaker.dir/flags.make
 CMakeFiles/NoteMaker.dir/src/Theme.cpp.o: /Users/ruddy/NoteMaker/src/Theme.cpp
 CMakeFiles/NoteMaker.dir/src/Theme.cpp.o: CMakeFiles/NoteMaker.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/NoteMaker.dir/src/Theme.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/NoteMaker.dir/src/Theme.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NoteMaker.dir/src/Theme.cpp.o -MF CMakeFiles/NoteMaker.dir/src/Theme.cpp.o.d -o CMakeFiles/NoteMaker.dir/src/Theme.cpp.o -c /Users/ruddy/NoteMaker/src/Theme.cpp
 
 CMakeFiles/NoteMaker.dir/src/Theme.cpp.i: cmake_force
@@ -243,7 +257,7 @@ CMakeFiles/NoteMaker.dir/src/Theme.cpp.s: cmake_force
 CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o: CMakeFiles/NoteMaker.dir/flags.make
 CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o: /Users/ruddy/NoteMaker/src/NoteStore.cpp
 CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o: CMakeFiles/NoteMaker.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o -MF CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o.d -o CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o -c /Users/ruddy/NoteMaker/src/NoteStore.cpp
 
 CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.i: cmake_force
@@ -265,6 +279,7 @@ NoteMaker_OBJECTS = \
 "CMakeFiles/NoteMaker.dir/src/FileActions.cpp.o" \
 "CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.o" \
 "CMakeFiles/NoteMaker.dir/src/History.cpp.o" \
+"CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o" \
 "CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o" \
 "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o" \
 "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o" \
@@ -273,31 +288,29 @@ NoteMaker_OBJECTS = \
 # External object files for target NoteMaker
 NoteMaker_EXTERNAL_OBJECTS =
 
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/NoteMaker_autogen/mocs_compilation.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/main.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/MainWindow.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Menus.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Library.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/FileActions.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/History.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Tools.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/Theme.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/build.make
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Versions/A/QtPrintSupport
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: /opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: /opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: /opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcups.tbd
-NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0: CMakeFiles/NoteMaker.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable NoteMaker.app/Contents/MacOS/NoteMaker"
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/NoteMaker_autogen/mocs_compilation.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/main.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/MainWindow.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Menus.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Library.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/FileActions.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/EditorPage.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/History.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Formatting.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Tools.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/Theme.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/build.make
+NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Versions/A/QtPrintSupport
+NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets
+NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui
+NoteMaker.app/Contents/MacOS/NoteMaker: /opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore
+NoteMaker.app/Contents/MacOS/NoteMaker: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libcups.tbd
+NoteMaker.app/Contents/MacOS/NoteMaker: CMakeFiles/NoteMaker.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Linking CXX executable NoteMaker.app/Contents/MacOS/NoteMaker"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/NoteMaker.dir/link.txt --verbose=$(VERBOSE)
-	$(CMAKE_COMMAND) -E cmake_symlink_executable NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0 NoteMaker.app/Contents/MacOS/NoteMaker
-
-NoteMaker.app/Contents/MacOS/NoteMaker: NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0
 
 # Rule to build all files generated by this target.
 CMakeFiles/NoteMaker.dir/build: NoteMaker.app/Contents/MacOS/NoteMaker

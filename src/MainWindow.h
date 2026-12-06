@@ -6,6 +6,7 @@
 //   Library.cpp     
 //   FileActions.cpp 
 //   EditorPage.cpp  
+//   Versioning.cpp  version control: turn on, commit, revert
 //   History.cpp     
 //   Formatting.cpp  
 //   Tools.cpp       
@@ -93,10 +94,11 @@ private:
     QLineEdit *findBox, *replaceBox;
     QWidget *findBar;
     QAction *backAct, *newNoteAct, *newFolderAct, *newTopAct, *saveAct,
-        *historyAct, *undoAct, *redoAct, *findAct, *expandAct, *collapseAct, *convertAct,
+        *historyAct, *initVcAct, *commitAct, *commitsAct, *undoAct, *redoAct, *findAct, *expandAct, *collapseAct, *convertAct,
         *renameAct, *moveAct, *trashAct,
         *searchAct, *pdfAct, *printAct,
         *runAct, *terminalAct;
+    QAction *runBarAct = nullptr;  // the Run button in the top bar
     TerminalPanel *terminal;
     QActionGroup *viewActs;
     // Runs an action and shows any storage error in a dialog.
@@ -229,6 +231,10 @@ private:
     bool mayLeaveNote();
     // Every save ever logged for this note, newest first.
     void showHistory();
+    void initVersionControl();
+    void commitNote();
+    void showCommits();
+    void revertToCommit(std::size_t index);
     // Shows an old version without changing anything.
     void showVersion(std::size_t index, const HistoryEntry &entry,
                      QWidget *parent);

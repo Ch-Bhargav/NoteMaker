@@ -25,9 +25,9 @@ void MainWindow::buildSidebar() {
     sidebarBox = new QWidget;
     auto *box = new QVBoxLayout(sidebarBox);
     box->setContentsMargins(0, 0, 0, 0);
-    box->setSpacing(6);
+    box->setSpacing(0);
     auto *title = new QLabel("LIBRARY");
-    title->setObjectName("status");
+    title->setObjectName("paneTitle");
 
     auto *view = new SidebarTree;
     sidebar = view;

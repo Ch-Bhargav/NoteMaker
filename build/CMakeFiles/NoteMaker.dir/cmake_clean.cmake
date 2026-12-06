@@ -26,10 +26,11 @@ file(REMOVE_RECURSE
   "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o.d"
   "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o"
   "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o.d"
+  "CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o"
+  "CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o.d"
   "CMakeFiles/NoteMaker.dir/src/main.cpp.o"
   "CMakeFiles/NoteMaker.dir/src/main.cpp.o.d"
   "NoteMaker.app/Contents/MacOS/NoteMaker"
-  "NoteMaker.app/Contents/MacOS/NoteMaker-1.0.0"
   "NoteMaker.pdb"
 )
 

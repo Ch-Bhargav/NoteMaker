@@ -99,6 +99,7 @@ void MainWindow::buildLibrary() {
     auto *page = new QWidget;
     auto *layout = new QVBoxLayout(page);
     layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(0);
     auto *heading = new QLabel("My Library");
     heading->setObjectName("heading");
     layout->addWidget(heading);
@@ -130,6 +131,7 @@ void MainWindow::buildGallery() {
     galleryTitle->setTextFormat(Qt::PlainText);
     galleryTitle->setObjectName("heading");
     layout->setContentsMargins(0, 0, 0, 0);
+    layout->setSpacing(0);
     gallery = new QListWidget;
     gallery->setViewMode(QListView::IconMode);
     gallery->setIconSize(QSize(64, 64));

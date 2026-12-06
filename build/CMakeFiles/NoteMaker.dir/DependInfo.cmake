@@ -20,6 +20,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/ruddy/NoteMaker/src/Sidebar.cpp" "CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o" "gcc" "CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o.d"
   "/Users/ruddy/NoteMaker/src/Theme.cpp" "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o" "gcc" "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o.d"
   "/Users/ruddy/NoteMaker/src/Tools.cpp" "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o" "gcc" "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o.d"
+  "/Users/ruddy/NoteMaker/src/Versioning.cpp" "CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o" "gcc" "CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o.d"
   "/Users/ruddy/NoteMaker/src/main.cpp" "CMakeFiles/NoteMaker.dir/src/main.cpp.o" "gcc" "CMakeFiles/NoteMaker.dir/src/main.cpp.o.d"
   )
 

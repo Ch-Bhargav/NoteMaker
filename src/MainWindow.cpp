@@ -8,8 +8,8 @@ MainWindow::MainWindow(const QString &root)
         QSettings("NoteMaker", "NoteMaker").value("geometry").toByteArray());
     pages = new QStackedWidget;
     auto *layout = new QVBoxLayout(this);
-    layout->setContentsMargins(16, 12, 16, 12);
-    layout->setSpacing(8);
+    layout->setContentsMargins(0, 0, 0, 0);   // panes touch, like VS Code
+    layout->setSpacing(0);
     navBar = new QToolBar;
     layout->addWidget(navBar);
     tabBar = new QTabBar;
@@ -40,10 +40,11 @@ MainWindow::MainWindow(const QString &root)
     splitter->setStretchFactor(0, 3);
     splitter->setStretchFactor(1, 2);
     splitter->setChildrenCollapsible(false);
+    splitter->setHandleWidth(3);
     auto *right = new QWidget;
     auto *rightLayout = new QVBoxLayout(right);
     rightLayout->setContentsMargins(0, 0, 0, 0);
-    rightLayout->setSpacing(8);
+    rightLayout->setSpacing(0);
     rightLayout->addWidget(tabBar);
     rightLayout->addWidget(splitter, 1);
     auto *sideSplit = new QSplitter(Qt::Horizontal);
@@ -53,6 +54,7 @@ MainWindow::MainWindow(const QString &root)
     sideSplit->setStretchFactor(1, 1);
     sideSplit->setSizes({240, 720});
     sideSplit->setChildrenCollapsible(false);
+    sideSplit->setHandleWidth(3);
     layout->addWidget(sideSplit, 1);
     buildLibrary();
     buildEditor();
@@ -62,6 +64,11 @@ MainWindow::MainWindow(const QString &root)
     buildMenuBar(layout);
     buildFormatBar();
     navBar->insertAction(richBar.first(), sidebarAct);  // before the rich-text buttons
+    // A Run button for code files, shown only when the open file can be run.
+    runBarAct = new QAction("\u25B6 Run", this);
+    connect(runBarAct, &QAction::triggered, this, [this] { runFile(); });
+    navBar->insertAction(sidebarAct, runBarAct);
+    if (QWidget *w = navBar->widgetForAction(runBarAct)) w->setObjectName("runButton");
     sidebarAct->setText(sidebarWanted ? "Hide Sidebar" : "Show Sidebar");
     connect(pages, &QStackedWidget::currentChanged, this, [this] { applySidebar(); });
     applySidebar();
@@ -126,7 +133,11 @@ void MainWindow::updateActions() {
     for (QAction *a : {saveAct, pdfAct, printAct, historyAct, undoAct,
                        redoAct, findAct})
         a->setEnabled(editing);
+    commitAct->setEnabled(editing);
+    commitsAct->setEnabled(editing);
+    initVcAct->setEnabled(editing || (selectedEntry(f, n) && n.empty()));
     runAct->setEnabled(editing && !runCommand("x").isEmpty());
+    if (runBarAct) runBarAct->setVisible(runAct->isEnabled());
     for (QAction *a : richActs) a->setEnabled(editing && richNote);
     convertAct->setEnabled(editing && !richNote);
     for (QAction *a : richBar) a->setVisible(editing && richNote);

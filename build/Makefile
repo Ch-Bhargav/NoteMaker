@@ -65,26 +65,6 @@ CMAKE_BINARY_DIR = /Users/ruddy/NoteMaker/build
 #=============================================================================
 # Targets provided globally by CMake.
 
-# Special rule for the target package
-package: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Run CPack packaging tool..."
-	/opt/homebrew/bin/cpack --config ./CPackConfig.cmake
-.PHONY : package
-
-# Special rule for the target package
-package/fast: package
-.PHONY : package/fast
-
-# Special rule for the target package_source
-package_source:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Run CPack packaging tool for source..."
-	/opt/homebrew/bin/cpack --config ./CPackSourceConfig.cmake
-.PHONY : package_source
-
-# Special rule for the target package_source
-package_source/fast: package_source
-.PHONY : package_source/fast
-
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
@@ -104,51 +84,6 @@ rebuild_cache:
 # Special rule for the target rebuild_cache
 rebuild_cache/fast: rebuild_cache
 .PHONY : rebuild_cache/fast
-
-# Special rule for the target list_install_components
-list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\""
-.PHONY : list_install_components
-
-# Special rule for the target list_install_components
-list_install_components/fast: list_install_components
-.PHONY : list_install_components/fast
-
-# Special rule for the target install
-install: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/opt/homebrew/bin/cmake -P cmake_install.cmake
-.PHONY : install
-
-# Special rule for the target install
-install/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Install the project..."
-	/opt/homebrew/bin/cmake -P cmake_install.cmake
-.PHONY : install/fast
-
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
-
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing only the local directory..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
-
-# Special rule for the target install/strip
-install/strip: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip
-
-# Special rule for the target install/strip
-install/strip/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Installing the project stripped..."
-	/opt/homebrew/bin/cmake -DCMAKE_INSTALL_DO_STRIP=1 -P cmake_install.cmake
-.PHONY : install/strip/fast
 
 # The main all target
 all: cmake_check_build_system
@@ -227,14 +162,6 @@ NoteMaker_autogen/fast:
 test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
-
-install_prep/Unspecified: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 install_prep/Unspecified
-.PHONY : install_prep/Unspecified
-
-install_prep/all: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 install_prep/all
-.PHONY : install_prep/all
 
 NoteMaker_autogen/mocs_compilation.o: NoteMaker_autogen/mocs_compilation.cpp.o
 .PHONY : NoteMaker_autogen/mocs_compilation.o
@@ -524,6 +451,30 @@ src/Tools.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Tools.cpp.s
 .PHONY : src/Tools.cpp.s
 
+src/Versioning.o: src/Versioning.cpp.o
+.PHONY : src/Versioning.o
+
+# target to build an object file
+src/Versioning.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Versioning.cpp.o
+.PHONY : src/Versioning.cpp.o
+
+src/Versioning.i: src/Versioning.cpp.i
+.PHONY : src/Versioning.i
+
+# target to preprocess a source file
+src/Versioning.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Versioning.cpp.i
+.PHONY : src/Versioning.cpp.i
+
+src/Versioning.s: src/Versioning.cpp.s
+.PHONY : src/Versioning.s
+
+# target to generate assembly for a file
+src/Versioning.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Versioning.cpp.s
+.PHONY : src/Versioning.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -555,12 +506,6 @@ help:
 	@echo "... clean"
 	@echo "... depend"
 	@echo "... edit_cache"
-	@echo "... install"
-	@echo "... install/local"
-	@echo "... install/strip"
-	@echo "... list_install_components"
-	@echo "... package"
-	@echo "... package_source"
 	@echo "... rebuild_cache"
 	@echo "... NoteMaker_autogen"
 	@echo "... NoteMaker_autogen_timestamp_deps"
@@ -601,6 +546,9 @@ help:
 	@echo "... src/Tools.o"
 	@echo "... src/Tools.i"
 	@echo "... src/Tools.s"
+	@echo "... src/Versioning.o"
+	@echo "... src/Versioning.i"
+	@echo "... src/Versioning.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

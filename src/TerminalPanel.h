@@ -25,8 +25,10 @@ public:
         const QFont mono = QFontDatabase::systemFont(QFontDatabase::FixedFont);
         auto *layout = new QVBoxLayout(this);
         layout->setContentsMargins(0, 0, 0, 0);
+        layout->setSpacing(0);
 
         auto *top = new QHBoxLayout;
+        top->setContentsMargins(10, 4, 10, 4);
         where = new QLabel;
         where->setObjectName("status");
         where->setTextFormat(Qt::PlainText);
