@@ -5,200 +5,299 @@ on:
   push:
     tags:
       - "v*"
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: notemaker-release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  QT_VERSION: "6.12.1"
+  BUILD_TYPE: Release
 
 jobs:
 
-  # ----------------------------------
-  # macOS ARM64
-  # ----------------------------------
+  # ==========================================
+  # macOS - Apple Silicon
+  # ==========================================
 
   macos-arm64:
     name: macOS Apple Silicon
-    runs-on: macos-14
+    runs-on: macos-15
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
 
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: "6.12.1"
-          host: mac
-          target: desktop
-          arch: clang_arm64
-          cache: true
-
-      - name: Configure
-        run: |
-          cmake -S . -B build \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
-            -DCMAKE_BUILD_TYPE=Release
-
-      - name: Build
-        run: cmake --build build --config Release -j4
-
-      - name: Deploy Qt
-        run: |
-          APP="build/NoteMaker.app"
-          DEPLOY=$(find "$QT_ROOT_DIR" -name macdeployqt -type f | head -1)
-          "$DEPLOY" "$APP" -dmg
-
-      - name: Rename DMG
-        run: |
-          mv build/NoteMaker.dmg \
-            NoteMaker-macos-arm64.dmg
-
-      - name: Upload
-        uses: actions/upload-artifact@v4
-        with:
-          name: macos-arm64
-          path: NoteMaker-macos-arm64.dmg
-
-  # ----------------------------------
-  # macOS Intel
-  # ----------------------------------
-
-  macos-intel:
-    name: macOS Intel
-    runs-on: macos-13
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Install Qt
-        uses: jurplel/install-qt-action@v4
-        with:
-          version: "6.12.1"
+          version: ${{ env.QT_VERSION }}
           host: mac
           target: desktop
           arch: clang_64
-          cache: true
+          setup-python: false
 
-      - name: Configure
+      - name: Configure CMake
         run: |
           cmake -S . -B build \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
-            -DCMAKE_BUILD_TYPE=Release
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
 
-      - name: Build
-        run: cmake --build build --config Release -j4
-
-      - name: Deploy Qt
+      - name: Build NoteMaker
         run: |
-          APP="build/NoteMaker.app"
-          DEPLOY=$(find "$QT_ROOT_DIR" -name macdeployqt -type f | head -1)
-          "$DEPLOY" "$APP" -dmg
+          cmake --build build --config Release --parallel 3
 
-      - name: Rename DMG
+      - name: Package macOS application
         run: |
-          mv build/NoteMaker.dmg \
-            NoteMaker-macos-x64.dmg
+          mkdir -p dist
 
-      - name: Upload
+          macdeployqt build/NoteMaker.app \
+            -dmg \
+            -always-overwrite
+
+          DMG_PATH="$(find . -type f -name '*.dmg' -print -quit)"
+
+          if [ -z "$DMG_PATH" ]; then
+            echo "DMG file was not generated."
+            exit 1
+          fi
+
+          cp "$DMG_PATH" dist/NoteMaker-macOS-AppleSilicon.dmg
+
+      - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: macos-x64
-          path: NoteMaker-macos-x64.dmg
+          name: notemaker-macos-arm64
+          path: dist/*
+          if-no-files-found: error
 
-  # ----------------------------------
-  # Linux
-  # ----------------------------------
 
-  linux:
-    name: Linux AppImage and DEB
-    runs-on: ubuntu-22.04
+  # ==========================================
+  # macOS - Intel
+  # ==========================================
+
+  macos-intel:
+    name: macOS Intel
+    runs-on: macos-15-intel
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Install dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            build-essential \
-            cmake \
-            ninja-build \
-            libfuse2 \
-            file
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
 
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: "6.12.1"
-          host: linux
+          version: ${{ env.QT_VERSION }}
+          host: mac
           target: desktop
-          arch: gcc_64
-          cache: true
+          arch: clang_64
+          setup-python: false
 
-      - name: Configure
+      - name: Configure CMake
         run: |
           cmake -S . -B build \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
-            -DCMAKE_BUILD_TYPE=Release
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
 
-      - name: Build
-        run: cmake --build build --config Release -j4
-
-      - name: Build DEB
+      - name: Build NoteMaker
         run: |
-          cd build
-          cpack -G DEB
-          cd ..
+          cmake --build build --config Release --parallel 3
 
-          mv build/NoteMaker-*.deb \
-            NoteMaker-linux-amd64.deb
-
-      - name: Prepare AppImage
+      - name: Package macOS application
         run: |
-          mkdir -p AppDir/usr/bin
+          mkdir -p dist
+
+          macdeployqt build/NoteMaker.app \
+            -dmg \
+            -always-overwrite
+
+          DMG_PATH="$(find . -type f -name '*.dmg' -print -quit)"
+
+          if [ -z "$DMG_PATH" ]; then
+            echo "DMG file was not generated."
+            exit 1
+          fi
+
+          cp "$DMG_PATH" dist/NoteMaker-macOS-Intel.dmg
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: notemaker-macos-intel
+          path: dist/*
+          if-no-files-found: error
+
+
+  # ==========================================
+  # Linux - AppImage and DEB
+  # ==========================================
+
+  linux:
+    name: Linux AppImage and DEB
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: ${{ env.QT_VERSION }}
+          host: linux
+          target: desktop
+          arch: linux_gcc_64
+          setup-python: false
+
+      - name: Configure CMake
+        run: |
+          cmake -S . -B build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
+
+      - name: Build NoteMaker
+        run: |
+          cmake --build build --config Release --parallel 2
+
+      - name: Install into AppDir
+        run: |
+          mkdir -p AppDir
+          cmake --install build --prefix "$PWD/AppDir/usr"
+
+      - name: Create desktop entry and icon
+        run: |
           mkdir -p AppDir/usr/share/applications
-
-          cp build/NoteMaker AppDir/usr/bin/
+          mkdir -p AppDir/usr/share/icons/hicolor/scalable/apps
 
           cat > AppDir/usr/share/applications/notemaker.desktop <<'EOF'
           [Desktop Entry]
           Type=Application
           Name=NoteMaker
+          Comment=A note and code editor
           Exec=NoteMaker
-          Categories=Utility;TextEditor;
+          Icon=notemaker
+          Categories=Office;TextEditor;Development;
           Terminal=false
           EOF
 
-      - name: Deploy AppImage
+          cat > AppDir/usr/share/icons/hicolor/scalable/apps/notemaker.svg <<'EOF'
+          <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+            <rect width="256" height="256" rx="48" fill="#263449"/>
+            <rect x="54" y="40" width="148" height="176" rx="16" fill="#ffffff"/>
+            <path d="M82 88h92M82 120h92M82 152h64" stroke="#263449" stroke-width="12" stroke-linecap="round"/>
+            <path d="M166 184l28-28" stroke="#4d9de0" stroke-width="12" stroke-linecap="round"/>
+          </svg>
+          EOF
+
+      - name: Install LinuxDeploy
+        id: linuxdeploy
+        uses: miurahr/install-linuxdeploy-action@v1.8.0
+        with:
+          plugins: qt appimage
+
+      - name: Build AppImage
+        env:
+          LINUXDEPLOY: ${{ steps.linuxdeploy.outputs.linuxdeploy }}
         run: |
-          wget -q \
-            https://github.com/probonopd/linuxdeployqt/releases/download/continuous/linuxdeployqt-x86_64.AppImage \
-            -O linuxdeployqt.AppImage
+          export QMAKE="$QT_ROOT_DIR/bin/qmake"
+          export APPIMAGE_EXTRACT_AND_RUN=1
 
-          chmod +x linuxdeployqt.AppImage
+          "$LINUXDEPLOY" \
+            --appdir AppDir \
+            --desktop-file AppDir/usr/share/applications/notemaker.desktop \
+            --icon-file AppDir/usr/share/icons/hicolor/scalable/apps/notemaker.svg \
+            --plugin qt \
+            --output appimage
 
-          export QMAKE="$QT_ROOT_DIR/gcc_64/bin/qmake"
+          mkdir -p dist
 
-          ./linuxdeployqt.AppImage \
-            AppDir/usr/share/applications/notemaker.desktop \
-            -appimage \
-            -qmake="$QMAKE"
+          APPIMAGE_PATH="$(find . -maxdepth 3 -type f -name '*.AppImage' -print -quit)"
 
-          mv NoteMaker*.AppImage \
-            NoteMaker-linux-x86_64.AppImage
+          if [ -z "$APPIMAGE_PATH" ]; then
+            echo "AppImage was not generated."
+            exit 1
+          fi
 
-      - name: Upload
+          cp "$APPIMAGE_PATH" dist/NoteMaker-Linux-x86_64.AppImage
+          chmod +x dist/NoteMaker-Linux-x86_64.AppImage
+
+      - name: Build Debian package
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+
+          if [[ ! "$VERSION" =~ ^[0-9] ]]; then
+            VERSION="0.0.0"
+          fi
+
+          DEB_ROOT="$PWD/deb-root"
+
+          mkdir -p "$DEB_ROOT/opt/NoteMaker"
+          mkdir -p "$DEB_ROOT/usr/share/applications"
+          mkdir -p "$DEB_ROOT/usr/share/icons/hicolor/scalable/apps"
+          mkdir -p "$DEB_ROOT/DEBIAN"
+
+          cp -a AppDir/. "$DEB_ROOT/opt/NoteMaker/"
+
+          cat > "$DEB_ROOT/usr/share/applications/notemaker.desktop" <<'EOF'
+          [Desktop Entry]
+          Type=Application
+          Name=NoteMaker
+          Comment=A note and code editor
+          Exec=/opt/NoteMaker/AppRun
+          Icon=notemaker
+          Categories=Office;TextEditor;Development;
+          Terminal=false
+          EOF
+
+          cp AppDir/usr/share/icons/hicolor/scalable/apps/notemaker.svg \
+            "$DEB_ROOT/usr/share/icons/hicolor/scalable/apps/notemaker.svg"
+
+          cat > "$DEB_ROOT/DEBIAN/control" <<EOF
+          Package: notemaker
+          Version: $VERSION
+          Section: editors
+          Priority: optional
+          Architecture: amd64
+          Maintainer: Rudrana
+          Depends: libc6 (>= 2.39), libstdc++6, libgcc-s1, libgl1, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-xinerama0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-render-util0, libxcb-xkb1, libx11-xcb1, libfontconfig1, libfreetype6, libdbus-1-3
+          Description: NoteMaker desktop note and code editor
+           A desktop application for writing notes and editing code.
+          EOF
+
+          dpkg-deb --build --root-owner-group \
+            "$DEB_ROOT" \
+            "dist/NoteMaker-Linux-amd64.deb"
+
+      - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: linux
-          path: |
-            NoteMaker-linux-amd64.deb
-            NoteMaker-linux-x86_64.AppImage
+          name: notemaker-linux
+          path: dist/*
+          if-no-files-found: error
 
-  # ----------------------------------
-  # Windows
-  # ----------------------------------
+
+  # ==========================================
+  # Windows x64
+  # ==========================================
 
   windows:
     name: Windows x64
@@ -206,76 +305,97 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
 
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: "6.12.1"
+          version: ${{ env.QT_VERSION }}
           host: windows
           target: desktop
           arch: win64_msvc2022_64
-          cache: true
+          setup-python: false
 
-      - name: Configure
+      - name: Configure CMake
         run: |
           cmake -S . -B build `
-            -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR" `
-            -DCMAKE_BUILD_TYPE=Release
+            -DCMAKE_BUILD_TYPE=Release `
+            -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR"
 
-      - name: Build
-        run: cmake --build build --config Release --parallel 4
+      - name: Build NoteMaker
+        run: |
+          cmake --build build --config Release --parallel 2
 
-      - name: Deploy Qt
+      - name: Deploy Qt libraries
+        run: |
+          windeployqt `
+            --release `
+            --compiler-runtime `
+            --no-translations `
+            build/Release/NoteMaker.exe
+
+      - name: Package Windows application
         shell: pwsh
         run: |
-          $exe = "build/Release/NoteMaker.exe"
-          $deploy = Get-ChildItem "$env:QT_ROOT_DIR" `
-            -Filter windeployqt.exe -Recurse |
-            Select-Object -First 1
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
 
-          & $deploy.FullName --release --compiler-runtime $exe
+          $AppDirectory = "build/Release"
 
-          if ($LASTEXITCODE -ne 0) {
-            throw "windeployqt failed"
-          }
-
-      - name: Package
-        shell: pwsh
-        run: |
           Compress-Archive `
-            -Path "build/Release/*" `
-            -DestinationPath "NoteMaker-windows-x64.zip"
+            -Path "$AppDirectory/*" `
+            -DestinationPath "dist/NoteMaker-Windows-x64.zip" `
+            -Force
 
-      - name: Upload
+      - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: windows
-          path: NoteMaker-windows-x64.zip
+          name: notemaker-windows
+          path: dist/*
+          if-no-files-found: error
 
-  # ----------------------------------
+
+  # ==========================================
   # Publish GitHub Release
-  # ----------------------------------
+  # ==========================================
 
-  publish:
-    name: Publish Release
+  release:
+    name: Publish GitHub Release
+    runs-on: ubuntu-latest
+
+    if: startsWith(github.ref, 'refs/tags/v')
+
     needs:
       - macos-arm64
       - macos-intel
       - linux
       - windows
 
-    runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
-      - name: Download artifacts
+      - name: Download all build artifacts
         uses: actions/download-artifact@v4
         with:
           path: release-assets
           merge-multiple: true
 
+      - name: Verify release assets
+        run: |
+          echo "Release assets:"
+          ls -lh release-assets
+
+          test -n "$(find release-assets -maxdepth 1 -type f -print -quit)"
+
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.ref_name }}
           generate_release_notes: true
+          fail_on_unmatched_files: true
           files: release-assets/*
