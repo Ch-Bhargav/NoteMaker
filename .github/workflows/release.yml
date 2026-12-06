@@ -312,14 +312,24 @@ jobs:
         with:
           python-version: "3.12"
 
+      # - name: Install Qt
+      #   uses: jurplel/install-qt-action@v4
+      #   with:
+      #     version: ${{ env.QT_VERSION }}
+      #     host: windows
+      #     target: desktop
+      #     arch: win64_msvc2022_64
+      #     setup-python: false
+
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: ${{ env.QT_VERSION }}
+          version: "6.12.1"
           host: windows
           target: desktop
           arch: win64_msvc2022_64
           setup-python: false
+          aqtsource: git+https://github.com/miurahr/aqtinstall.git@076e1659807d0b362a3ed684d54c2e9c775eb9c7
 
       - name: Configure CMake
         run: |
