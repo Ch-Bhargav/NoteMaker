@@ -40,8 +40,33 @@ jobs:
           target: desktop
           arch: clang_64
 
-      - name: Clean previous build
-        run: rm -rf build
+      # - name: Clean previous build
+      #   run: rm -rf build
+      - name: Reset CMake build directory
+        shell: bash
+        run: |
+          echo "Removing old CMake configuration..."
+
+          rm -rf build
+          rm -rf CMakeFiles
+          rm -f CMakeCache.txt
+          rm -f cmake_install.cmake
+
+          mkdir -p build
+
+          if [ -f build/CMakeCache.txt ]; then
+            echo "Unexpected CMake cache detected."
+            exit 1
+          fi
+
+      - name: Configure CMake
+        shell: bash
+        run: |
+          cmake -S "$GITHUB_WORKSPACE" \
+            -B "$GITHUB_WORKSPACE/build" \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
+            -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
 
       - name: Verify Qt
         run: |
