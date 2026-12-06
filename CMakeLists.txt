@@ -12,6 +12,7 @@ add_executable(NoteMaker MACOSX_BUNDLE
     src/MainWindow.cpp
     src/Menus.cpp
     src/Library.cpp
+    src/Sidebar.cpp
     src/FileActions.cpp
     src/EditorPage.cpp
     src/History.cpp

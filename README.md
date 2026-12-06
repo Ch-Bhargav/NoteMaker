@@ -19,6 +19,7 @@ Notes are stored in `~/Documents/NoteMakerLibrary`.
 | `MainWindow.h` / `.cpp` | The window class and its setup |
 | `Menus.cpp` | Menu bar and right-click menu |
 | `Library.cpp` | List and gallery views, navigation, new notes and folders |
+| `Sidebar.cpp` | The explorer sidebar on the left |
 | `FileActions.cpp` | Rename, move, trash, library search |
 | `EditorPage.cpp` | Tabs, open, save, find and replace |
 | `History.cpp` | Save history, versions, auto-recovery |

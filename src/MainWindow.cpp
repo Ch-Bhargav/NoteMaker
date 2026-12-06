@@ -18,7 +18,7 @@ MainWindow::MainWindow(const QString &root)
     tabBar->setDrawBase(false);
     tabBar->setElideMode(Qt::ElideRight);
     tabBar->hide();
-    layout->addWidget(tabBar);
+    buildSidebar();
     connect(tabBar, &QTabBar::currentChanged, this, [this](int i) {
         if (!switching && i >= 0 && i < static_cast<int>(tabs.size()))
             selectTab(i);
@@ -40,7 +40,20 @@ MainWindow::MainWindow(const QString &root)
     splitter->setStretchFactor(0, 3);
     splitter->setStretchFactor(1, 2);
     splitter->setChildrenCollapsible(false);
-    layout->addWidget(splitter, 1);
+    auto *right = new QWidget;
+    auto *rightLayout = new QVBoxLayout(right);
+    rightLayout->setContentsMargins(0, 0, 0, 0);
+    rightLayout->setSpacing(8);
+    rightLayout->addWidget(tabBar);
+    rightLayout->addWidget(splitter, 1);
+    auto *sideSplit = new QSplitter(Qt::Horizontal);
+    sideSplit->addWidget(sidebarBox);
+    sideSplit->addWidget(right);
+    sideSplit->setStretchFactor(0, 0);
+    sideSplit->setStretchFactor(1, 1);
+    sideSplit->setSizes({240, 720});
+    sideSplit->setChildrenCollapsible(false);
+    layout->addWidget(sideSplit, 1);
     buildLibrary();
     buildEditor();
     buildGallery();
@@ -48,6 +61,12 @@ MainWindow::MainWindow(const QString &root)
     seedTemplates();
     buildMenuBar(layout);
     buildFormatBar();
+    navBar->insertAction(richBar.first(), sidebarAct);  // before the rich-text buttons
+    sidebarAct->setText(sidebarWanted ? "Hide Sidebar" : "Show Sidebar");
+    connect(pages, &QStackedWidget::currentChanged, this, [this] { applySidebar(); });
+    applySidebar();
+    connect(qApp, &QApplication::focusChanged, this,
+            [this](QWidget *, QWidget *) { updateActions(); });
     loadFont();
     connect(pages, &QStackedWidget::currentChanged, this,
             [this](int) { updateActions(); });
@@ -59,6 +78,11 @@ MainWindow::MainWindow(const QString &root)
     auto *timer = new QTimer(this);
     connect(timer, &QTimer::timeout, this, [this] { writeDraft(); });
     timer->start(3000);
+}
+
+// Stops focus changes from reaching a window that is being torn down.
+MainWindow::~MainWindow() {
+    disconnect(qApp, nullptr, this, nullptr);
 }
 
 void MainWindow::closeEvent(QCloseEvent *event) {
@@ -89,12 +113,12 @@ void MainWindow::updateActions() {
     const bool listing = pages->currentIndex() == 0;
     const bool insideGallery =
         pages->currentIndex() == 2 && !galleryFolder.empty();
-    for (QAction *a : {newNoteAct, newFolderAct, newTopAct})
-        a->setEnabled(!editing);
+    // New and rename work from the sidebar while editing, too.
+    for (QAction *a : {newNoteAct, newFolderAct, newTopAct}) a->setEnabled(true);
     for (QAction *a : {expandAct, collapseAct}) a->setEnabled(listing);
     viewActs->setEnabled(!editing);
     std::string f, n;
-    const bool movable = !editing && selectedEntry(f, n) &&
+    const bool movable = selectedEntry(f, n) &&
                          (!n.empty() || !isBuiltIn(f));
     for (QAction *a : {renameAct, moveAct, trashAct}) a->setEnabled(movable);
     closeTabAct->setEnabled(editing);

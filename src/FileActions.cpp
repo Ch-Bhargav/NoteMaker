@@ -7,7 +7,14 @@ bool MainWindow::isBuiltIn(const std::string &path) {
 // The selected item. An empty note means a folder is selected.
 bool MainWindow::selectedEntry(std::string &inFolder, std::string &noteName) const {
     QString path, name;
-    if (pages->currentIndex() == 2) {
+    if (sidebarActive()) {
+        const auto picked = sidebar->selectedItems();
+        if (picked.isEmpty()) return false;
+        path = picked[0]->data(0, Qt::UserRole).toString();
+        name = picked[0]->data(0, Qt::UserRole + 1).toString();
+    } else if (pages->currentIndex() == 1) {
+        return false;  // the editor has no selection of its own
+    } else if (pages->currentIndex() == 2) {
         const auto picked = gallery->selectedItems();
         if (picked.isEmpty()) return false;
         path = picked[0]->data(Qt::UserRole).toString();
@@ -25,7 +32,7 @@ bool MainWindow::selectedEntry(std::string &inFolder, std::string &noteName) con
 
 void MainWindow::refreshAfterChange(const std::string &select) {
     forwardStack.clear();  // old paths may no longer exist
-    showLibrary(select);
+    libraryChanged(select);
 }
 
 void MainWindow::renameSelected() {

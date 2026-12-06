@@ -38,6 +38,12 @@ void MainWindow::goHome() {
 
 // The selected folder, or the folder holding the selected note.
 std::string MainWindow::selectedFolder() const {
+    if (sidebarActive()) {
+        const auto picked = sidebar->selectedItems();
+        if (picked.isEmpty()) return {};
+        return picked[0]->data(0, Qt::UserRole).toString().toStdString();
+    }
+    if (pages->currentIndex() == 1) return folder;  // editing: use its folder
     if (pages->currentIndex() == 2) {
         // A selected folder, otherwise the folder being shown.
         const auto picked = gallery->selectedItems();
@@ -66,7 +72,8 @@ void MainWindow::createFolder(std::string parent) {
         store.createFolder(path);
         collapsed.remove(str(parent));
         galleryFolder = parent;
-        showLibrary(path);
+        sidebarOpen.insert(str(parent));
+        libraryChanged(path);
     });
 }
 
@@ -189,6 +196,7 @@ void MainWindow::fillGallery(const std::string &select) {
 
 // Rebuilds the current view and selects the given folder.
 void MainWindow::showLibrary(const std::string &select) {
+    refreshSidebar();
     pages->setCurrentIndex(galleryMode ? 2 : 0);
     const QSet<QString> closed = collapsed;
     guard([&] {

@@ -117,6 +117,10 @@ void MainWindow::buildMenuBar(QVBoxLayout *layout) {
     (galleryMode ? asGallery : asList)->setChecked(true);
     viewActs = modes;
     view->addSeparator();
+    sidebarAct = addItem(view, "Hide Sidebar", QKeySequence("Ctrl+B"),
+                         [this] { toggleSidebar(); });
+    sidebarAct->setIconText("Sidebar");
+    view->addSeparator();
     nextTabAct = addItem(view, "Next Tab", QKeySequence("Ctrl+Alt+Right"),
                          [this] { moveTab(1); });
     prevTabAct = addItem(view, "Previous Tab", QKeySequence("Ctrl+Alt+Left"),

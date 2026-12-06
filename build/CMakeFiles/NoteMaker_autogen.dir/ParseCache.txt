@@ -12,4 +12,5 @@
 /Users/ruddy/NoteMaker/src/Tools.cpp
 /Users/ruddy/NoteMaker/src/EditorPage.cpp
 /Users/ruddy/NoteMaker/src/Theme.h
+/Users/ruddy/NoteMaker/src/Sidebar.cpp
 /Users/ruddy/NoteMaker/src/MainWindow.h

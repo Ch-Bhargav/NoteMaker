@@ -379,6 +379,30 @@ src/NoteStore.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.s
 .PHONY : src/NoteStore.cpp.s
 
+src/Sidebar.o: src/Sidebar.cpp.o
+.PHONY : src/Sidebar.o
+
+# target to build an object file
+src/Sidebar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o
+.PHONY : src/Sidebar.cpp.o
+
+src/Sidebar.i: src/Sidebar.cpp.i
+.PHONY : src/Sidebar.i
+
+# target to preprocess a source file
+src/Sidebar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.i
+.PHONY : src/Sidebar.cpp.i
+
+src/Sidebar.s: src/Sidebar.cpp.s
+.PHONY : src/Sidebar.s
+
+# target to generate assembly for a file
+src/Sidebar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.s
+.PHONY : src/Sidebar.cpp.s
+
 src/Theme.o: src/Theme.cpp.o
 .PHONY : src/Theme.o
 
@@ -489,6 +513,9 @@ help:
 	@echo "... src/NoteStore.o"
 	@echo "... src/NoteStore.i"
 	@echo "... src/NoteStore.s"
+	@echo "... src/Sidebar.o"
+	@echo "... src/Sidebar.i"
+	@echo "... src/Sidebar.s"
 	@echo "... src/Theme.o"
 	@echo "... src/Theme.i"
 	@echo "... src/Theme.s"

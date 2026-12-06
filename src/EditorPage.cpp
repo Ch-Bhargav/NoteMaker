@@ -141,6 +141,19 @@ void MainWindow::selectTab(int index) {
                 QString::fromStdString(store.pathOf(folder).u8string()));
         });
     }
+    if (index >= 0 && index < static_cast<int>(tabs.size())) {
+        // Reveal the note in the sidebar by opening the folders above it.
+        std::string path;
+        std::size_t start = 0;
+        while (true) {
+            const auto slash = folder.find('/', start);
+            path = folder.substr(0, slash);
+            sidebarOpen.insert(str(path));
+            if (slash == std::string::npos) break;
+            start = slash + 1;
+        }
+    }
+    refreshSidebar();
     updateTitle();
     updateStatus();
     updateActions();

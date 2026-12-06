@@ -27,6 +27,7 @@ class MainWindow : public QWidget {
 
 public:
     explicit MainWindow(const QString &root);
+    ~MainWindow() override;
     // The draft holds the folder, the note name, then the unsaved content.
     void writeDraft();
     // Called once at launch, in case the app closed with unsaved text.
@@ -69,6 +70,12 @@ private:
     std::vector<Tab> tabs;
     Tab placeholder;  // stands in while no note is open
     QTabBar *tabBar;
+    // The explorer on the left: the whole library, always visible.
+    QWidget *sidebarBox;
+    bool sidebarWanted = true;  // the user's choice; shown only on the editor page
+    QTreeWidget *sidebar;
+    QSet<QString> sidebarOpen;  // folders the user has expanded
+    QAction *sidebarAct;
     QStackedWidget *tabStack;
     bool switching = false;
     QAction *closeTabAct, *nextTabAct, *prevTabAct;
@@ -198,6 +205,14 @@ private:
     static bool isHtml(const QString &text);
     void createNote(const std::string &target, const std::string &text = "");
     void openNote(const std::string &name);
+    void buildSidebar();
+    void refreshSidebar();
+    void addSidebarFolder(QTreeWidgetItem *parent, const std::string &path,
+                          const QString &name);
+    void toggleSidebar();
+    void applySidebar();
+    bool sidebarActive() const;
+    void libraryChanged(const std::string &select);
     void wireEditors(QPlainTextEdit *plain, QTextEdit *formatted);
     int addTab(const std::string &f, const std::string &n);
     void selectTab(int index);

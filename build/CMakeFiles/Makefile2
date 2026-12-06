@@ -88,12 +88,12 @@ CMakeFiles/NoteMaker.dir/all: CMakeFiles/NoteMaker_autogen_timestamp_deps.dir/al
 CMakeFiles/NoteMaker.dir/all: CMakeFiles/NoteMaker_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13 "Built target NoteMaker"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14 "Built target NoteMaker"
 .PHONY : CMakeFiles/NoteMaker.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/NoteMaker.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/ruddy/NoteMaker/build/CMakeFiles 14
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/ruddy/NoteMaker/build/CMakeFiles 15
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/NoteMaker.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/ruddy/NoteMaker/build/CMakeFiles 0
 .PHONY : CMakeFiles/NoteMaker.dir/rule
@@ -105,7 +105,7 @@ NoteMaker: CMakeFiles/NoteMaker.dir/rule
 # codegen rule for target.
 CMakeFiles/NoteMaker.dir/codegen: CMakeFiles/NoteMaker_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker.dir/build.make CMakeFiles/NoteMaker.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13 "Finished codegen for target NoteMaker"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14 "Finished codegen for target NoteMaker"
 .PHONY : CMakeFiles/NoteMaker.dir/codegen
 
 # clean rule for target.
@@ -152,7 +152,7 @@ CMakeFiles/NoteMaker_autogen_timestamp_deps.dir/clean:
 CMakeFiles/NoteMaker_autogen.dir/all: CMakeFiles/NoteMaker_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker_autogen.dir/build.make CMakeFiles/NoteMaker_autogen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker_autogen.dir/build.make CMakeFiles/NoteMaker_autogen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=14 "Built target NoteMaker_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=15 "Built target NoteMaker_autogen"
 .PHONY : CMakeFiles/NoteMaker_autogen.dir/all
 
 # Build rule for subdir invocation for target.
@@ -169,7 +169,7 @@ NoteMaker_autogen: CMakeFiles/NoteMaker_autogen.dir/rule
 # codegen rule for target.
 CMakeFiles/NoteMaker_autogen.dir/codegen: CMakeFiles/NoteMaker_autogen_timestamp_deps.dir/codegen
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/NoteMaker_autogen.dir/build.make CMakeFiles/NoteMaker_autogen.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=14 "Finished codegen for target NoteMaker_autogen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/ruddy/NoteMaker/build/CMakeFiles --progress-num=15 "Finished codegen for target NoteMaker_autogen"
 .PHONY : CMakeFiles/NoteMaker_autogen.dir/codegen
 
 # clean rule for target.

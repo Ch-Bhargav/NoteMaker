@@ -534,6 +534,7 @@
 		"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",
 		"/opt/homebrew/opt/qt/include/QtGui",
 		"/opt/homebrew/opt/qt/lib/QtGui.framework",
+		"/opt/homebrew/include",
 		"/opt/homebrew/opt/qt/include/QtPrintSupport",
 		"/opt/homebrew/opt/qt/lib/QtPrintSupport.framework",
 		"/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include",
@@ -583,6 +584,7 @@
 		[ "/Users/ruddy/NoteMaker/src/MainWindow.cpp", "Mu", null ],
 		[ "/Users/ruddy/NoteMaker/src/Menus.cpp", "Mu", null ],
 		[ "/Users/ruddy/NoteMaker/src/NoteStore.cpp", "Mu", null ],
+		[ "/Users/ruddy/NoteMaker/src/Sidebar.cpp", "Mu", null ],
 		[ "/Users/ruddy/NoteMaker/src/Theme.cpp", "Mu", null ],
 		[ "/Users/ruddy/NoteMaker/src/Tools.cpp", "Mu", null ],
 		[ "/Users/ruddy/NoteMaker/src/main.cpp", "Mu", null ]

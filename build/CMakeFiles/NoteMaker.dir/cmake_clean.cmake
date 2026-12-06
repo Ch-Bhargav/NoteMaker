@@ -20,6 +20,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/NoteMaker.dir/src/Menus.cpp.o.d"
   "CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o"
   "CMakeFiles/NoteMaker.dir/src/NoteStore.cpp.o.d"
+  "CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o"
+  "CMakeFiles/NoteMaker.dir/src/Sidebar.cpp.o.d"
   "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o"
   "CMakeFiles/NoteMaker.dir/src/Theme.cpp.o.d"
   "CMakeFiles/NoteMaker.dir/src/Tools.cpp.o"

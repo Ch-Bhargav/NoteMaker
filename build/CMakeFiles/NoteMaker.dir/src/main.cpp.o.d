@@ -4,8 +4,11 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Users/ruddy/NoteMaker/src/MainWindow.h \
   /Users/ruddy/NoteMaker/src/Common.h \
   /opt/homebrew/opt/qt/include/QtGui/QAction \
+  /opt/homebrew/include/QtGui/qaction.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qaction.h \
+  /opt/homebrew/include/QtGui/qtguiglobal.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtguiglobal.h \
+  /opt/homebrew/include/QtCore/qglobal.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qglobal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/type_traits \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
@@ -287,32 +290,56 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdbool.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdbool.h \
+  /opt/homebrew/include/QtCore/qtcoreglobal.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtcoreglobal.h \
+  /opt/homebrew/include/QtCore/qtversionchecks.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtversionchecks.h \
+  /opt/homebrew/include/QtCore/qtconfiginclude.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtconfiginclude.h \
+  /opt/homebrew/include/QtCore/qconfig.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qconfig.h \
+  /opt/homebrew/include/QtCore/qtcore-config.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtcore-config.h \
+  /opt/homebrew/include/QtCore/qtconfigmacros.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtconfigmacros.h \
+  /opt/homebrew/include/QtCore/qtdeprecationdefinitions.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtdeprecationdefinitions.h \
+  /opt/homebrew/include/QtCore/qcompilerdetection.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcompilerdetection.h \
+  /opt/homebrew/include/QtCore/qprocessordetection.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocessordetection.h \
+  /opt/homebrew/include/QtCore/qsystemdetection.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsystemdetection.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h \
+  /opt/homebrew/include/QtCore/qtpreprocessorsupport.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtpreprocessorsupport.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/atomic \
+  /opt/homebrew/include/QtCore/qtcoreexports.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtcoreexports.h \
+  /opt/homebrew/include/QtCore/qtdeprecationmarkers.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtdeprecationmarkers.h \
+  /opt/homebrew/include/QtCore/qtclasshelpermacros.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtclasshelpermacros.h \
+  /opt/homebrew/include/QtCore/qassert.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qassert.h \
+  /opt/homebrew/include/QtCore/qtnoop.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtnoop.h \
+  /opt/homebrew/include/QtCore/qtypes.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtypes.h \
+  /opt/homebrew/include/QtCore/qtversion.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtversion.h \
+  /opt/homebrew/include/QtCore/qtypeinfo.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtypeinfo.h \
+  /opt/homebrew/include/QtCore/qcontainerfwd.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcontainerfwd.h \
+  /opt/homebrew/include/QtCore/qsysinfo.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsysinfo.h \
+  /opt/homebrew/include/QtCore/qlogging.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qlogging.h \
+  /opt/homebrew/include/QtCore/qflags.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qflags.h \
+  /opt/homebrew/include/QtCore/qcompare_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcompare_impl.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/algorithm \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/adjacent_find.h \
@@ -696,35 +723,65 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/range_format.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__format/fmt_pair_like.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/bounded_iter.h \
+  /opt/homebrew/include/QtCore/qatomic.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qatomic.h \
+  /opt/homebrew/include/QtCore/qbasicatomic.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbasicatomic.h \
+  /opt/homebrew/include/QtCore/qatomic_cxx11.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qatomic_cxx11.h \
+  /opt/homebrew/include/QtCore/qgenericatomic.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qgenericatomic.h \
+  /opt/homebrew/include/QtCore/qyieldcpu.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qyieldcpu.h \
+  /opt/homebrew/include/QtCore/qconstructormacros.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qconstructormacros.h \
+  /opt/homebrew/include/QtCore/qdarwinhelpers.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdarwinhelpers.h \
+  /opt/homebrew/include/QtCore/qexceptionhandling.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qexceptionhandling.h \
+  /opt/homebrew/include/QtCore/qforeach.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qforeach.h \
+  /opt/homebrew/include/QtCore/qttypetraits.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qttypetraits.h \
+  /opt/homebrew/include/QtCore/qfunctionpointer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfunctionpointer.h \
+  /opt/homebrew/include/QtCore/qglobalstatic.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qglobalstatic.h \
+  /opt/homebrew/include/QtCore/qmalloc.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmalloc.h \
+  /opt/homebrew/include/QtCore/qminmax.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qminmax.h \
+  /opt/homebrew/include/QtCore/qnumeric.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qnumeric.h \
+  /opt/homebrew/include/QtCore/q20type_traits.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20type_traits.h \
+  /opt/homebrew/include/QtCore/qoverload.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qoverload.h \
+  /opt/homebrew/include/QtCore/qswap.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qswap.h \
+  /opt/homebrew/include/QtCore/qtenvironmentvariables.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtenvironmentvariables.h \
+  /opt/homebrew/include/QtCore/qtresource.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtresource.h \
+  /opt/homebrew/include/QtCore/qttranslation.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qttranslation.h \
+  /opt/homebrew/include/QtCore/qversiontagging.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qversiontagging.h \
+  /opt/homebrew/include/QtGui/qtgui-config.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtgui-config.h \
+  /opt/homebrew/include/QtGui/qtguiexports.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtguiexports.h \
+  /opt/homebrew/include/QtGui/qkeysequence.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qkeysequence.h \
+  /opt/homebrew/include/QtCore/qstring.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstring.h \
+  /opt/homebrew/include/QtCore/qchar.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qchar.h \
+  /opt/homebrew/include/QtCore/qcompare.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcompare.h \
+  /opt/homebrew/include/QtCore/qstdlibdetection.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstdlibdetection.h \
+  /opt/homebrew/include/QtCore/qcomparehelpers.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcomparehelpers.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/functional \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_negate.h \
@@ -875,39 +932,73 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wbuffer_convert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wstring_convert.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
+  /opt/homebrew/include/QtCore/qbytearray.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbytearray.h \
+  /opt/homebrew/include/QtCore/qrefcount.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrefcount.h \
+  /opt/homebrew/include/QtCore/qnamespace.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qnamespace.h \
+  /opt/homebrew/include/QtCore/qtmetamacros.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtmetamacros.h \
+  /opt/homebrew/include/QtCore/qarraydata.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qarraydata.h \
+  /opt/homebrew/include/QtCore/qpair.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qpair.h \
+  /opt/homebrew/include/QtCore/qarraydatapointer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qarraydatapointer.h \
+  /opt/homebrew/include/QtCore/qarraydataops.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qarraydataops.h \
+  /opt/homebrew/include/QtCore/qcontainertools_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcontainertools_impl.h \
+  /opt/homebrew/include/QtCore/qxptype_traits.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qxptype_traits.h \
+  /opt/homebrew/include/QtCore/q23type_traits.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q23type_traits.h \
+  /opt/homebrew/include/QtCore/q20functional.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20functional.h \
+  /opt/homebrew/include/QtCore/q20memory.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20memory.h \
+  /opt/homebrew/include/QtCore/q17memory.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q17memory.h \
+  /opt/homebrew/include/QtCore/qbytearrayalgorithms.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbytearrayalgorithms.h \
+  /opt/homebrew/include/QtCore/qbytearrayview.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbytearrayview.h \
+  /opt/homebrew/include/QtCore/qstringfwd.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringfwd.h \
+  /opt/homebrew/include/QtCore/qlatin1stringview.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qlatin1stringview.h \
+  /opt/homebrew/include/QtCore/qstringview.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringview.h \
+  /opt/homebrew/include/QtCore/qstringalgorithms.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringalgorithms.h \
+  /opt/homebrew/include/QtCore/qanystringview.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qanystringview.h \
+  /opt/homebrew/include/QtCore/qutf8stringview.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qutf8stringview.h \
+  /opt/homebrew/include/QtCore/qstringtokenizer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringtokenizer.h \
+  /opt/homebrew/include/QtCore/qstringbuilder.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringbuilder.h \
+  /opt/homebrew/include/QtCore/qstringconverter.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringconverter.h \
+  /opt/homebrew/include/QtCore/qstringconverter_base.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringconverter_base.h \
+  /opt/homebrew/include/QtCore/qobjectdefs.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qobjectdefs.h \
+  /opt/homebrew/include/QtCore/qobjectdefs_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qobjectdefs_impl.h \
+  /opt/homebrew/include/QtCore/qfunctionaltools_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfunctionaltools_impl.h \
+  /opt/homebrew/include/QtGui/qicon.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qicon.h \
+  /opt/homebrew/include/QtCore/qsize.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsize.h \
+  /opt/homebrew/include/QtCore/qcheckedint_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcheckedint_impl.h \
+  /opt/homebrew/include/QtCore/qhashfunctions.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qhashfunctions.h \
+  /opt/homebrew/include/QtCore/qbitarray.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbitarray.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/numeric \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/accumulate.h \
@@ -926,126 +1017,223 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__numeric/transform_reduce.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/execution \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/is_execution_policy.h \
+  /opt/homebrew/include/QtCore/qmargins.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmargins.h \
+  /opt/homebrew/include/QtCore/q23utility.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q23utility.h \
+  /opt/homebrew/include/QtCore/q20utility.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20utility.h \
+  /opt/homebrew/include/QtCore/qlist.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qlist.h \
+  /opt/homebrew/include/QtCore/qiterator.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qiterator.h \
+  /opt/homebrew/include/QtCore/qscopeguard.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qscopeguard.h \
+  /opt/homebrew/include/QtCore/qbytearraylist.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbytearraylist.h \
+  /opt/homebrew/include/QtCore/qstringlist.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringlist.h \
+  /opt/homebrew/include/QtCore/qalgorithms.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qalgorithms.h \
+  /opt/homebrew/include/QtCore/q20bit.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20bit.h \
+  /opt/homebrew/include/QtCore/qstringmatcher.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringmatcher.h \
+  /opt/homebrew/include/QtGui/qpixmap.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpixmap.h \
+  /opt/homebrew/include/QtGui/qpaintdevice.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpaintdevice.h \
+  /opt/homebrew/include/QtGui/qwindowdefs.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qwindowdefs.h \
+  /opt/homebrew/include/QtCore/qrect.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qrect.h \
+  /opt/homebrew/include/QtCore/qpoint.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qpoint.h \
+  /opt/homebrew/include/QtGui/qcolor.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qcolor.h \
+  /opt/homebrew/include/QtGui/qrgb.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qrgb.h \
+  /opt/homebrew/include/QtGui/qrgba64.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qrgba64.h \
+  /opt/homebrew/include/QtCore/qshareddata.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qshareddata.h \
+  /opt/homebrew/include/QtGui/qimage.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qimage.h \
+  /opt/homebrew/include/QtGui/qpixelformat.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpixelformat.h \
+  /opt/homebrew/include/QtGui/qtransform.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtransform.h \
+  /opt/homebrew/include/QtGui/qpolygon.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpolygon.h \
+  /opt/homebrew/include/QtGui/qregion.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qregion.h \
+  /opt/homebrew/include/QtCore/qdatastream.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdatastream.h \
+  /opt/homebrew/include/QtCore/qiodevicebase.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qiodevicebase.h \
+  /opt/homebrew/include/QtCore/qscopedpointer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qscopedpointer.h \
+  /opt/homebrew/include/QtCore/qspan.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qspan.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cassert \
+  /opt/homebrew/include/QtCore/q20iterator.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/q20iterator.h \
+  /opt/homebrew/include/QtCore/qline.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qline.h \
+  /opt/homebrew/include/QtCore/qvariant.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qvariant.h \
+  /opt/homebrew/include/QtCore/qmetatype.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmetatype.h \
+  /opt/homebrew/include/QtCore/qfloat16.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfloat16.h \
+  /opt/homebrew/include/QtCore/qmath.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmath.h \
+  /opt/homebrew/include/QtCore/qtformat_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtformat_impl.h \
+  /opt/homebrew/include/QtCore/qiterable.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qiterable.h \
+  /opt/homebrew/include/QtCore/qtaggedpointer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtaggedpointer.h \
+  /opt/homebrew/include/QtCore/qmetacontainer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmetacontainer.h \
+  /opt/homebrew/include/QtCore/qcontainerinfo.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcontainerinfo.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/list \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__tree \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__utility/lazy_synth_three_way_comparator.h \
+  /opt/homebrew/include/QtCore/qdebug.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdebug.h \
+  /opt/homebrew/include/QtCore/qtextstream.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtextstream.h \
+  /opt/homebrew/include/QtCore/qcontiguouscache.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcontiguouscache.h \
+  /opt/homebrew/include/QtCore/qsharedpointer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsharedpointer.h \
+  /opt/homebrew/include/QtCore/qsharedpointer_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsharedpointer_impl.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/file_clock.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/forward_list \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/set \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_set \
+  /opt/homebrew/include/QtCore/qmap.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qmap.h \
+  /opt/homebrew/include/QtCore/qshareddata_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qshareddata_impl.h \
+  /opt/homebrew/include/QtCore/qset.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qset.h \
+  /opt/homebrew/include/QtCore/qhash.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qhash.h \
+  /opt/homebrew/include/QtCore/qvarlengtharray.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qvarlengtharray.h \
+  /opt/homebrew/include/QtCore/qalloc.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qalloc.h \
+  /opt/homebrew/include/QtCore/qobject.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qobject.h \
+  /opt/homebrew/include/QtCore/qobject_impl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qobject_impl.h \
+  /opt/homebrew/include/QtCore/qbindingstorage.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbindingstorage.h \
   /opt/homebrew/opt/qt/include/QtGui/QActionGroup \
+  /opt/homebrew/include/QtGui/qactiongroup.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qactiongroup.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QApplication \
+  /opt/homebrew/include/QtWidgets/qapplication.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qapplication.h \
+  /opt/homebrew/include/QtWidgets/qtwidgetsglobal.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \
+  /opt/homebrew/include/QtWidgets/qtwidgets-config.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgets-config.h \
+  /opt/homebrew/include/QtWidgets/qtwidgetsexports.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgetsexports.h \
+  /opt/homebrew/include/QtCore/qcoreapplication.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcoreapplication.h \
+  /opt/homebrew/include/QtCore/qcoreevent.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcoreevent.h \
+  /opt/homebrew/include/QtCore/qbasictimer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qbasictimer.h \
+  /opt/homebrew/include/QtCore/qabstracteventdispatcher.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qabstracteventdispatcher.h \
+  /opt/homebrew/include/QtCore/qeventloop.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qeventloop.h \
+  /opt/homebrew/include/QtCore/qdeadlinetimer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdeadlinetimer.h \
+  /opt/homebrew/include/QtCore/qnativeinterface.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qnativeinterface.h \
+  /opt/homebrew/include/QtCore/qcoreapplication_platform.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcoreapplication_platform.h \
+  /opt/homebrew/include/QtGui/qcursor.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qcursor.h \
+  /opt/homebrew/include/QtGui/qbitmap.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qbitmap.h \
+  /opt/homebrew/include/QtGui/qguiapplication.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qguiapplication.h \
+  /opt/homebrew/include/QtGui/qinputmethod.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qinputmethod.h \
+  /opt/homebrew/include/QtCore/qlocale.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qlocale.h \
+  /opt/homebrew/include/QtGui/qguiapplication_platform.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qguiapplication_platform.h \
   /opt/homebrew/opt/qt/include/QtGui/QCloseEvent \
+  /opt/homebrew/include/QtGui/qevent.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qevent.h \
+  /opt/homebrew/include/QtCore/qiodevice.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qiodevice.h \
+  /opt/homebrew/include/QtCore/qurl.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qurl.h \
+  /opt/homebrew/include/QtGui/qeventpoint.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qeventpoint.h \
+  /opt/homebrew/include/QtGui/qvector2d.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qvector2d.h \
+  /opt/homebrew/include/QtGui/qvectornd.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qvectornd.h \
+  /opt/homebrew/include/QtGui/qpointingdevice.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpointingdevice.h \
+  /opt/homebrew/include/QtGui/qinputdevice.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qinputdevice.h \
+  /opt/homebrew/include/QtGui/qscreen.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qscreen.h \
-  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/QList \
-  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/QObject \
-  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/QRect \
-  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/QSize \
-  /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/QSizeF \
-  /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/QTransform \
+  /opt/homebrew/include/QtCore/QList \
+  /opt/homebrew/include/QtCore/QObject \
+  /opt/homebrew/include/QtCore/QRect /opt/homebrew/include/QtCore/QSize \
+  /opt/homebrew/include/QtCore/QSizeF \
+  /opt/homebrew/include/QtGui/QTransform \
+  /opt/homebrew/include/QtGui/qscreen_platform.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qscreen_platform.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QColorDialog \
+  /opt/homebrew/include/QtWidgets/qcolordialog.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcolordialog.h \
+  /opt/homebrew/include/QtWidgets/qdialog.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qdialog.h \
+  /opt/homebrew/include/QtWidgets/qwidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qwidget.h \
+  /opt/homebrew/include/QtGui/qpalette.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpalette.h \
+  /opt/homebrew/include/QtGui/qbrush.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qbrush.h \
+  /opt/homebrew/include/QtGui/qfont.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfont.h \
+  /opt/homebrew/include/QtCore/qendian.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qendian.h \
+  /opt/homebrew/include/QtGui/qfontmetrics.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfontmetrics.h \
+  /opt/homebrew/include/QtGui/qfontinfo.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfontinfo.h \
+  /opt/homebrew/include/QtGui/qfontvariableaxis.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfontvariableaxis.h \
+  /opt/homebrew/include/QtWidgets/qsizepolicy.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsizepolicy.h \
   /opt/homebrew/opt/qt/include/QtCore/QDate \
+  /opt/homebrew/include/QtCore/qdatetime.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdatetime.h \
+  /opt/homebrew/include/QtCore/qcalendar.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qcalendar.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QDialog \
   /opt/homebrew/opt/qt/include/QtCore/QFile \
+  /opt/homebrew/include/QtCore/qfile.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfile.h \
+  /opt/homebrew/include/QtCore/qfiledevice.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfiledevice.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/filesystem \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/copy_options.h \
@@ -1083,136 +1271,221 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/recursive_directory_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/u8path.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QFileDialog \
+  /opt/homebrew/include/QtWidgets/qfiledialog.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfiledialog.h \
+  /opt/homebrew/include/QtCore/qdir.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdir.h \
+  /opt/homebrew/include/QtCore/qdirlisting.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qdirlisting.h \
+  /opt/homebrew/include/QtCore/qfileinfo.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qfileinfo.h \
+  /opt/homebrew/include/QtCore/qtimezone.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimezone.h \
   /opt/homebrew/opt/qt/include/QtGui/QFontDatabase \
+  /opt/homebrew/include/QtGui/qfontdatabase.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qfontdatabase.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QFontDialog \
+  /opt/homebrew/include/QtWidgets/qfontdialog.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qfontdialog.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QHeaderView \
+  /opt/homebrew/include/QtWidgets/qheaderview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qheaderview.h \
+  /opt/homebrew/include/QtWidgets/qabstractitemview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractitemview.h \
+  /opt/homebrew/include/QtWidgets/qabstractscrollarea.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractscrollarea.h \
+  /opt/homebrew/include/QtWidgets/qframe.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qframe.h \
+  /opt/homebrew/include/QtCore/qabstractitemmodel.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qabstractitemmodel.h \
+  /opt/homebrew/include/QtCore/qitemselectionmodel.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qitemselectionmodel.h \
+  /opt/homebrew/include/QtWidgets/qabstractitemdelegate.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractitemdelegate.h \
+  /opt/homebrew/include/QtWidgets/qstyleoption.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstyleoption.h \
+  /opt/homebrew/include/QtWidgets/qabstractspinbox.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractspinbox.h \
+  /opt/homebrew/include/QtGui/qvalidator.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qvalidator.h \
+  /opt/homebrew/include/QtCore/qregularexpression.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qregularexpression.h \
+  /opt/homebrew/include/QtWidgets/qslider.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qslider.h \
+  /opt/homebrew/include/QtWidgets/qabstractslider.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractslider.h \
+  /opt/homebrew/include/QtWidgets/qstyle.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstyle.h \
+  /opt/homebrew/include/QtWidgets/qtabbar.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtabbar.h \
+  /opt/homebrew/include/QtWidgets/qtabwidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtabwidget.h \
+  /opt/homebrew/include/QtWidgets/qrubberband.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qrubberband.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QHBoxLayout \
+  /opt/homebrew/include/QtWidgets/qboxlayout.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qboxlayout.h \
+  /opt/homebrew/include/QtWidgets/qlayout.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlayout.h \
+  /opt/homebrew/include/QtWidgets/qlayoutitem.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlayoutitem.h \
+  /opt/homebrew/include/QtWidgets/qgridlayout.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qgridlayout.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QInputDialog \
+  /opt/homebrew/include/QtWidgets/qinputdialog.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qinputdialog.h \
+  /opt/homebrew/include/QtWidgets/qlineedit.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlineedit.h \
+  /opt/homebrew/include/QtGui/qtextcursor.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextcursor.h \
+  /opt/homebrew/include/QtGui/qtextdocument.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextdocument.h \
+  /opt/homebrew/include/QtGui/qtextformat.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextformat.h \
+  /opt/homebrew/include/QtGui/qpen.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpen.h \
+  /opt/homebrew/include/QtGui/qtextoption.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextoption.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QLabel \
+  /opt/homebrew/include/QtWidgets/qlabel.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlabel.h \
+  /opt/homebrew/include/QtGui/qpicture.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpicture.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QLineEdit \
   /opt/homebrew/opt/qt/include/QtWidgets/QListWidget \
+  /opt/homebrew/include/QtWidgets/qlistwidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlistwidget.h \
+  /opt/homebrew/include/QtWidgets/qlistview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlistview.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMenu \
+  /opt/homebrew/include/QtWidgets/qmenu.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmenu.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMenuBar \
+  /opt/homebrew/include/QtWidgets/qmenubar.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmenubar.h \
   /opt/homebrew/opt/qt/include/QtCore/QSet \
   /opt/homebrew/opt/qt/include/QtCore/QSettings \
+  /opt/homebrew/include/QtCore/qsettings.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsettings.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMessageBox \
+  /opt/homebrew/include/QtWidgets/qmessagebox.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmessagebox.h \
+  /opt/homebrew/include/QtWidgets/qdialogbuttonbox.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qdialogbuttonbox.h \
   /opt/homebrew/opt/qt/include/QtGui/QPainter \
+  /opt/homebrew/include/QtGui/qpainter.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainter.h \
   /opt/homebrew/opt/qt/include/QtGui/QPainterPath \
+  /opt/homebrew/include/QtGui/qpainterpath.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpainterpath.h \
   /opt/homebrew/opt/qt/include/QtGui/QPageSize \
+  /opt/homebrew/include/QtGui/qpagesize.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagesize.h \
   /opt/homebrew/opt/qt/include/QtGui/QPdfWriter \
+  /opt/homebrew/include/QtGui/qpdfwriter.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpdfwriter.h \
+  /opt/homebrew/include/QtGui/qpagedpaintdevice.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagedpaintdevice.h \
+  /opt/homebrew/include/QtGui/qpagelayout.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpagelayout.h \
+  /opt/homebrew/include/QtGui/qpageranges.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qpageranges.h \
   /opt/homebrew/opt/qt/include/QtPrintSupport/QPrintDialog \
+  /opt/homebrew/include/QtPrintSupport/qprintdialog.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprintdialog.h \
+  /opt/homebrew/include/QtPrintSupport/qtprintsupportglobal.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportglobal.h \
+  /opt/homebrew/include/QtPrintSupport/qtprintsupport-config.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupport-config.h \
+  /opt/homebrew/include/QtPrintSupport/qtprintsupportexports.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qtprintsupportexports.h \
+  /opt/homebrew/include/QtPrintSupport/qabstractprintdialog.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qabstractprintdialog.h \
   /opt/homebrew/opt/qt/include/QtPrintSupport/QPrinter \
+  /opt/homebrew/include/QtPrintSupport/qprinter.h \
   /opt/homebrew/opt/qt/lib/QtPrintSupport.framework/Headers/qprinter.h \
   /opt/homebrew/opt/qt/include/QtCore/QProcess \
+  /opt/homebrew/include/QtCore/qprocess.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qprocess.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QPlainTextEdit \
+  /opt/homebrew/include/QtWidgets/qplaintextedit.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qplaintextedit.h \
+  /opt/homebrew/include/QtWidgets/qtextedit.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtextedit.h \
+  /opt/homebrew/include/QtGui/qabstracttextdocumentlayout.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qabstracttextdocumentlayout.h \
+  /opt/homebrew/include/QtGui/qtextlayout.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextlayout.h \
+  /opt/homebrew/include/QtGui/qglyphrun.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qglyphrun.h \
+  /opt/homebrew/include/QtGui/qrawfont.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qrawfont.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QPushButton \
+  /opt/homebrew/include/QtWidgets/qpushbutton.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qpushbutton.h \
+  /opt/homebrew/include/QtWidgets/qabstractbutton.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractbutton.h \
   /opt/homebrew/opt/qt/include/QtCore/QSaveFile \
+  /opt/homebrew/include/QtCore/qsavefile.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qsavefile.h \
   /opt/homebrew/opt/qt/include/QtGui/QShortcut \
+  /opt/homebrew/include/QtGui/qshortcut.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qshortcut.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QSplitter \
+  /opt/homebrew/include/QtWidgets/qsplitter.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qsplitter.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QTextEdit \
   /opt/homebrew/opt/qt/include/QtGui/QTextList \
+  /opt/homebrew/include/QtGui/qtextlist.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextlist.h \
+  /opt/homebrew/include/QtGui/qtextobject.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qtextobject.h \
   /opt/homebrew/opt/qt/include/QtCore/QTimer \
+  /opt/homebrew/include/QtCore/qtimer.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qtimer.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QToolButton \
+  /opt/homebrew/include/QtWidgets/qtoolbutton.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtoolbutton.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QStackedWidget \
+  /opt/homebrew/include/QtWidgets/qstackedwidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qstackedwidget.h \
   /opt/homebrew/opt/qt/include/QtGui/QTextBlock \
   /opt/homebrew/opt/qt/include/QtWidgets/QToolBar \
+  /opt/homebrew/include/QtWidgets/qtoolbar.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtoolbar.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QTreeWidget \
+  /opt/homebrew/include/QtWidgets/qtreewidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtreewidget.h \
+  /opt/homebrew/include/QtWidgets/qtreeview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtreeview.h \
+  /opt/homebrew/include/QtWidgets/qtreewidgetitemiterator.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtreewidgetitemiterator.h \
   /opt/homebrew/opt/qt/include/QtCore/QStandardPaths \
+  /opt/homebrew/include/QtCore/qstandardpaths.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstandardpaths.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QTabBar \
   /opt/homebrew/opt/qt/include/QtWidgets/QTableWidget \
+  /opt/homebrew/include/QtWidgets/qtablewidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtablewidget.h \
+  /opt/homebrew/include/QtWidgets/qtableview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtableview.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QVBoxLayout \
   /Users/ruddy/NoteMaker/src/Editors.h \
   /Users/ruddy/NoteMaker/src/CodeAssist.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QAbstractItemView \
   /opt/homebrew/opt/qt/include/QtWidgets/QCompleter \
+  /opt/homebrew/include/QtWidgets/qcompleter.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qcompleter.h \
   /opt/homebrew/opt/qt/include/QtGui/QKeyEvent \
   /opt/homebrew/opt/qt/include/QtCore/QRegularExpression \
   /opt/homebrew/opt/qt/include/QtWidgets/QScrollBar \
+  /opt/homebrew/include/QtWidgets/qscrollbar.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qscrollbar.h \
   /opt/homebrew/opt/qt/include/QtCore/QStringListModel \
+  /opt/homebrew/include/QtCore/qstringlistmodel.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstringlistmodel.h \
   /opt/homebrew/opt/qt/include/QtGui/QSyntaxHighlighter \
+  /opt/homebrew/include/QtGui/qsyntaxhighlighter.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qsyntaxhighlighter.h \
   /Users/ruddy/NoteMaker/src/NoteStore.h \
   /Users/ruddy/NoteMaker/src/TerminalPanel.h \
