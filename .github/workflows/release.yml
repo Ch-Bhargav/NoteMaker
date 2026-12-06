@@ -21,7 +21,7 @@ env:
 jobs:
 
   # ==========================================
-  # macOS - Apple Silicon
+  # macOS Apple Silicon
   # ==========================================
 
   macos-arm64:
@@ -32,11 +32,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
@@ -44,17 +39,25 @@ jobs:
           host: mac
           target: desktop
           arch: clang_64
-          setup-python: false
+
+      - name: Clean previous build
+        run: rm -rf build
+
+      - name: Verify Qt
+        run: |
+          echo "Qt root: $QT_ROOT_DIR"
+          test -f "$QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake"
+          "$QT_ROOT_DIR/bin/qmake" -query QT_VERSION
 
       - name: Configure CMake
         run: |
           cmake -S . -B build \
-            -DCMAKE_BUILD_TYPE=Release \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
+            -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
+            -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
 
       - name: Build NoteMaker
-        run: |
-          cmake --build build --config Release --parallel 3
+        run: cmake --build build --config Release --parallel 3
 
       - name: Package macOS application
         run: |
@@ -82,7 +85,7 @@ jobs:
 
 
   # ==========================================
-  # macOS - Intel
+  # macOS Intel
   # ==========================================
 
   macos-intel:
@@ -93,11 +96,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
@@ -105,17 +103,25 @@ jobs:
           host: mac
           target: desktop
           arch: clang_64
-          setup-python: false
+
+      - name: Clean previous build
+        run: rm -rf build
+
+      - name: Verify Qt
+        run: |
+          echo "Qt root: $QT_ROOT_DIR"
+          test -f "$QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake"
+          "$QT_ROOT_DIR/bin/qmake" -query QT_VERSION
 
       - name: Configure CMake
         run: |
           cmake -S . -B build \
-            -DCMAKE_BUILD_TYPE=Release \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
+            -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
+            -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
 
       - name: Build NoteMaker
-        run: |
-          cmake --build build --config Release --parallel 3
+        run: cmake --build build --config Release --parallel 3
 
       - name: Package macOS application
         run: |
@@ -143,7 +149,7 @@ jobs:
 
 
   # ==========================================
-  # Linux - AppImage and DEB
+  # Linux AppImage and DEB
   # ==========================================
 
   linux:
@@ -154,11 +160,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
@@ -166,17 +167,25 @@ jobs:
           host: linux
           target: desktop
           arch: linux_gcc_64
-          setup-python: false
+
+      - name: Clean previous build
+        run: rm -rf build AppDir deb-root dist
+
+      - name: Verify Qt
+        run: |
+          echo "Qt root: $QT_ROOT_DIR"
+          test -f "$QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake"
+          "$QT_ROOT_DIR/bin/qmake" -query QT_VERSION
 
       - name: Configure CMake
         run: |
           cmake -S . -B build \
-            -DCMAKE_BUILD_TYPE=Release \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR"
+            -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
+            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
+            -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
 
       - name: Build NoteMaker
-        run: |
-          cmake --build build --config Release --parallel 2
+        run: cmake --build build --config Release --parallel 2
 
       - name: Install into AppDir
         run: |
@@ -241,6 +250,7 @@ jobs:
           chmod +x dist/NoteMaker-Linux-x86_64.AppImage
 
       - name: Build Debian package
+        shell: bash
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
 
@@ -307,43 +317,47 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
-      # - name: Install Qt
-      #   uses: jurplel/install-qt-action@v4
-      #   with:
-      #     version: ${{ env.QT_VERSION }}
-      #     host: windows
-      #     target: desktop
-      #     arch: win64_msvc2022_64
-      #     setup-python: false
-
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
         with:
-          version: "6.12.1"
+          version: ${{ env.QT_VERSION }}
           host: windows
           target: desktop
           arch: win64_msvc2022_64
-          setup-python: false
-          aqtsource: git+https://github.com/miurahr/aqtinstall.git@076e1659807d0b362a3ed684d54c2e9c775eb9c7
+
+      - name: Clean previous build
+        shell: pwsh
+        run: |
+          if (Test-Path build) {
+            Remove-Item build -Recurse -Force
+          }
+
+      - name: Verify Qt
+        shell: pwsh
+        run: |
+          Write-Host "Qt root: $env:QT_ROOT_DIR"
+
+          if (!(Test-Path "$env:QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake")) {
+            throw "Qt6Config.cmake not found."
+          }
+
+          & "$env:QT_ROOT_DIR/bin/qmake.exe" -query QT_VERSION
 
       - name: Configure CMake
+        shell: pwsh
         run: |
           cmake -S . -B build `
-            -DCMAKE_BUILD_TYPE=Release `
-            -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR"
+            -G "Visual Studio 17 2022" `
+            -A x64 `
+            -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR" `
+            -DQt6_DIR="$env:QT_ROOT_DIR/lib/cmake/Qt6"
 
       - name: Build NoteMaker
-        run: |
-          cmake --build build --config Release --parallel 2
+        run: cmake --build build --config Release --parallel 2
 
       - name: Deploy Qt libraries
         run: |
-          windeployqt `
+          & "$env:QT_ROOT_DIR/bin/windeployqt.exe" `
             --release `
             --compiler-runtime `
             --no-translations `
@@ -354,10 +368,8 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force -Path dist | Out-Null
 
-          $AppDirectory = "build/Release"
-
           Compress-Archive `
-            -Path "$AppDirectory/*" `
+            -Path "build/Release/*" `
             -DestinationPath "dist/NoteMaker-Windows-x64.zip" `
             -Force
 
@@ -399,7 +411,6 @@ jobs:
         run: |
           echo "Release assets:"
           ls -lh release-assets
-
           test -n "$(find release-assets -maxdepth 1 -type f -print -quit)"
 
       - name: Publish GitHub Release
