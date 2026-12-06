@@ -4,9 +4,9 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_PRINTSUPPORT_LIB -DQT_WIDGETS_LIB
 
-CXX_INCLUDES = -I/Users/ruddy/NoteMaker/build/NoteMaker_autogen/include -isystem /opt/homebrew/opt/qt/include/QtWidgets -iframework /opt/homebrew/opt/qt/lib -isystem /opt/homebrew/opt/qt/include/QtCore -isystem /opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qt/include/QtGui -isystem /opt/homebrew/include -isystem /opt/homebrew/opt/qt/include/QtPrintSupport
+CXX_INCLUDES = -I/Users/ruddy/NoteMaker/build/NoteMaker_autogen/include -I/Users/ruddy/NoteMaker/src -isystem /opt/homebrew/opt/qt/include/QtWidgets -iframework /opt/homebrew/opt/qt/lib -isystem /opt/homebrew/opt/qt/include/QtCore -isystem /opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qt/include/QtGui -isystem /opt/homebrew/include -isystem /opt/homebrew/opt/qt/include/QtPrintSupport
 
-CXX_FLAGSarm64 = -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include
+CXX_FLAGSarm64 = -std=c++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include
 
-CXX_FLAGS = -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include
+CXX_FLAGS = -std=c++17 -arch arm64 -idirafter /opt/homebrew/opt/qt/include
 

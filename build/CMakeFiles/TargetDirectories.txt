@@ -1,5 +1,11 @@
 /Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/package.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/package_source.dir
 /Users/ruddy/NoteMaker/build/CMakeFiles/edit_cache.dir
 /Users/ruddy/NoteMaker/build/CMakeFiles/rebuild_cache.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/list_install_components.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/install.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/install/local.dir
+/Users/ruddy/NoteMaker/build/CMakeFiles/install/strip.dir
 /Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker_autogen_timestamp_deps.dir
 /Users/ruddy/NoteMaker/build/CMakeFiles/NoteMaker_autogen.dir

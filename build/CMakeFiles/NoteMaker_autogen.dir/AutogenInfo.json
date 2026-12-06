@@ -479,7 +479,12 @@
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportTargets-release.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportAdditionalTargetInfo.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportPlugins.cmake",
-		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake"
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6PrintSupport/Qt6PrintSupportVersionlessAliasTargets.cmake",
+		"/opt/homebrew/share/cmake/Modules/GNUInstallDirs.cmake",
+		"/opt/homebrew/share/cmake/Modules/CPack.cmake",
+		"/opt/homebrew/share/cmake/Modules/CPackComponent.cmake",
+		"/opt/homebrew/share/cmake/Templates/CPackConfig.cmake.in",
+		"/opt/homebrew/share/cmake/Templates/CPackConfig.cmake.in"
 	],
 	"CMAKE_SOURCE_DIR" : "/Users/ruddy/NoteMaker",
 	"CROSS_CONFIG" : false,
@@ -527,6 +532,7 @@
 	],
 	"MOC_INCLUDES" : 
 	[
+		"/Users/ruddy/NoteMaker/src",
 		"/opt/homebrew/opt/qt/include/QtWidgets",
 		"/opt/homebrew/opt/qt/lib/QtWidgets.framework",
 		"/opt/homebrew/opt/qt/include/QtCore",
@@ -557,7 +563,7 @@
 	"MOC_PREDEFS_CMD" : 
 	[
 		"/usr/bin/c++",
-		"-std=gnu++17",
+		"-std=c++17",
 		"-w",
 		"-dM",
 		"-E",

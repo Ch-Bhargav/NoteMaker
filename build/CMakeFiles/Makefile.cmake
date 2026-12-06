@@ -309,6 +309,8 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake"
   "/opt/homebrew/share/cmake/Modules/CMakeTestCompilerCommon.cmake"
   "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake"
+  "/opt/homebrew/share/cmake/Modules/CPack.cmake"
+  "/opt/homebrew/share/cmake/Modules/CPackComponent.cmake"
   "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake"
   "/opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake"
   "/opt/homebrew/share/cmake/Modules/CheckIncludeFileCXX.cmake"
@@ -390,6 +392,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake"
   "/opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake"
   "/opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake"
+  "/opt/homebrew/share/cmake/Templates/CPackConfig.cmake.in"
   )
 
 # The corresponding makefile is:
@@ -404,6 +407,8 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
+  "CPackConfig.cmake"
+  "CPackSourceConfig.cmake"
   "CMakeFiles/NoteMaker_autogen.dir/AutogenInfo.json"
   ".qt/QtDeploySupport.cmake"
   ".qt/QtDeployTargets.cmake"
