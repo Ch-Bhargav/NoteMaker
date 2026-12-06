@@ -40,43 +40,24 @@ jobs:
           target: desktop
           arch: clang_64
 
-      # - name: Clean previous build
-      #   run: rm -rf build
       - name: Reset CMake build directory
         shell: bash
         run: |
-          echo "Removing old CMake configuration..."
-
-          rm -rf build
-          rm -rf CMakeFiles
-          rm -f CMakeCache.txt
-          rm -f cmake_install.cmake
-
-          mkdir -p build
-
-          if [ -f build/CMakeCache.txt ]; then
-            echo "Unexpected CMake cache detected."
-            exit 1
-          fi
-
-      - name: Configure CMake
-        shell: bash
-        run: |
-          cmake -S "$GITHUB_WORKSPACE" \
-            -B "$GITHUB_WORKSPACE/build" \
-            -DCMAKE_BUILD_TYPE=Release \
-            -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
-            -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
+          rm -rf build CMakeFiles
+          rm -f CMakeCache.txt cmake_install.cmake
 
       - name: Verify Qt
+        shell: bash
         run: |
           echo "Qt root: $QT_ROOT_DIR"
           test -f "$QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake"
           "$QT_ROOT_DIR/bin/qmake" -query QT_VERSION
 
       - name: Configure CMake
+        shell: bash
         run: |
-          cmake -S . -B build \
+          cmake -S "$GITHUB_WORKSPACE" \
+            -B "$GITHUB_WORKSPACE/build" \
             -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
             -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
             -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
@@ -129,18 +110,24 @@ jobs:
           target: desktop
           arch: clang_64
 
-      - name: Clean previous build
-        run: rm -rf build
+      - name: Reset CMake build directory
+        shell: bash
+        run: |
+          rm -rf build CMakeFiles
+          rm -f CMakeCache.txt cmake_install.cmake
 
       - name: Verify Qt
+        shell: bash
         run: |
           echo "Qt root: $QT_ROOT_DIR"
           test -f "$QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake"
           "$QT_ROOT_DIR/bin/qmake" -query QT_VERSION
 
       - name: Configure CMake
+        shell: bash
         run: |
-          cmake -S . -B build \
+          cmake -S "$GITHUB_WORKSPACE" \
+            -B "$GITHUB_WORKSPACE/build" \
             -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
             -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
             -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
@@ -193,8 +180,9 @@ jobs:
           target: desktop
           arch: linux_gcc_64
 
-      - name: Clean previous build
-        run: rm -rf build AppDir deb-root dist
+      - name: Reset build directories
+        run: |
+          rm -rf build AppDir deb-root dist
 
       - name: Verify Qt
         run: |
@@ -204,7 +192,8 @@ jobs:
 
       - name: Configure CMake
         run: |
-          cmake -S . -B build \
+          cmake -S "$GITHUB_WORKSPACE" \
+            -B "$GITHUB_WORKSPACE/build" \
             -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} \
             -DCMAKE_PREFIX_PATH="$QT_ROOT_DIR" \
             -DQt6_DIR="$QT_ROOT_DIR/lib/cmake/Qt6"
@@ -331,108 +320,6 @@ jobs:
 
 
   # ==========================================
-  # Windows x64
-  # ==========================================
-
-  # windows:
-  #   name: Windows x64
-  #   runs-on: windows-2022
-
-  #   steps:
-  #     - name: Checkout
-  #       uses: actions/checkout@v5
-
-  #     - name: Install Qt
-  #       uses: jurplel/install-qt-action@v4
-  #       with:
-  #         version: ${{ env.QT_VERSION }}
-  #         host: windows
-  #         target: desktop
-  #         arch: win64_msvc2022_64
-
-  #     - name: Clean previous build
-  #       shell: pwsh
-  #       run: |
-  #         if (Test-Path build) {
-  #           Remove-Item build -Recurse -Force
-  #         }
-
-      
-  #     - name: Checkout
-  #       uses: actions/checkout@v5
-
-  #     - name: Set up Python
-  #       uses: actions/setup-python@v6
-  #       with:
-  #         python-version: "3.12"
-
-  #     - name: Verify Python
-  #       shell: pwsh
-  #       run: |
-  #         python --version
-  #         python -c "import sys; print(sys.executable)"
-
-  #     - name: Install Qt
-  #       uses: jurplel/install-qt-action@v4
-  #       with:
-  #         version: ${{ env.QT_VERSION }}
-  #         host: windows
-  #         target: desktop
-  #         arch: win64_msvc2022_64
-  #         setup-python: false
-  #         aqtversion: "==3.3.*"
-
-
-  #     - name: Verify Qt
-  #       shell: pwsh
-  #       run: |
-  #         Write-Host "Qt root: $env:QT_ROOT_DIR"
-
-  #         if (!(Test-Path "$env:QT_ROOT_DIR/lib/cmake/Qt6/Qt6Config.cmake")) {
-  #           throw "Qt6Config.cmake not found."
-  #         }
-
-  #         & "$env:QT_ROOT_DIR/bin/qmake.exe" -query QT_VERSION
-
-  #     - name: Configure CMake
-  #       shell: pwsh
-  #       run: |
-  #         cmake -S . -B build `
-  #           -G "Visual Studio 17 2022" `
-  #           -A x64 `
-  #           -DCMAKE_PREFIX_PATH="$env:QT_ROOT_DIR" `
-  #           -DQt6_DIR="$env:QT_ROOT_DIR/lib/cmake/Qt6"
-
-  #     - name: Build NoteMaker
-  #       run: cmake --build build --config Release --parallel 2
-
-  #     - name: Deploy Qt libraries
-  #       run: |
-  #         & "$env:QT_ROOT_DIR/bin/windeployqt.exe" `
-  #           --release `
-  #           --compiler-runtime `
-  #           --no-translations `
-  #           build/Release/NoteMaker.exe
-
-  #     - name: Package Windows application
-  #       shell: pwsh
-  #       run: |
-  #         New-Item -ItemType Directory -Force -Path dist | Out-Null
-
-  #         Compress-Archive `
-  #           -Path "build/Release/*" `
-  #           -DestinationPath "dist/NoteMaker-Windows-x64.zip" `
-  #           -Force
-
-  #     - name: Upload artifact
-  #       uses: actions/upload-artifact@v4
-  #       with:
-  #         name: notemaker-windows
-  #         path: dist/*
-  #         if-no-files-found: error
-
-
-  # ==========================================
   # Publish GitHub Release
   # ==========================================
 
@@ -446,7 +333,6 @@ jobs:
       - macos-arm64
       - macos-intel
       - linux
-      - windows
 
     permissions:
       contents: write
