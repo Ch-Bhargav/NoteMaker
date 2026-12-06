@@ -45,6 +45,7 @@
 #include <QToolBar>
 #include <QTreeWidget>
 #include <QStandardPaths>
+#include <QTabBar>
 #include <QTableWidget>
 #include <QVBoxLayout>
 #include <stdexcept>

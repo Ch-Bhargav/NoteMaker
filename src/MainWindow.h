@@ -56,6 +56,22 @@ private:
     std::string galleryFolder;  // folder shown in gallery, empty = top level
     QSet<QString> collapsed;  // folders the user has closed
     QLabel *noteTitle, *status;
+    // One tab per open note. editor, rich, editors, folder, note and richNote
+    // always describe the tab that is showing, so the rest of the code does
+    // not need to know about tabs.
+    struct Tab {
+        std::string folder, note;
+        bool isRich = false;
+        QStackedWidget *editors = nullptr;
+        QPlainTextEdit *codeEd = nullptr;
+        RichEditor *richEd = nullptr;
+    };
+    std::vector<Tab> tabs;
+    Tab placeholder;  // stands in while no note is open
+    QTabBar *tabBar;
+    QStackedWidget *tabStack;
+    bool switching = false;
+    QAction *closeTabAct, *nextTabAct, *prevTabAct;
     QPlainTextEdit *editor;
     RichEditor *rich;
     QStackedWidget *editors;  // plain editor or rich editor
@@ -182,6 +198,14 @@ private:
     static bool isHtml(const QString &text);
     void createNote(const std::string &target, const std::string &text = "");
     void openNote(const std::string &name);
+    void wireEditors(QPlainTextEdit *plain, QTextEdit *formatted);
+    int addTab(const std::string &f, const std::string &n);
+    void selectTab(int index);
+    bool closeTabAt(int index);
+    void moveTab(int step);
+    bool isDirty(const Tab &t) const;
+    bool noteIsOpen(const std::string &f, const std::string &n) const;
+    QList<QPlainTextEdit *> codeEditors() const;
     void updateTitle();
     void updateStatus();
     void dropDraft();

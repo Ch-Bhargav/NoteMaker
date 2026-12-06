@@ -35,6 +35,8 @@ void MainWindow::buildMenuBar(QVBoxLayout *layout) {
                        [this] { trashSelected(); });
     file->addSeparator();
     saveAct = addItem(file, "Save", QKeySequence::Save, [this] { save(); });
+    closeTabAct = addItem(file, "Close Tab", QKeySequence::Close,
+                          [this] { closeTabAt(tabBar->currentIndex()); });
     pdfAct = addItem(file, "Export as PDF...", QKeySequence("Ctrl+Alt+P"),
                      [this] { choosePdf(); });
     printAct = addItem(file, "Print...", QKeySequence::Print,
@@ -114,6 +116,11 @@ void MainWindow::buildMenuBar(QVBoxLayout *layout) {
     }
     (galleryMode ? asGallery : asList)->setChecked(true);
     viewActs = modes;
+    view->addSeparator();
+    nextTabAct = addItem(view, "Next Tab", QKeySequence("Ctrl+Alt+Right"),
+                         [this] { moveTab(1); });
+    prevTabAct = addItem(view, "Previous Tab", QKeySequence("Ctrl+Alt+Left"),
+                         [this] { moveTab(-1); });
     view->addSeparator();
     expandAct = addItem(view, "Expand All Folders", QKeySequence(),
                         [this] { tree->expandAll(); });

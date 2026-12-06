@@ -15,9 +15,11 @@ void MainWindow::convertToRich() {
         converter.setPlainText(editor->toPlainText());
         store.save(folder, target, converter.toHtml().toStdString(), author);
         doc()->setModified(false);  // unsaved edits are in the new note
-        dropDraft();
+        const int original = tabBar->currentIndex();
         forwardStack.clear();
         openNote(target);
+        closeTabAt(original);  // the new .note replaces the plain tab
+        writeDraft();
     });
 }
 
@@ -157,8 +159,14 @@ void MainWindow::buildFormatBar() {
     }
 }
 
+QList<QPlainTextEdit *> MainWindow::codeEditors() const {
+    QList<QPlainTextEdit *> list{placeholder.codeEd};
+    for (const Tab &t : tabs) list << t.codeEd;
+    return list;
+}
+
 void MainWindow::applyFont(const QFont &font) {
-    editor->setFont(font);
+    for (QPlainTextEdit *e : codeEditors()) e->setFont(font);
     QSettings("NoteMaker", "NoteMaker").setValue("font", font.toString());
 }
 
@@ -166,7 +174,8 @@ void MainWindow::loadFont() {
     QFont font;
     const QString saved =
         QSettings("NoteMaker", "NoteMaker").value("font").toString();
-    if (!saved.isEmpty() && font.fromString(saved)) editor->setFont(font);
+    if (!saved.isEmpty() && font.fromString(saved))
+        for (QPlainTextEdit *e : codeEditors()) e->setFont(font);
 }
 
 // In a rich note, font changes affect only the selected text.

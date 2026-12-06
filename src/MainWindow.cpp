@@ -12,6 +12,25 @@ MainWindow::MainWindow(const QString &root)
     layout->setSpacing(8);
     navBar = new QToolBar;
     layout->addWidget(navBar);
+    tabBar = new QTabBar;
+    tabBar->setTabsClosable(false);  // each tab gets its own button
+    tabBar->setExpanding(false);
+    tabBar->setDrawBase(false);
+    tabBar->setElideMode(Qt::ElideRight);
+    tabBar->hide();
+    layout->addWidget(tabBar);
+    connect(tabBar, &QTabBar::currentChanged, this, [this](int i) {
+        if (!switching && i >= 0 && i < static_cast<int>(tabs.size()))
+            selectTab(i);
+    });
+    // Clicking a tab always returns to its note, even from the library.
+    connect(tabBar, &QTabBar::tabBarClicked, this, [this](int i) {
+        if (i < 0 || i >= static_cast<int>(tabs.size())) return;
+        selectTab(i);
+        pages->setCurrentIndex(1);
+    });
+    connect(tabBar, &QTabBar::tabCloseRequested, this,
+            [this](int i) { closeTabAt(i); });
     terminal = new TerminalPanel;
     terminal->setDirectory(root);
     terminal->hide();
@@ -43,12 +62,18 @@ MainWindow::MainWindow(const QString &root)
 }
 
 void MainWindow::closeEvent(QCloseEvent *event) {
-    if (pages->currentIndex() == 1 && !mayLeaveNote()) event->ignore();
-    else event->accept();
-    if (event->isAccepted()) {
-        QSettings("NoteMaker", "NoteMaker")
-            .setValue("geometry", saveGeometry());
+    // Ask about each tab that has unsaved changes.
+    for (int i = 0; i < static_cast<int>(tabs.size()); ++i) {
+        if (!isDirty(tabs[i])) continue;
+        selectTab(i);
+        pages->setCurrentIndex(1);
+        if (!mayLeaveNote()) {
+            event->ignore();
+            return;
+        }
     }
+    event->accept();
+    QSettings("NoteMaker", "NoteMaker").setValue("geometry", saveGeometry());
 }
 
 QString MainWindow::askName(const QString &heading) {
@@ -72,6 +97,8 @@ void MainWindow::updateActions() {
     const bool movable = !editing && selectedEntry(f, n) &&
                          (!n.empty() || !isBuiltIn(f));
     for (QAction *a : {renameAct, moveAct, trashAct}) a->setEnabled(movable);
+    closeTabAct->setEnabled(editing);
+    for (QAction *a : {nextTabAct, prevTabAct}) a->setEnabled(tabs.size() > 1);
     for (QAction *a : {saveAct, pdfAct, printAct, historyAct, undoAct,
                        redoAct, findAct})
         a->setEnabled(editing);

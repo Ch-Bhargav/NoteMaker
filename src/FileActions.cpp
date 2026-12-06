@@ -31,6 +31,11 @@ void MainWindow::refreshAfterChange(const std::string &select) {
 void MainWindow::renameSelected() {
     std::string f, n;
     if (!selectedEntry(f, n)) return;
+    if (noteIsOpen(f, n)) {
+        QMessageBox::information(this, "Note is open",
+                                 "Close the open tab first, then try again.");
+        return;
+    }
     QString current = str(n.empty() ? f.substr(f.rfind('/') + 1) : n);
     // The extension stays, so only the name is edited.
     if (!n.empty() && NoteStore::hasFormat(n))
@@ -65,6 +70,11 @@ void MainWindow::listFolders(const std::string &parent, QStringList &out) const 
 void MainWindow::moveSelected() {
     std::string f, n;
     if (!selectedEntry(f, n)) return;
+    if (noteIsOpen(f, n)) {
+        QMessageBox::information(this, "Note is open",
+                                 "Close the open tab first, then try again.");
+        return;
+    }
     guard([&] {
         QStringList all, choices;
         listFolders("", all);
@@ -105,6 +115,11 @@ void MainWindow::trash(const std::filesystem::path &path) {
 void MainWindow::trashSelected() {
     std::string f, n;
     if (!selectedEntry(f, n)) return;
+    if (noteIsOpen(f, n)) {
+        QMessageBox::information(this, "Note is open",
+                                 "Close the open tab first, then try again.");
+        return;
+    }
     const QString what = n.empty()
         ? "the folder \"" + str(f) + "\" and everything in it"
         : "the note \"" + str(n) + "\"";
@@ -207,7 +222,6 @@ void MainWindow::searchLibrary() {
 
     dialog.exec();
     if (chosen < 0) return;
-    if (pages->currentIndex() == 1 && !mayLeaveNote()) return;
     const QString term = query->text();
     const Searchable &found = all[chosen];
     folder = found.folder;

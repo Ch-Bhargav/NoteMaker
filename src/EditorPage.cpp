@@ -32,18 +32,20 @@ void MainWindow::buildEditor() {
     findBar->hide();
 
     editor = new CodeEditor;
-    layout->addWidget(noteTitle);
-    layout->addWidget(findBar);
     rich = new RichEditor;
     editors = new QStackedWidget;
     editors->addWidget(editor);
     editors->addWidget(rich);
-    layout->addWidget(editors);
+    wireEditors(editor, rich);
+    placeholder.editors = editors;
+    placeholder.codeEd = editor;
+    placeholder.richEd = rich;
+    tabStack = new QStackedWidget;
+    tabStack->addWidget(editors);
+    layout->addWidget(noteTitle);
+    layout->addWidget(findBar);
+    layout->addWidget(tabStack);
     layout->addWidget(status);
-    rich->document()->setDocumentMargin(24);
-    connect(editor, &QPlainTextEdit::textChanged, this,
-            [this] { updateStatus(); });
-    connect(rich, &QTextEdit::textChanged, this, [this] { updateStatus(); });
     pages->addWidget(page);
 
     connect(findNext, &QPushButton::clicked, this, [this] { find(); });
@@ -58,10 +60,133 @@ void MainWindow::buildEditor() {
     connect(done, &QPushButton::clicked, this, closeFind);
     auto *escape = new QShortcut(QKeySequence(Qt::Key_Escape), page);
     connect(escape, &QShortcut::activated, this, closeFind);
-    for (QTextDocument *d : {editor->document(), rich->document()}) {
+}
+
+// Hooks one pair of editors up to the status line and tab titles.
+void MainWindow::wireEditors(QPlainTextEdit *plain, QTextEdit *formatted) {
+    formatted->document()->setDocumentMargin(24);
+    connect(plain, &QPlainTextEdit::textChanged, this,
+            [this] { updateStatus(); });
+    connect(formatted, &QTextEdit::textChanged, this,
+            [this] { updateStatus(); });
+    for (QTextDocument *d : {plain->document(), formatted->document()}) {
         connect(d, &QTextDocument::modificationChanged, this,
                 [this](bool) { updateTitle(); });
     }
+}
+
+bool MainWindow::isDirty(const Tab &t) const {
+    return (t.isRich ? t.richEd->document() : t.codeEd->document())
+        ->isModified();
+}
+
+int MainWindow::addTab(const std::string &f, const std::string &n) {
+    Tab t;
+    t.folder = f;
+    t.note = n;
+    t.isRich = isRich(str(n));
+    auto *plain = new CodeEditor;
+    t.richEd = new RichEditor;
+    t.codeEd = plain;
+    t.editors = new QStackedWidget;
+    t.editors->addWidget(plain);
+    t.editors->addWidget(t.richEd);
+    QFont font;
+    const QString saved =
+        QSettings("NoteMaker", "NoteMaker").value("font").toString();
+    if (!saved.isEmpty() && font.fromString(saved)) plain->setFont(font);
+    wireEditors(plain, t.richEd);
+    tabStack->addWidget(t.editors);
+    tabs.push_back(t);
+    switching = true;
+    const int at = tabBar->addTab(str(n));
+    switching = false;
+    auto *close = new QToolButton;
+    close->setObjectName("tabClose");
+    close->setText("×");
+    close->setToolTip("Close tab");
+    QStackedWidget *id = t.editors;
+    connect(close, &QToolButton::clicked, this, [this, id] {
+        for (int i = 0; i < static_cast<int>(tabs.size()); ++i)
+            if (tabs[i].editors == id) { closeTabAt(i); return; }
+    });
+    tabBar->setTabButton(at, QTabBar::RightSide, close);
+    tabBar->show();
+    return static_cast<int>(tabs.size()) - 1;
+}
+
+// Makes a tab the current one. An invalid index selects the empty stand-in.
+void MainWindow::selectTab(int index) {
+    if (index < 0 || index >= static_cast<int>(tabs.size())) {
+        note.clear();
+        richNote = false;
+        editor = placeholder.codeEd;
+        rich = placeholder.richEd;
+        editors = placeholder.editors;
+        tabStack->setCurrentWidget(editors);
+    } else {
+        const Tab &t = tabs[index];
+        folder = t.folder;
+        note = t.note;
+        richNote = t.isRich;
+        editor = t.codeEd;
+        rich = t.richEd;
+        editors = t.editors;
+        switching = true;
+        tabBar->setCurrentIndex(index);
+        switching = false;
+        tabStack->setCurrentWidget(editors);
+        guard([&] {
+            terminal->setDirectory(
+                QString::fromStdString(store.pathOf(folder).u8string()));
+        });
+    }
+    updateTitle();
+    updateStatus();
+    updateActions();
+}
+
+// Returns false if the user cancelled because of unsaved changes.
+bool MainWindow::closeTabAt(int index) {
+    if (index < 0 || index >= static_cast<int>(tabs.size())) return false;
+    if (isDirty(tabs[index])) {
+        selectTab(index);
+        pages->setCurrentIndex(1);
+        if (!mayLeaveNote()) return false;
+    }
+    const Tab closing = tabs[index];
+    tabs.erase(tabs.begin() + index);
+    tabStack->removeWidget(closing.editors);
+    switching = true;
+    tabBar->removeTab(index);
+    switching = false;
+    closing.editors->deleteLater();
+    if (tabs.empty()) {
+        tabBar->hide();
+        selectTab(-1);
+        if (pages->currentIndex() == 1) showLibrary(folder);
+    } else {
+        selectTab(tabBar->currentIndex());
+    }
+    writeDraft();
+    return true;
+}
+
+void MainWindow::moveTab(int step) {
+    const int count = static_cast<int>(tabs.size());
+    if (count < 2) return;
+    selectTab((tabBar->currentIndex() + step + count) % count);
+    pages->setCurrentIndex(1);
+}
+
+// True if a tab shows this note, or any note inside this folder.
+bool MainWindow::noteIsOpen(const std::string &f, const std::string &n) const {
+    for (const Tab &t : tabs) {
+        if (n.empty() ? (t.folder == f || t.folder.rfind(f + "/", 0) == 0)
+                      : (t.folder == f && t.note == n))
+            return true;
+    }
+    return false;
 }
 
 // Asks who is saving. Returns an empty string if cancelled.
@@ -91,12 +216,18 @@ bool MainWindow::isHtml(const QString &text) {
 
 void MainWindow::openNote(const std::string &name) {
     guard([&] {
+        // A note that is already open is simply shown again.
+        for (int i = 0; i < static_cast<int>(tabs.size()); ++i) {
+            if (tabs[i].folder != folder || tabs[i].note != name) continue;
+            selectTab(i);
+            pages->setCurrentIndex(1);
+            updateActions();
+            withEditor([](auto *e) { e->setFocus(); });
+            return;
+        }
         const std::string text = store.load(folder, name);
-        note = name;
+        selectTab(addTab(folder, name));
         galleryFolder = folder;
-        terminal->setDirectory(
-            QString::fromStdString(store.pathOf(folder).u8string()));
-        richNote = isRich(str(name));
         const QString content = QString::fromStdString(text);
         if (richNote) {
             rich->clear();
@@ -127,6 +258,12 @@ void MainWindow::openNote(const std::string &name) {
 void MainWindow::updateTitle() {
     noteTitle->setText(str(folder) + " / " + str(note) +
                        (doc()->isModified() ? "  •  Unsaved" : ""));
+    for (int i = 0; i < static_cast<int>(tabs.size()) && i < tabBar->count(); ++i) {
+        QString label = str(tabs[i].note);
+        label.replace("&", "&&");
+        tabBar->setTabText(i, label + (isDirty(tabs[i]) ? "  •" : ""));
+        tabBar->setTabToolTip(i, str(tabs[i].folder) + " / " + str(tabs[i].note));
+    }
 }
 
 void MainWindow::updateStatus() {
@@ -151,7 +288,7 @@ bool MainWindow::save() {
             richNote ? rich->toHtml() : editor->toPlainText();
         store.save(folder, note, content.toStdString(), author);
         doc()->setModified(false);
-        dropDraft();
+        writeDraft();
         updateTitle();
         saved = true;
     });
@@ -168,7 +305,7 @@ bool MainWindow::mayLeaveNote() {
     if (answer == QMessageBox::Save) return save();
     if (answer != QMessageBox::Discard) return false;
     doc()->setModified(false);
-    dropDraft();
+    writeDraft();
     return true;
 }
 

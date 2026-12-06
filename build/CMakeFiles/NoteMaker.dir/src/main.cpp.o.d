@@ -1196,6 +1196,7 @@ CMakeFiles/NoteMaker.dir/src/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtreewidgetitemiterator.h \
   /opt/homebrew/opt/qt/include/QtCore/QStandardPaths \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstandardpaths.h \
+  /opt/homebrew/opt/qt/include/QtWidgets/QTabBar \
   /opt/homebrew/opt/qt/include/QtWidgets/QTableWidget \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtablewidget.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtableview.h \

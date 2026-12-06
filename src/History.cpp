@@ -1,17 +1,24 @@
 #include "MainWindow.h"
 
-// The draft holds the folder, the note name, then the unsaved content.
+// The draft file lists every tab with unsaved changes: for each one the
+// folder, the note name, the length of its content in bytes, then the content.
 void MainWindow::writeDraft() {
-    if (pages->currentIndex() != 1) return;
-    if (!doc()->isModified()) {
-        if (draftWritten) dropDraft();  // for example, after Undo
+    QByteArray data = "NMDRAFT2\n";
+    int count = 0;
+    for (const Tab &t : tabs) {
+        if (!isDirty(t)) continue;
+        const QByteArray content =
+            (t.isRich ? t.richEd->toHtml() : t.codeEd->toPlainText()).toUtf8();
+        data += QByteArray::fromStdString(t.folder) + "\n" +
+                QByteArray::fromStdString(t.note) + "\n" +
+                QByteArray::number(content.size()) + "\n" + content + "\n";
+        ++count;
+    }
+    if (count == 0) {
+        if (draftWritten) dropDraft();  // for example, after Undo or Save
         return;
     }
-    const QString content =
-        richNote ? rich->toHtml() : editor->toPlainText();
     QSaveFile file(draftPath);
-    const QByteArray data =
-        (str(folder) + "\n" + str(note) + "\n" + content).toUtf8();
     if (file.open(QIODevice::WriteOnly) && file.write(data) == data.size() &&
         file.commit()) {
         draftWritten = true;
@@ -24,44 +31,71 @@ void MainWindow::writeDraft() {
 void MainWindow::offerRecovery() {
     QFile file(draftPath);
     if (!file.open(QIODevice::ReadOnly)) return;
-    const QString data = QString::fromUtf8(file.readAll());
+    const QByteArray all = file.readAll();
     file.close();
-    const QString inFolder = data.section('\n', 0, 0);
-    QString name = data.section('\n', 1, 1);
-    const QString content = data.section('\n', 2);
-    if (inFolder.isEmpty() || name.isEmpty()) return;
+    if (!all.startsWith("NMDRAFT2\n")) return;
 
-    if (QMessageBox::question(
-            this, "Recover unsaved changes",
-            "NoteMaker closed before \"" + name + "\" in " + inFolder +
-                " was saved. Recover the unsaved changes?",
-            QMessageBox::Yes | QMessageBox::No,
-            QMessageBox::Yes) != QMessageBox::Yes) {
+    struct Saved { QString folder, name, content; };
+    QList<Saved> entries;
+    int pos = 9;
+    bool bad = false;
+    auto line = [&]() {
+        const int end = all.indexOf('\n', pos);
+        if (end < 0) { bad = true; return QByteArray(); }
+        const QByteArray text = all.mid(pos, end - pos);
+        pos = end + 1;
+        return text;
+    };
+    while (!bad && pos < all.size()) {
+        Saved e;
+        e.folder = QString::fromUtf8(line());
+        e.name = QString::fromUtf8(line());
+        bool ok = false;
+        const int length = line().toInt(&ok);
+        if (bad || !ok || length < 0 || pos + length > all.size()) { bad = true; break; }
+        e.content = QString::fromUtf8(all.mid(pos, length));
+        pos += length + 1;
+        if (!e.folder.isEmpty() && !e.name.isEmpty()) entries << e;
+    }
+    if (bad || entries.isEmpty()) return;
+
+    const QString question = entries.size() == 1
+        ? "NoteMaker closed before \"" + entries[0].name + "\" in " +
+              entries[0].folder + " was saved. Recover the unsaved changes?"
+        : QString("NoteMaker closed with unsaved changes in %1 notes. "
+                  "Recover them?").arg(entries.size());
+    if (QMessageBox::question(this, "Recover unsaved changes", question,
+                              QMessageBox::Yes | QMessageBox::No,
+                              QMessageBox::Yes) != QMessageBox::Yes) {
         dropDraft();
         return;
     }
-    guard([&] {
-        folder = inFolder.toStdString();
-        if (!store.exists(folder, name.toStdString())) {
-            // The note has gone, so rebuild it in Miscellaneous.
-            const int dot = NoteStore::hasFormat(name.toStdString())
-                                ? name.lastIndexOf('.') : -1;
-            const QString extension = dot < 0 ? QString() : name.mid(dot);
-            const QString base = (dot < 0 ? name : name.left(dot)) + " (recovered";
-            folder = NoteStore::kMisc;
-            name = base + ")" + extension;
-            for (int i = 2; store.exists(folder, name.toStdString()); ++i)
-                name = base + " " + QString::number(i) + ")" + extension;
-            store.save(folder, name.toStdString(), "", "Recovery");
-        }
-        openNote(name.toStdString());
-        if (pages->currentIndex() != 1) return;  // keep the draft
-        if (richNote) rich->setHtml(content);
-        else editor->setPlainText(content);
-        doc()->setModified(true);
-        draftWritten = true;
-        updateStatus();
-    });
+    for (const Saved &e : entries) {
+        QString name = e.name;
+        const std::string target = e.folder.toStdString();
+        guard([&] {
+            folder = target;
+            if (!store.exists(folder, name.toStdString())) {
+                // The note has gone, so rebuild it in Miscellaneous.
+                const int dot = NoteStore::hasFormat(name.toStdString())
+                                    ? name.lastIndexOf('.') : -1;
+                const QString extension = dot < 0 ? QString() : name.mid(dot);
+                const QString base = (dot < 0 ? name : name.left(dot)) + " (recovered";
+                folder = NoteStore::kMisc;
+                name = base + ")" + extension;
+                for (int i = 2; store.exists(folder, name.toStdString()); ++i)
+                    name = base + " " + QString::number(i) + ")" + extension;
+                store.save(folder, name.toStdString(), "", "Recovery");
+            }
+            openNote(name.toStdString());
+            if (note != name.toStdString()) return;  // could not open: keep the draft
+            if (richNote) rich->setHtml(e.content);
+            else editor->setPlainText(e.content);
+            doc()->setModified(true);
+            draftWritten = true;
+            updateStatus();
+        });
+    }
 }
 
 void MainWindow::dropDraft() {

@@ -20,7 +20,7 @@ Notes are stored in `~/Documents/NoteMakerLibrary`.
 | `Menus.cpp` | Menu bar and right-click menu |
 | `Library.cpp` | List and gallery views, navigation, new notes and folders |
 | `FileActions.cpp` | Rename, move, trash, library search |
-| `EditorPage.cpp` | Open, save, find and replace |
+| `EditorPage.cpp` | Tabs, open, save, find and replace |
 | `History.cpp` | Save history, versions, auto-recovery |
 | `Formatting.cpp` | Rich text and fonts |
 | `Tools.cpp` | Templates, terminal and Run File, PDF and printing |

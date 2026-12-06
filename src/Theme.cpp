@@ -61,6 +61,14 @@ void applyTheme(QApplication &app, bool dark) {
         QPushButton:hover { background: @hover; }
         QPushButton:default { background: @accent; color: white;
             border: 1px solid @accent; }
+        QTabBar::tab { background: transparent; border: 1px solid @line;
+            border-radius: 8px; padding: 5px 12px; margin: 0 4px 4px 0;
+            color: @muted; }
+        QTabBar::tab:selected { background: @surface; color: @text; }
+        QTabBar::tab:hover:!selected { background: @hover; }
+        QToolButton#tabClose { padding: 0 5px; border-radius: 4px;
+            color: @muted; font-size: 16px; }
+        QToolButton#tabClose:hover { background: @hover; color: @text; }
     )";
     const std::pair<const char *, QColor> names[] = {
         {"@surface", surface}, {"@selected", selected}, {"@accent", accent},

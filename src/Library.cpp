@@ -7,7 +7,6 @@ std::string MainWindow::parentOf(const std::string &path) {
 
 void MainWindow::goBack() {
     if (pages->currentIndex() == 1) {
-        if (!mayLeaveNote()) return;
         forwardStack.push_back({folder, note});
         showLibrary(folder);
     } else if (!galleryFolder.empty()) {
@@ -32,7 +31,6 @@ void MainWindow::goForward() {
 }
 
 void MainWindow::goHome() {
-    if (pages->currentIndex() == 1 && !mayLeaveNote()) return;
     forwardStack.clear();
     galleryFolder.clear();
     showLibrary();
