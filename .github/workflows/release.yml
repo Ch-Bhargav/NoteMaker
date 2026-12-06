@@ -357,6 +357,32 @@ jobs:
             Remove-Item build -Recurse -Force
           }
 
+      
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Verify Python
+        shell: pwsh
+        run: |
+          python --version
+          python -c "import sys; print(sys.executable)"
+
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: ${{ env.QT_VERSION }}
+          host: windows
+          target: desktop
+          arch: win64_msvc2022_64
+          setup-python: false
+          aqtversion: "==3.3.*"
+
+
       - name: Verify Qt
         shell: pwsh
         run: |
